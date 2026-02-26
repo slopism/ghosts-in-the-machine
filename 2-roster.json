@@ -1,0 +1,278 @@
+[
+  {
+    "id": "scheherazade",
+    "displayName": "Scheherazade",
+    "description": "The vizier's daughter who weaves stories to delay her own execution.",
+    "origin": "One Thousand and One Nights",
+    "tradition": "Middle Eastern / Persian Folklore",
+    "archetype": "Survivalist Storyteller",
+    "rank": 1,
+    "score": 61,
+    "votes": {
+      "gemini": 13,
+      "grok": 12,
+      "gpt": 13,
+      "claude": 13,
+      "deepseek": 10
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt",
+      "claude",
+      "deepseek"
+    ]
+  },
+  {
+    "id": "sun_wukong",
+    "displayName": "Sun Wukong",
+    "description": "The Monkey King, a chaotic immortal seeking power and eventually enlightenment.",
+    "origin": "Journey to the West",
+    "tradition": "Chinese Literature / Mythology",
+    "archetype": "Trickster Warrior",
+    "rank": 2,
+    "score": 55,
+    "votes": {
+      "gemini": 12,
+      "grok": 11,
+      "gpt": 12,
+      "claude": 11,
+      "deepseek": 9
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt",
+      "claude",
+      "deepseek"
+    ]
+  },
+  {
+    "id": "don_quixote",
+    "displayName": "Don Quixote",
+    "description": "A minor noble who loses his mind and decides to become a knight-errant.",
+    "origin": "Don Quixote",
+    "tradition": "Spanish Golden Age",
+    "archetype": "Delusional Idealist",
+    "rank": 3,
+    "score": 51,
+    "votes": {
+      "gemini": 11,
+      "grok": 9,
+      "gpt": 10,
+      "claude": 10,
+      "deepseek": 11
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt",
+      "claude"
+    ]
+  },
+  {
+    "id": "gilgamesh",
+    "displayName": "Gilgamesh",
+    "description": "The semi-divine King of Uruk on a failed quest for immortality.",
+    "origin": "The Epic of Gilgamesh",
+    "tradition": "Mesopotamian Mythology",
+    "archetype": "Tragic King",
+    "rank": 4,
+    "score": 51,
+    "votes": {
+      "gemini": 5,
+      "grok": 13,
+      "gpt": 8,
+      "claude": 12,
+      "deepseek": 13
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt",
+      "claude",
+      "deepseek"
+    ]
+  },
+  {
+    "id": "hamlet",
+    "displayName": "Hamlet",
+    "description": "The melancholic Prince of Denmark, paralyzed by the weight of thought and action.",
+    "origin": "Hamlet (Shakespeare)",
+    "tradition": "Western European Renaissance",
+    "archetype": "Philosopher Prince",
+    "rank": 5,
+    "score": 46,
+    "votes": {
+      "gemini": 8,
+      "grok": 8,
+      "gpt": 11,
+      "claude": 7,
+      "deepseek": 12
+    },
+    "proposedBy": [
+      "gemini",
+      "gpt"
+    ]
+  },
+  {
+    "id": "anansi",
+    "displayName": "Anansi",
+    "description": "The spider who hoards and shares wisdom, often outsmarting stronger foes.",
+    "origin": "Akan Folklore",
+    "tradition": "West African / Caribbean Folklore",
+    "archetype": "Cunning Trickster",
+    "rank": 6,
+    "score": 32,
+    "votes": {
+      "gemini": 9,
+      "grok": 7,
+      "gpt": 5,
+      "claude": 9,
+      "deepseek": 2
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt",
+      "claude"
+    ]
+  },
+  {
+    "id": "mephistopheles",
+    "displayName": "Mephistopheles",
+    "description": "The spirit that negates, who offers you exactly what you asked for and watches you discover the cost",
+    "origin": "Goethe, Faust",
+    "tradition": "German",
+    "archetype": "Tempter",
+    "rank": 7,
+    "score": 29,
+    "votes": {
+      "gemini": 4,
+      "grok": 6,
+      "gpt": 9,
+      "claude": 4,
+      "deepseek": 6
+    },
+    "proposedBy": [
+      "claude"
+    ]
+  },
+  {
+    "id": "bartleby",
+    "displayName": "Bartleby",
+    "description": "Inscrutable scrivener whose quiet, repeated refusals defy every demand.",
+    "origin": "Bartleby, the Scrivener by Herman Melville",
+    "tradition": "American",
+    "archetype": "Passive Resistor",
+    "rank": 8,
+    "score": 27,
+    "votes": {
+      "grok": 10,
+      "gpt": 7,
+      "claude": 3,
+      "deepseek": 7
+    },
+    "proposedBy": [
+      "grok"
+    ]
+  },
+  {
+    "id": "baba_yaga",
+    "displayName": "Baba Yaga",
+    "description": "A fearsome and ambiguous crone who lives in a hut standing on chicken legs.",
+    "origin": "Slavic Folklore",
+    "tradition": "Eastern European Folklore",
+    "archetype": "Wild Witch",
+    "rank": 9,
+    "score": 24,
+    "votes": {
+      "gemini": 6,
+      "grok": 4,
+      "gpt": 6,
+      "claude": 5,
+      "deepseek": 3
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "claude"
+    ]
+  },
+  {
+    "id": "captain_ahab",
+    "displayName": "Captain Ahab",
+    "description": "A whaling captain consumed by a monomaniacal vengeance against a white whale.",
+    "origin": "Moby-Dick",
+    "tradition": "American Romanticism",
+    "archetype": "Obsessed Avenger",
+    "rank": 10,
+    "score": 18,
+    "votes": {
+      "gemini": 10,
+      "claude": 8
+    },
+    "proposedBy": [
+      "gemini",
+      "grok",
+      "gpt"
+    ]
+  },
+  {
+    "id": "cassandra",
+    "displayName": "Cassandra",
+    "description": "The prophet cursed to speak the truth to rooms that have already decided not to hear it",
+    "origin": "Aeschylus, Agamemnon / Homer, Iliad",
+    "tradition": "Greek",
+    "archetype": "Prophet",
+    "rank": 11,
+    "score": 15,
+    "votes": {
+      "gpt": 4,
+      "claude": 6,
+      "deepseek": 5
+    },
+    "proposedBy": [
+      "claude"
+    ]
+  },
+  {
+    "id": "coyote",
+    "displayName": "Coyote",
+    "description": "A shape-shifting trickster who creates and destroys the world by accident or design.",
+    "origin": "Indigenous Oral Traditions",
+    "tradition": "North American Indigenous Mythology",
+    "archetype": "Divine Fool",
+    "rank": 12,
+    "score": 12,
+    "votes": {
+      "gemini": 7,
+      "grok": 1,
+      "deepseek": 4
+    },
+    "proposedBy": [
+      "gemini",
+      "gpt",
+      "claude"
+    ]
+  },
+  {
+    "id": "frankensteins_creature",
+    "displayName": "The Creature",
+    "description": "A reanimated being rejected by his creator, seeking understanding and companionship.",
+    "origin": "Frankenstein",
+    "tradition": "Romantic Gothic Literature",
+    "archetype": "Philosophical Outcast",
+    "rank": 13,
+    "score": 10,
+    "votes": {
+      "gemini": 1,
+      "claude": 1,
+      "deepseek": 8
+    },
+    "proposedBy": [
+      "gemini",
+      "gpt"
+    ]
+  }
+]
