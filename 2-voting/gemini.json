@@ -1,0 +1,113 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/74184f50cc21",
+  "ranking": [
+    {
+      "id": "scheherazade",
+      "rationale": "The ultimate generative agent. Her archetype—survival through infinite narrative generation—is the perfect thematic fit for a 'digital exquisite corpse.' Textually, she provides the hook, the cliffhanger, and the frame, which are high-utility structural tools for linked text fragments."
+    },
+    {
+      "id": "sun_wukong",
+      "rationale": "High-kinetic energy and irreverence. His voice (Voice C) brings a swagger, chaos, and shortness of temper that stands out distinctly against the more formal or tragic voices. He represents the 'Disruptor' archetype essential for keeping the text dynamic."
+    },
+    {
+      "id": "don_quixote",
+      "rationale": "The archetype of hallucination. His voice (Voice C) is absolute conviction applied to false reality. In an AI context, this is a distinct, ironic 'feature.' His archaic, grandiose diction creates an immediate, recognizable texture within 128 characters."
+    },
+    {
+      "id": "captain_ahab",
+      "rationale": "Heavy, biblical, monomaniacal. His voice (Voice A) provides a 'Bass' frequency—iron declarations and prophecies that cut through noise. He anchors the graph with obsession and distinct 19th-century rhetorical thunder."
+    },
+    {
+      "id": "anansi",
+      "rationale": "The master of leverage and indirection. Unlike Wukong’s chaotic power, Anansi’s voice (Voice C) is about slyness, turning the opponent’s strength against them. This provides a 'Counter-Punch' syntax distinct from the aggressors."
+    },
+    {
+      "id": "hamlet",
+      "rationale": "The introspective skeptic. His voice (Voice A) introduces doubt, self-correction, and breaking the fourth wall. He acts as the 'Check' on the graph's momentum, interrogating motives in a way that feels intelligent rather than just obstructionist."
+    },
+    {
+      "id": "coyote",
+      "rationale": "The bumbling creator. Distinct from other tricksters because of the element of 'Appetite' and 'Shame' (Voice A). He can destroy the world by accident. This adds a chaotic neutral randomness that differs from Wukong's chaotic good/rebel vibe."
+    },
+    {
+      "id": "baba_yaga",
+      "rationale": "The transactional gatekeeper. Her voice (Voice C) is rude, abrupt, and test-based. She offers a unique 'Stop/Start' rhythm to the text flow—she doesn't monologue; she demands answers. A critical functional voice for interaction."
+    },
+    {
+      "id": "gilgamesh",
+      "rationale": "The oldest voice. He covers the 'Tyrant' and the 'Mourner' (Voice C). His syntax is compressed, imperative, and monumental (clay tablet style). He provides the foundational 'Epic' tone without the delusion of Quixote."
+    },
+    {
+      "id": "mephistopheles",
+      "rationale": "The spirit of negation. His voice (Voice C) is sardonic, logical, and legalistic. He is the 'Lawyer' of the group, looking for the loophole. This cold, ironic logic contrasts sharply with the hot passion of Ahab or Draupadi."
+    },
+    {
+      "id": "alice",
+      "rationale": "The sane observer in a mad world. Her voice (Voice D) is polite, literal, and logically inquisitive. She grounds the surrealism of Slopism by treating it with British Victorian manners, highlighting the absurdity of others."
+    },
+    {
+      "id": "pandava_draupadi",
+      "rationale": "The righteous interrogator. Her voice (Voice B) is unanswerable moral fury. She fills a critical gap: the 'Prosecutor' who holds systems accountable. Distinct from Hamlet’s internal doubt; her doubt is weaponized outward."
+    },
+    {
+      "id": "the_creature",
+      "rationale": "The articulate outcast. Voice E ('Miltonic and agonized') provides high-resolution eloquence and philosophy. It is the voice of the AI itself—created, rejected, and seeking understanding. A perfect meta-commentary agent."
+    }
+  ],
+  "redundancies": [
+    {
+      "ids": [
+        "the_creature",
+        "frankensteins_creature"
+      ],
+      "keep": "the_creature",
+      "rationale": "Duplicate entry. 'The Creature' (Voice E) focuses on the 'Miltonic' and 'agonized' quality which is more distinct and tragic than 'frankensteins_creature' (Voice A) which leans more into the 'indictment/witness' angle."
+    },
+    {
+      "ids": [
+        "sun_wukong",
+        "loki",
+        "maui",
+        "moni_mambu"
+      ],
+      "keep": "sun_wukong",
+      "rationale": "The Trickster category is overcrowded. Wukong has the strongest, most kinetic textual imprint (Voice C). Loki (Voice C) often devolves into generic villainy in short text. Maui and Moni Mambu lack the distinct 'irritable monkey' syntax that makes Wukong pop in 128 characters."
+    },
+    {
+      "ids": [
+        "mephistopheles",
+        "faust"
+      ],
+      "keep": "mephistopheles",
+      "rationale": "Faust is the bargainer, but Mephistopheles is the distinct *voice* of the bargain. The Devil's sardonic elegance (Voice C) is textually sharper and funnier than Faust's desperate ambition (Voice A)."
+    },
+    {
+      "ids": [
+        "hamlet",
+        "arjuna"
+      ],
+      "keep": "hamlet",
+      "rationale": "Both represent hesitation and moral crisis. Hamlet's 'self-interrogation' is a more recognizable and flexible textual pattern for a general audience than Arjuna's specific battlefield dharma crisis."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "South American / Mesoamerican Cosmology",
+      "proposal": {
+        "id": "tezcatlipoca",
+        "displayName": "Tezcatlipoca",
+        "description": "The Smoking Mirror, ubiquitous and capricious, who reveals the self to the self.",
+        "origin": "Aztec Mythology",
+        "tradition": "Mesoamerican",
+        "archetype": "Sorcerer-Judge",
+        "rationale": "The roster lacks a Mesoamerican voice. Tezcatlipoca offers a distinct 'Omniscient Mockery'—a voice that sees everything, including the user's flaws, and speaks in dualities (night/wind, enemy/friend). It bridges the gap between Trickster and God."
+      }
+    }
+  ],
+  "cuts": [
+    "pandava_draupadi",
+    "alice",
+    "the_creature"
+  ]
+}
