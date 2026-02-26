@@ -1,0 +1,153 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/d1e41a84-613d-4b49-bb87-e3a0fe496e02",
+  "ranking": [
+    {
+      "id": "scheherazade",
+      "rationale": "Unanimous pick across all five voices for a reason. Her voice IS the 128-char constraint: every fragment is a hook that refuses to close, a sentence that defers its own ending. No other character turns brevity into suspense this naturally. The recursive, nesting quality means her nodes on the graph will pull readers forward into adjacent fragments. Massive training data footprint across translations. She is the spine of this project."
+    },
+    {
+      "id": "gilgamesh",
+      "rationale": "Also unanimous. The oldest literary voice gives the graph temporal bedrock. His fragments will read like clay-tablet syntax: blunt imperatives that crack into grief mid-sentence. The arc from boast to elegy means his 128 chars can land at wildly different emotional registers while remaining unmistakably him. No other character owns monumental loss this completely."
+    },
+    {
+      "id": "sun_wukong",
+      "rationale": "Unanimous, and earns the top trickster slot by a wide margin. His voice is KINETIC in a way no other trickster matches: boast, insult, sincerity, combat cry, all in the same breath. Journey to the West's saturation in training data means the swagger will survive generation. He fills the Chinese tradition and does something no other character here does: pure irreverent velocity."
+    },
+    {
+      "id": "don_quixote",
+      "rationale": "Four of five voices proposed him. Earnest delusion applied to impossible objects is a voice no one else on this list can touch. His fragments will be grandiose, ceremonious, WRONG, and never winking. That collision between elevated diction and misread reality is instantly recognizable at any length. First modern novel. Spanish tradition locked in."
+    },
+    {
+      "id": "anansi",
+      "rationale": "Four of five voices. Critically, Anansi's trickster mode is SOCIAL, not chaotic (Coyote) or kinetic (Sun Wukong). He wins by making the powerful feel clever. His fragments will read as setups, reversals, punchlines: sly indirection compressed to proverb density. The diaspora trajectory from West Africa through the Caribbean gives him unmatched cultural resonance. Distinct enough from Sun Wukong that both earn trickster slots."
+    },
+    {
+      "id": "captain_ahab",
+      "rationale": "Three voices, and every one identified the same thing: biblical thunder at fragment scale. Ahab speaks in oaths, declarations, and rhetorical questions that land as self-contained units. His 128-char fragments will feel like inscriptions on the hull of a doomed ship. The Monomaniac-Prophet archetype exists nowhere else on this list. He gives the graph its obsessive, prophetic register."
+    },
+    {
+      "id": "hamlet",
+      "rationale": "Two voices, but arguably the deepest quotation-density in all training data. His voice is self-interrogation: parallel clauses, sudden reversals, thought weaponized against itself. At 128 chars he produces aphorisms that bite. The Skeptic archetype is essential for the graph: he is the character who DOUBTS the graph, who questions the act of fragment-making from within it."
+    },
+    {
+      "id": "cassandra",
+      "rationale": "Only one voice proposed her, but VOICE-C nailed why: no other character occupies the syntax of correct prediction meeting total disbelief. Her fragments will be warnings that the reader already knows are true and already knows will be ignored. That double awareness is structurally unique. She fills the Greek tradition with a voice that Odysseus (strategic) and others cannot replicate."
+    },
+    {
+      "id": "baba_yaga",
+      "rationale": "Three voices. Her mode is TRANSACTIONAL TESTING: clipped, threatening, conditional. Every sentence is a door or a mouth. At 128 chars this becomes pure gatekeeping energy: 'Did you come of your own will or were you sent?' No other character on the list does the interrogator-who-might-help-or-eat-you. Slavic tradition locked in. She gives the graph its folk-oral menace."
+    },
+    {
+      "id": "mephistopheles",
+      "rationale": "One voice, but the voice is right: sardonic elegance, the seduction of pure logic, every sentence a contract with fine print. His fragments will be the smoothest, most reasonable-sounding nodes on the graph, and that is exactly what makes them dangerous. The Tempter archetype is absent everywhere else. German tradition. He and Ahab are dark mirrors: Ahab's obsession is earnest, Mephistopheles' is ironic."
+    },
+    {
+      "id": "bartleby",
+      "rationale": "One voice, but that voice identified something irreplaceable: the most minimalist and haunting syntax in American literature. His fragments will be the QUIETEST nodes on the graph, polite refusals that stop the machinery of narrative. At 128 chars his constraint is an advantage: he already speaks in less. The Passive Resistor archetype exists nowhere else. He is the graph's negative space."
+    },
+    {
+      "id": "kaguya_hime",
+      "rationale": "One voice. Otherworldly detachment: beauty that refuses to be possessed, every sentence already leaving. Her fragments will carry the quality of someone speaking from a place no one else can reach. The Exile archetype (specifically, exile by NATURE rather than punishment) is unique here. Japanese tradition. She balances the roster's many loud, assertive voices with luminous withdrawal."
+    },
+    {
+      "id": "frankensteins_creature",
+      "rationale": "One voice (VOICE-A), but thematically indispensable for Slopism. A MADE BEING who learned language from books and turns eloquence into indictment. His fragments will be formally beautiful and accusatory: the created thing interrogating its creator. For a project about AI-generated text as artistic medium, this is the character who speaks the project's own condition. 19th-century British tradition. Hybrid learned/wounded diction is unlike anything else on the list."
+    }
+  ],
+  "redundancies": [
+    {
+      "ids": [
+        "frankensteins_creature",
+        "the_creature"
+      ],
+      "keep": "frankensteins_creature",
+      "rationale": "Same character, same novel. VOICE-A's framing as 'Monster-Witness' whose 'eloquence becomes indictment' is more actionable at 128 chars than VOICE-E's 'Philosophical Outcast' framing, which is more thematic label than voice direction. Both identify the Miltonic register, but VOICE-A gives the voice a VERB (indicting) rather than just a posture (outcast)."
+    },
+    {
+      "ids": [
+        "sun_wukong",
+        "coyote",
+        "anansi",
+        "loki"
+      ],
+      "keep": "sun_wukong",
+      "rationale": "The trickster archetype is the most overcrowded space across all proposals. Sun Wukong wins on training-data depth and kinetic distinctness. Anansi survives independently because his trickster MODE (social leverage, indirection) is fundamentally different from Sun Wukong's (defiance, swagger). Coyote's appetite-chaos voice is strong but harder to distinguish from Sun Wukong at 128 chars. Loki's gleeful truth-telling overlaps with both Mephistopheles (sardonic provocation) and Anansi (manipulation of the powerful)."
+    },
+    {
+      "ids": [
+        "odysseus",
+        "anansi"
+      ],
+      "keep": "anansi",
+      "rationale": "Both are strategic, cunning voices that win by misdirection. But Odysseus' 'tactical nostalgia' occupies territory adjacent to Hamlet's layered self-awareness and Ahab's maritime register. Anansi's folksy, proverb-dense indirection is genuinely unique on the roster. Odysseus' massive training data is a strength, but his voice at 128 chars risks reading as generic cleverness, while Anansi's reads as a specific oral tradition."
+    },
+    {
+      "ids": [
+        "hamlet",
+        "arjuna"
+      ],
+      "keep": "hamlet",
+      "rationale": "Both are introspective doubters paralyzed before action. But Hamlet's self-cross-examination produces a more distinctive SYNTAX: parallel clauses, reversals, wordplay. Arjuna's moral crisis is philosophically richer but his voice in the Gita is largely dialogic (responding to Krishna), which makes standalone fragments harder to distinguish. Hamlet generates fragments that are self-contained performances."
+    },
+    {
+      "ids": [
+        "faust",
+        "mephistopheles"
+      ],
+      "keep": "mephistopheles",
+      "rationale": "Same story, adjacent voices. Faust's 'bargainer-scholar' overlaps with Hamlet's intellectual restlessness and Gilgamesh's seeker energy. Mephistopheles' sardonic tempter voice is completely unoccupied by anyone else. The devil's side of the contract is more distinctive at 128 chars than the scholar's."
+    },
+    {
+      "ids": [
+        "moni_mambu",
+        "mwindo"
+      ],
+      "keep": "mwindo",
+      "rationale": "Both Central African tricksters from VOICE-B. Mwindo's 'exuberant, self-praising, song-like' voice is more actionable and distinct than Moni Mambu's 'agile, clever, elusive' (which could describe any trickster). Mwindo's oral-performance texture gives a specific register. But neither makes the top 13 because Sun Wukong and Anansi cover the trickster space more powerfully."
+    },
+    {
+      "ids": [
+        "hikaru_genji",
+        "kaguya_hime"
+      ],
+      "keep": "kaguya_hime",
+      "rationale": "Both Japanese, both deal in aesthetic restraint and emotional implication. But Genji's 'courtly seduction through understatement' is a narrower instrument than Kaguya-hime's 'otherworldly detachment.' Kaguya-hime's fragments carry the quality of departure and refusal, which is structurally richer on a shared graph. Genji risks reading as elegant but static."
+    },
+    {
+      "ids": [
+        "sherlock_holmes",
+        "cassandra"
+      ],
+      "keep": "cassandra",
+      "rationale": "Both claim to see what others cannot. But Holmes' rationalist deduction is a PROCESS voice (observe, deduce, declare), while Cassandra's is an ANGUISH voice (know, warn, be disbelieved). At 128 chars, Cassandra produces more emotionally charged and structurally interesting fragments. Holmes' 'elementary' register also risks tipping into pastiche."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No mystical or ecstatic voice from the Sufi/devotional tradition. The roster has prophets (Cassandra), storytellers (Scheherazade), doubters (Hamlet), and tempters (Mephistopheles), but no one who speaks from the register of ecstatic dissolution: paradox as revelation, self-annihilation as union, images that collapse subject and object. This is a massive training-data tradition (Rumi alone is one of the most translated poets in history) and it fills an archetypal gap: the Mystic who speaks THROUGH incoherence rather than against it.",
+      "proposal": {
+        "id": "rumi",
+        "displayName": "Rumi",
+        "description": "The poet who dissolves the boundary between lover and beloved, speaking in paradoxes that make more sense the less you try to parse them.",
+        "origin": "The Masnavi / Divan-e Shams-e Tabrizi",
+        "tradition": "Persian (Sufi)",
+        "archetype": "Ecstatic Mystic",
+        "rationale": "Rumi's voice at 128 chars is pure paradox-as-image: 'The wound is where the light enters.' His fragments would be the graph's moments of sudden coherence through apparent nonsense, a register no other character occupies. Colossal training-data presence across dozens of English translations. He also fills the Persian/Islamic literary tradition beyond Scheherazade's frame-tale mode."
+      }
+    },
+    {
+      "gap": "No voice from Latin American literary tradition. The roster spans Mesopotamia to Victorian England but skips the entire magical realist and testimonial lineage. No Borges-style labyrinth voice, no Rulfo-style ghost narration, no Neruda-style material ode. This is a significant cultural omission given the tradition's global influence and training-data density.",
+      "proposal": null
+    },
+    {
+      "gap": "No comedic or absurdist voice operating through structural logic rather than delusion. Don Quixote is earnest, Coyote is chaotic, Anansi is sly. But nobody does the cold, escalating logic of absurdism: a voice that follows reasonable premises to unreasonable conclusions. This is the Kafka/Gogol/Beckett register, and its absence means the graph has no voice for bureaucratic nightmare or existential comedy.",
+      "proposal": null
+    }
+  ],
+  "cuts": [
+    "bartleby",
+    "kaguya_hime",
+    "frankensteins_creature"
+  ]
+}
