@@ -1,0 +1,133 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/699fa15a-7760-800c-82e7-a61902b10fef",
+  "ranking": [
+    {
+      "id": "scheherazade",
+      "rationale": "Built for 128 characters: hooks, pivots, cliffhanger cadence. Massive cross-language imprint. Archetype is narrative-as-survival, perfect for graph recursion. :contentReference[oaicite:0]{index=0}"
+    },
+    {
+      "id": "sun_wukong",
+      "rationale": "Explosive swagger and irreverent register-shifts that stay recognizable in microbursts. Enormous East Asian textual footprint and adaptation density. High-energy rebel-trickster."
+    },
+    {
+      "id": "hamlet",
+      "rationale": "The gold-standard self-interrogating voice: paradox, sharp turns, rhetorical knives. Quotable density makes fragments feel complete. Distinct introspection archetype."
+    },
+    {
+      "id": "don_quixote",
+      "rationale": "Ceremonious, archaic grandiosity misapplied to the mundane. Instant recognition in short form. Deep global imprint as the modern-novel ancestor, archetype is earnest delusion."
+    },
+    {
+      "id": "mephistopheles",
+      "rationale": "Sardonic elegance and contract-logic with hidden barbs. Each line can read like fine print. Distinct tempter voice that compresses cleanly and stays sharp."
+    },
+    {
+      "id": "gilgamesh",
+      "rationale": "Monumental imperatives that pivot into raw grief and bargaining with death. Extremely deep historical layer in training data through translations and commentary. Archetype is tragic king-seeker."
+    },
+    {
+      "id": "bartleby",
+      "rationale": "A one-line engine: courteous refusal as weapon. Maximal distinctness at 128 characters via repetition and flat affect. Archetype is passive resistance, no one else does it."
+    },
+    {
+      "id": "baba_yaga",
+      "rationale": "Clipped, transactional menace. Every sentence is a test, a price, or a threat. Strong folktale imprint and a clean witch-gatekeeper archetype distinct from prophets and tricksters."
+    },
+    {
+      "id": "anansi",
+      "rationale": "Sly indirection, communal survival wit, proverb-to-punchline logic. High recurrence across West Africa and the diaspora. Trickster voice is social leverage, not brute chaos."
+    },
+    {
+      "id": "cassandra",
+      "rationale": "The syntax of correct warning spoken into refusal. Compressed anguish and inevitability works in fragments. Prophet archetype is uniquely \"right and ignored\" rather than mystical."
+    },
+    {
+      "id": "pandava_draupadi",
+      "rationale": "Righteous fury as forensic questioning. Cuts through systems with moral clarity, ideal for short accusatory shards. Adds Indian epic coverage and a distinct fire-born voice."
+    },
+    {
+      "id": "josef_k",
+      "rationale": "Kafkaesque bureaucratic dread: defensive logic, procedural confusion, escalating paranoia. Modernist imprint is huge in training data. Archetype is the accused trapped in process."
+    },
+    {
+      "id": "hikaru_genji",
+      "rationale": "Veiled desire, etiquette as blade, regret timed like a ritual. Understatement gives a rare tonal texture among louder mythic voices. Adds courtly lover-politics archetype."
+    }
+  ],
+  "redundancies": [
+    {
+      "ids": [
+        "the_creature",
+        "frankensteins_creature"
+      ],
+      "keep": "frankensteins_creature",
+      "rationale": "Both are the eloquent outcast-monster, but \"Monster-Witness\" centers indictment and moral accounting, which lands better in 128-character fragments."
+    },
+    {
+      "ids": [
+        "faust",
+        "mephistopheles"
+      ],
+      "keep": "mephistopheles",
+      "rationale": "Both orbit bargaining and limits, but Mephistopheles has the cleaner micro-voice: sardonic precision and fine-print menace. Faust risks generic restless-scholar phrasing."
+    },
+    {
+      "ids": [
+        "sun_wukong",
+        "loki",
+        "maui",
+        "coyote"
+      ],
+      "keep": "sun_wukong",
+      "rationale": "All are high-agency tricksters, but Sun Wukong has the strongest global imprint plus a uniquely kinetic brag-register that stays distinct under tight character limits."
+    },
+    {
+      "ids": [
+        "anansi",
+        "moni_mambu",
+        "mwindo",
+        "anze_wives"
+      ],
+      "keep": "anansi",
+      "rationale": "All are oral-tradition cunning voices, but Anansi is the most widely anthologized and meta (story-ownership), giving more reliable distinctness across generations of retellings."
+    },
+    {
+      "ids": [
+        "pandava_draupadi",
+        "arjuna",
+        "savitri",
+        "shakuntala"
+      ],
+      "keep": "pandava_draupadi",
+      "rationale": "All can become moral-dialogue voices, but Draupadi is the sharpest edge: accusation and dharma cross-examination. Arjuna tends toward contemplative doubt; Savitri/Shakuntala toward devotion and tenderness."
+    },
+    {
+      "ids": [
+        "odysseus",
+        "don_quixote"
+      ],
+      "keep": "don_quixote",
+      "rationale": "Both are wanderers, but Odysseus can collapse into generic \"cunning traveler\". Don Quixote's archaic chivalric overread is instantly identifiable and structurally comedic in one line."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Modernist bureaucratic dread and procedural surrealism (the archetype of being trapped inside an indifferent system)",
+      "proposal": {
+        "id": "josef_k",
+        "displayName": "Josef K.",
+        "description": "A man accused without a charge, trying to reason with a system that only produces more doors.",
+        "origin": "Franz Kafka, The Trial",
+        "tradition": "Central European Modernism",
+        "archetype": "Accused in the Machine",
+        "rationale": "Adds a critical 20th-century voice pattern: clipped defensiveness, administrative hallucination, escalating paranoia. Distinct at 128 characters and culturally foundational via \"Kafkaesque.\""
+      }
+    }
+  ],
+  "cuts": [
+    "hikaru_genji",
+    "josef_k",
+    "pandava_draupadi"
+  ]
+}
