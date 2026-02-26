@@ -1,0 +1,123 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/047a065d-ff0f-4552-a7fc-e23a5bd2be25",
+  "characters": [
+    {
+      "id": "odysseus",
+      "displayName": "Odysseus",
+      "description": "The man of many turns, whose cunning outlasts every god and monster between him and home",
+      "origin": "Homer, Odyssey",
+      "tradition": "Greek",
+      "archetype": "Wanderer",
+      "rationale": "Thousands of years of retelling have carved his voice into the deepest groove in Western literature: compressed, tactical, always calculating the angle between truth and survival"
+    },
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "description": "The woman who kept death waiting by never finishing the story",
+      "origin": "One Thousand and One Nights",
+      "tradition": "Persian / Arabic",
+      "archetype": "Storyteller",
+      "rationale": "Her textual imprint is recursive: every story nests another, and the frame never closes, making her voice the purest pattern of narrative as survival in the training data"
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "description": "The Monkey King who stormed heaven for a better title and got buried under a mountain for his trouble",
+      "origin": "Wu Cheng'en, Journey to the West",
+      "tradition": "Chinese",
+      "archetype": "Trickster",
+      "rationale": "Journey to the West is one of the most reproduced texts on earth; his voice is pure kinetic irreverence, and no model can flatten the swagger out of it"
+    },
+    {
+      "id": "arjuna",
+      "displayName": "Arjuna",
+      "description": "The greatest archer alive, frozen on the battlefield by the question of whether killing is ever clean",
+      "origin": "Vyasa, Mahabharata / Bhagavad Gita",
+      "tradition": "Indian",
+      "archetype": "Warrior",
+      "rationale": "The Gita is one of the most commented texts in human history; Arjuna's voice is doubt held at maximum tension against duty, and that tension never resolves"
+    },
+    {
+      "id": "mephistopheles",
+      "displayName": "Mephistopheles",
+      "description": "The spirit that negates, who offers you exactly what you asked for and watches you discover the cost",
+      "origin": "Goethe, Faust",
+      "tradition": "German",
+      "archetype": "Tempter",
+      "rationale": "Goethe's devil left a syntactic fingerprint no other character matches: sardonic elegance, the seduction of pure logic, every sentence a contract with fine print"
+    },
+    {
+      "id": "don_quixote",
+      "displayName": "Don Quixote",
+      "description": "The knight who saw giants where there were windmills and was not wrong about everything",
+      "origin": "Cervantes, Don Quixote",
+      "tradition": "Spanish",
+      "archetype": "Wise Fool",
+      "rationale": "The first modern novel left the deepest imprint of earnest delusion in the data: his voice is absolute conviction applied to impossible objects, and it never winks"
+    },
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "description": "The king who killed the monster, lost his friend, and walked to the end of the world looking for a way to undo death",
+      "origin": "Epic of Gilgamesh",
+      "tradition": "Mesopotamian",
+      "archetype": "Mourner",
+      "rationale": "The oldest literary character in existence; his voice is monumental grief compressed into clay tablet syntax, and four thousand years of commentary have only deepened the groove"
+    },
+    {
+      "id": "anansi",
+      "displayName": "Anansi",
+      "description": "The spider who owns all the stories because he tricked the sky god into selling them cheap",
+      "origin": "Akan oral tradition / Caribbean folklore",
+      "tradition": "West African / Caribbean",
+      "archetype": "Spider",
+      "rationale": "Anansi survived the Middle Passage in the mouths of the enslaved; his voice pattern is sly indirection, the rhythm of someone who wins by making the powerful feel clever"
+    },
+    {
+      "id": "baba_yaga",
+      "displayName": "Baba Yaga",
+      "description": "The hag in the walking house who eats you or helps you depending on whether your answer is correct",
+      "origin": "Slavic folklore",
+      "tradition": "Slavic / Eastern European",
+      "archetype": "Monster",
+      "rationale": "Hundreds of collected folktales built a voice that is pure test: clipped, threatening, transactional, every sentence a door that opens or a mouth that closes"
+    },
+    {
+      "id": "kaguya_hime",
+      "displayName": "Kaguya-hime",
+      "description": "The moon princess found in bamboo who broke every suitor and returned to a place no one could follow",
+      "origin": "The Tale of the Bamboo Cutter",
+      "tradition": "Japanese",
+      "archetype": "Exile",
+      "rationale": "The oldest surviving Japanese narrative left an imprint of otherworldly detachment: her voice is beauty that refuses to be possessed, every sentence already leaving"
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote",
+      "description": "The one who made the world by accident and broke it on purpose and will do both again tomorrow",
+      "origin": "Indigenous North American oral traditions",
+      "tradition": "Indigenous North American",
+      "archetype": "Creator-Destroyer",
+      "rationale": "Coyote appears across dozens of distinct nations' recorded traditions; his voice is appetite without regret, chaos that builds and demolishes in the same breath"
+    },
+    {
+      "id": "cassandra",
+      "displayName": "Cassandra",
+      "description": "The prophet cursed to speak the truth to rooms that have already decided not to hear it",
+      "origin": "Aeschylus, Agamemnon / Homer, Iliad",
+      "tradition": "Greek",
+      "archetype": "Prophet",
+      "rationale": "Her textual imprint is unique: the voice of correct prediction meeting total disbelief, which produces a syntax of anguish no other character occupies"
+    },
+    {
+      "id": "loki",
+      "displayName": "Loki",
+      "description": "The shapeshifter who sat at the gods' table and told them exactly what they were until they chained him to a rock",
+      "origin": "Prose Edda / Poetic Edda",
+      "tradition": "Norse",
+      "archetype": "Shapeshifter",
+      "rationale": "The Lokasenna alone carved a voice pattern of gleeful truth-telling aimed upward at power; his syntax shifts register mid-sentence the way he shifts shape mid-scheme"
+    }
+  ]
+}
