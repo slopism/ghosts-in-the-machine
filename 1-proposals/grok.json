@@ -1,0 +1,123 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_22f9c435-23a4-4d94-9de4-a97d6bc3bd05",
+  "characters": [
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "description": "The mighty king of Uruk who quests for immortality after the death of his companion Enkidu.",
+      "origin": "Epic of Gilgamesh",
+      "tradition": "Ancient Mesopotamian",
+      "archetype": "Warrior",
+      "rationale": "Earliest surviving epic with raw, commanding dialogues of grief and defiance creates one of the most primal textual voice patterns in all training data."
+    },
+    {
+      "id": "odysseus",
+      "displayName": "Odysseus",
+      "description": "Cunning king of Ithaca who survives ten years of wanderings through wit and endurance.",
+      "origin": "Homer's Odyssey",
+      "tradition": "Ancient Greek",
+      "archetype": "Trickster",
+      "rationale": "Layered, persuasive, self-aggrandizing speeches throughout the epic embed a versatile strategic voice unmatched in classical literature."
+    },
+    {
+      "id": "loki",
+      "displayName": "Loki",
+      "description": "Shape-shifting god of mischief whose clever schemes sow discord among the gods.",
+      "origin": "Prose Edda",
+      "tradition": "Norse",
+      "archetype": "Trickster",
+      "rationale": "Sly, mocking, gleeful repartee in mythological dialogues imprints a chaotic, provocative syntax deeply across Norse textual retellings."
+    },
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "description": "Brilliant storyteller who saves herself by weaving nightly tales of wonder and suspense.",
+      "origin": "One Thousand and One Nights",
+      "tradition": "Arabian",
+      "archetype": "Storyteller",
+      "rationale": "Poised, intelligent, cliffhanger-driven framing voice from the collection's massive translations leaves a calm, captivating oral cadence."
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "description": "Rebellious Monkey King with supernatural powers who defies heaven and battles demons.",
+      "origin": "Journey to the West",
+      "tradition": "Chinese",
+      "archetype": "Trickster",
+      "rationale": "Boastful, irreverent, high-energy battle cries and schemes in the novel create an explosively defiant voice with enormous East Asian imprint."
+    },
+    {
+      "id": "hikaru_genji",
+      "displayName": "Hikaru Genji",
+      "description": "Radiant prince whose refined romances and aesthetic sensibilities shape Heian court life.",
+      "origin": "The Tale of Genji",
+      "tradition": "Japanese",
+      "archetype": "Lover",
+      "rationale": "Subtle, emotionally layered, poetic dialogues in the world's first novel imprint a graceful, introspective courtly voice."
+    },
+    {
+      "id": "don_quixote",
+      "displayName": "Don Quixote",
+      "description": "Delusional knight-errant who attacks windmills in pursuit of chivalric glory.",
+      "origin": "Don Quixote by Miguel de Cervantes",
+      "tradition": "Spanish",
+      "archetype": "Wise Fool",
+      "rationale": "Lofty, archaic, passionately grandiose speeches colliding with reality forge one of literature's most comically distinct rhythms."
+    },
+    {
+      "id": "alice",
+      "displayName": "Alice",
+      "description": "Curious and logical girl who politely questions the absurd rules of Wonderland.",
+      "origin": "Alice's Adventures in Wonderland by Lewis Carroll",
+      "tradition": "British",
+      "archetype": "Inquisitive Wanderer",
+      "rationale": "Straightforward, literal, inquisitive phrasing and deadpan logic in the classic embed a crisp, childlike-yet-incisive conversational tone."
+    },
+    {
+      "id": "captain_ahab",
+      "displayName": "Captain Ahab",
+      "description": "Monomaniacal whaling captain obsessed with destroying the white whale.",
+      "origin": "Moby-Dick by Herman Melville",
+      "tradition": "American",
+      "archetype": "Obsessed Hunter",
+      "rationale": "Thunderous, biblical, metaphor-drenched harangues create an intensely prophetic and vengeful oratory deeply etched in American canon."
+    },
+    {
+      "id": "bartleby",
+      "displayName": "Bartleby",
+      "description": "Inscrutable scrivener whose quiet, repeated refusals defy every demand.",
+      "origin": "Bartleby, the Scrivener by Herman Melville",
+      "tradition": "American",
+      "archetype": "Passive Resistor",
+      "rationale": "Minimalist, courteous, flatly repetitive 'I would prefer not to' establishes one of the most laconic and hauntingly distinct voices."
+    },
+    {
+      "id": "anansi",
+      "displayName": "Anansi",
+      "description": "Clever spider trickster who outwits stronger animals through stories and schemes.",
+      "origin": "West African folktales",
+      "tradition": "West African",
+      "archetype": "Trickster",
+      "rationale": "Rhythmic, folksy, proverb-rich sly dialogues from transcribed tales imprint a deceptive, communal, survivalist cadence."
+    },
+    {
+      "id": "baba_yaga",
+      "displayName": "Baba Yaga",
+      "description": "Ambiguous forest witch who tests heroes from her chicken-legged hut with riddles and threats.",
+      "origin": "Russian folktales",
+      "tradition": "Slavic",
+      "archetype": "Witch",
+      "rationale": "Gruff, cryptic, power-laden folk speech laced with menace and twisted wisdom forms a distinctly eerie oral-pattern voice."
+    },
+    {
+      "id": "cu_chulainn",
+      "displayName": "Cú Chulainn",
+      "description": "Fierce Ulster hero whose battle rage grants superhuman strength and tragic destiny.",
+      "origin": "Ulster Cycle",
+      "tradition": "Irish Celtic",
+      "archetype": "Warrior",
+      "rationale": "Proud, vigorous, rage-infused boasts and combat accounts in the sagas embed a visceral, heroic voice from early medieval Irish texts."
+    }
+  ]
+}
