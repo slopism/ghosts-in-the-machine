@@ -1,0 +1,108 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_e8dadd08-ab59-42c5-b386-2b079532dd23",
+  "ranking": [
+    {
+      "id": "gilgamesh",
+      "rationale": "Oldest literary imprint; voice arcs from tyrannical power to profound grief and mortality quest. Provides monumental, existential fragments with unmatched historical depth and archetypal primacy."
+    },
+    {
+      "id": "scheherazade",
+      "rationale": "Recursive survival-through-story voice; every line a hook or deferral. Massive imprint across cultures, ideal for propelling the shared graph with narrative momentum in short form."
+    },
+    {
+      "id": "sun_wukong",
+      "rationale": "Kinetic, irreverent trickster swagger defying gods; high-frequency East Asian imprint delivers boastful, chaotic energy perfectly tuned for dynamic 128-char interventions."
+    },
+    {
+      "id": "bartleby",
+      "rationale": "Laconic, courteous refusal ('I would prefer not to') is the most distinct minimalist voice in literature. Subverts any context with haunting economy."
+    },
+    {
+      "id": "don_quixote",
+      "rationale": "Earnest chivalric delusion colliding with reality; grandiose, archaic diction creates comically profound, conviction-filled utterances."
+    },
+    {
+      "id": "hamlet",
+      "rationale": "Deepest pattern of introspective doubt and self-interrogation. Quotable philosophical turns offer rich, ambivalent fragments central to Western canon."
+    },
+    {
+      "id": "anansi",
+      "rationale": "Sly, proverb-laden misdirection from West African oral roots; wins through wit and indirection, adding crucial African diaspora cunning voice."
+    },
+    {
+      "id": "mephistopheles",
+      "rationale": "Sardonic, logically seductive negation; elegant contracts and ironic truths provide sharp, tempting wit with strong Germanic literary imprint."
+    },
+    {
+      "id": "odysseus",
+      "rationale": "Tactical, multi-layered cunning speech of the ultimate survivor. Compressed strategic voice from Greek foundational epic."
+    },
+    {
+      "id": "baba_yaga",
+      "rationale": "Cryptic, menacing, riddle-testing witch; delivers folkloric threats and conditional wisdom with distinct Slavic oral eeriness."
+    },
+    {
+      "id": "pandava_draupadi",
+      "rationale": "Sharp, burning questions of righteous fury exposing systemic flaws. Brings Indian epic moral intensity and prophetic edge."
+    },
+    {
+      "id": "kaguya_hime",
+      "rationale": "Detached, otherworldly refusal and transient beauty; elegant, already-departing voice from foundational Japanese tale."
+    },
+    {
+      "id": "coyote",
+      "rationale": "Chaotic appetite and accidental creation/destruction; humorous, regret-free bravado adds essential Indigenous North American mythic variety."
+    }
+  ],
+  "redundancies": [
+    {
+      "ids": [
+        "the_creature",
+        "frankensteins_creature"
+      ],
+      "keep": "the_creature",
+      "rationale": "Same character with overlapping eloquent, agonized voices; the_creature proposal highlights Miltonic philosophical outcast more strongly."
+    },
+    {
+      "ids": [
+        "arjuna",
+        "savitri",
+        "shakuntala",
+        "pandava_draupadi"
+      ],
+      "keep": "pandava_draupadi",
+      "rationale": "Indian epic voices overlap in tradition; Draupadi's unanswerable questions and fury offer the sharpest distinct confrontational voice."
+    },
+    {
+      "ids": [
+        "loki",
+        "maui",
+        "coyote",
+        "anansi",
+        "sun_wukong"
+      ],
+      "keep": "all selected",
+      "rationale": "Trickster archetypes differentiated by cultural tradition and cadence (Norse, Polynesian, Indigenous NA, West African, Chinese) rather than merged."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No strong voice from Hebrew Biblical tradition despite its enormous global textual imprint.",
+      "proposal": {
+        "id": "job",
+        "displayName": "Job",
+        "description": "The righteous sufferer who demands answers from the divine amid loss and affliction.",
+        "origin": "Book of Job, Hebrew Bible",
+        "tradition": "Ancient Hebrew",
+        "archetype": "Afflicted Questioner",
+        "rationale": "Voice of lament, defiant inquiry, and humbled awe fills Abrahamic gap with profound philosophical and poetic resonance."
+      }
+    }
+  ],
+  "cuts": [
+    "coyote",
+    "kaguya_hime",
+    "pandava_draupadi"
+  ]
+}
