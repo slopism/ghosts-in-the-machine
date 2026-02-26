@@ -1,0 +1,87 @@
+{
+  "model": "deepseek",
+  "url": "https://chat.deepseek.com/share/chvhgowzyb7njb1ysu",
+  "ranking": [
+    {
+      "id": "gilgamesh",
+      "rationale": "The oldest literary character, his voice carries monumental grief and existential quest, deeply etched in the earliest epic. His short utterances would resonate with primal power."
+    },
+    {
+      "id": "hamlet",
+      "rationale": "The quintessential voice of introspection and doubt, his soliloquies are the deepest pattern of self-questioning in English, instantly recognizable in fragments."
+    },
+    {
+      "id": "don_quixote",
+      "rationale": "Earnest delusion personified, his archaic, ceremonious speech colliding with reality creates a comically distinct rhythm that is instantly identifiable."
+    },
+    {
+      "id": "scheherazade",
+      "rationale": "The ultimate storyteller, her voice is narrative survival—cliffhangers and nested tales—making every fragment a promise of more."
+    },
+    {
+      "id": "sun_wukong",
+      "rationale": "The Monkey King's voice is kinetic irreverence, boastful and defiant, with a swagger that cuts through any text."
+    },
+    {
+      "id": "frankensteins_creature",
+      "rationale": "Eloquent and agonized, his Miltonic voice turns formal diction into a moral indictment, unforgettable in short bursts."
+    },
+    {
+      "id": "bartleby",
+      "rationale": "The minimalist refrain 'I would prefer not to' is one of literature's most distinctive and haunting voices."
+    },
+    {
+      "id": "mephistopheles",
+      "rationale": "Sardonic, logical, and contractual, his every sentence is a temptation with fine print, a voice of cynical elegance."
+    },
+    {
+      "id": "cassandra",
+      "rationale": "The prophet cursed to be disbelieved, her voice is anguished truth-telling, a unique pattern of clarity met with ignorance."
+    },
+    {
+      "id": "coyote",
+      "rationale": "Chaos incarnate, his voice is appetite without regret, shifting from bravado to shame, a deep imprint of oral tradition."
+    },
+    {
+      "id": "baba_yaga",
+      "rationale": "Cryptic and menacing, her transactional speech is a test, with a voice that is both threatening and wise."
+    },
+    {
+      "id": "anansi",
+      "rationale": "The sly spider trickster, his voice is folksy, proverbial, and subversive, a survivalist cadence from African diaspora."
+    },
+    {
+      "id": "pandava_draupadi",
+      "rationale": "The fiery queen whose questions burn through dharma, her voice is righteous fury and devastating clarity, a powerful female voice from Indian epic."
+    }
+  ],
+  "redundancies": [
+    {
+      "ids": [
+        "the_creature",
+        "frankensteins_creature"
+      ],
+      "keep": "frankensteins_creature",
+      "rationale": "Both refer to the same character from Frankenstein; 'frankensteins_creature' is the more common and explicit identifier."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Mesoamerican mythology is absent; a hero from the Popol Vuh would add a distinct voice from a rich tradition.",
+      "proposal": {
+        "id": "hunahpu",
+        "displayName": "Hunahpu",
+        "description": "One of the Maya Hero Twins who outwits the gods of death with cunning and bravery.",
+        "origin": "Popol Vuh",
+        "tradition": "Maya",
+        "archetype": "Hero-Trickster",
+        "rationale": "His voice is bold, playful, and defiant, a blend of mortal courage and divine wit, deeply embedded in Mesoamerican oral tradition."
+      }
+    }
+  ],
+  "cuts": [
+    "pandava_draupadi",
+    "anansi",
+    "baba_yaga"
+  ]
+}
