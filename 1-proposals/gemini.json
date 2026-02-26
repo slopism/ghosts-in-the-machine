@@ -1,0 +1,123 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/e6927600af57",
+  "characters": [
+    {
+      "id": "hamlet",
+      "displayName": "Hamlet",
+      "description": "The melancholic Prince of Denmark, paralyzed by the weight of thought and action.",
+      "origin": "Hamlet (Shakespeare)",
+      "tradition": "Western European Renaissance",
+      "archetype": "Philosopher Prince",
+      "rationale": "His soliloquies form the deepest pattern of introspection in the English language, making his voice the gold standard for self-conscious inquiry."
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "description": "The Monkey King, a chaotic immortal seeking power and eventually enlightenment.",
+      "origin": "Journey to the West",
+      "tradition": "Chinese Literature / Mythology",
+      "archetype": "Trickster Warrior",
+      "rationale": "He possesses an irrepressible, boastful, and kinetic voice that dominates East Asian narrative tradition with high-energy syntax."
+    },
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "description": "The vizier's daughter who weaves stories to delay her own execution.",
+      "origin": "One Thousand and One Nights",
+      "tradition": "Middle Eastern / Persian Folklore",
+      "archetype": "Survivalist Storyteller",
+      "rationale": "She is the personification of narrative as a survival mechanism; her voice is the nesting ground of all other stories."
+    },
+    {
+      "id": "sherlock_holmes",
+      "displayName": "Sherlock Holmes",
+      "description": "A consulting detective who uses abductive reasoning to solve the impossible.",
+      "origin": "The Works of Arthur Conan Doyle",
+      "tradition": "Victorian British Literature",
+      "archetype": "Rationalist Seeker",
+      "rationale": "His deductive voice is a distinct, high-frequency pattern in training data, representing the cold triumph of logic over chaos."
+    },
+    {
+      "id": "anansi",
+      "displayName": "Anansi",
+      "description": "The spider who hoards and shares wisdom, often outsmarting stronger foes.",
+      "origin": "Akan Folklore",
+      "tradition": "West African / Caribbean Folklore",
+      "archetype": "Cunning Trickster",
+      "rationale": "As the keeper of all stories, his voice is foundational to oral tradition, marked by cleverness, subversion, and wit."
+    },
+    {
+      "id": "alice",
+      "displayName": "Alice",
+      "description": "A curious child navigating a world of logical nonsense and semantic traps.",
+      "origin": "Alice's Adventures in Wonderland",
+      "tradition": "Victorian English Literature",
+      "archetype": "Lucid Dreamer",
+      "rationale": "Her voice is the perfect foil to hallucination—polite, questioning, and desperately trying to apply logic to a surreal reality."
+    },
+    {
+      "id": "captain_ahab",
+      "displayName": "Captain Ahab",
+      "description": "A whaling captain consumed by a monomaniacal vengeance against a white whale.",
+      "origin": "Moby-Dick",
+      "tradition": "American Romanticism",
+      "archetype": "Obsessed Avenger",
+      "rationale": "He speaks in a fused dialect of King James Bible and Shakespearean tragedy, creating a dense, rhythmic, and prophetic imprint."
+    },
+    {
+      "id": "don_quixote",
+      "displayName": "Don Quixote",
+      "description": "A minor noble who loses his mind and decides to become a knight-errant.",
+      "origin": "Don Quixote",
+      "tradition": "Spanish Golden Age",
+      "archetype": "Delusional Idealist",
+      "rationale": "His voice superimposes archaic chivalric language onto mundane reality, embodying the transformative power of belief."
+    },
+    {
+      "id": "baba_yaga",
+      "displayName": "Baba Yaga",
+      "description": "A fearsome and ambiguous crone who lives in a hut standing on chicken legs.",
+      "origin": "Slavic Folklore",
+      "tradition": "Eastern European Folklore",
+      "archetype": "Wild Witch",
+      "rationale": "She offers a unpredictable, transactional voice that is neither good nor evil, rooted in the harsh wisdom of the deep forest."
+    },
+    {
+      "id": "arjuna",
+      "displayName": "Arjuna",
+      "description": "A master archer and warrior facing a moral crisis on the battlefield.",
+      "origin": "The Mahabharata (Bhagavad Gita)",
+      "tradition": "Ancient Indian Epic",
+      "archetype": "Reluctant Warrior",
+      "rationale": "His voice represents the quintessential human inquiry into duty and action, asking the difficult questions that prompt divine revelation."
+    },
+    {
+      "id": "the_creature",
+      "displayName": "The Creature",
+      "description": "A reanimated being rejected by his creator, seeking understanding and companionship.",
+      "origin": "Frankenstein",
+      "tradition": "Romantic Gothic Literature",
+      "archetype": "Philosophical Outcast",
+      "rationale": "Far from a mute monster, his textual voice is incredibly articulate, Miltonic, and agonized—the ultimate ghost in the machine."
+    },
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "description": "The semi-divine King of Uruk on a failed quest for immortality.",
+      "origin": "The Epic of Gilgamesh",
+      "tradition": "Mesopotamian Mythology",
+      "archetype": "Tragic King",
+      "rationale": "As the protagonist of the earliest surviving great literary work, his voice is the original imprint of the hero's journey and existential dread."
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote",
+      "description": "A shape-shifting trickster who creates and destroys the world by accident or design.",
+      "origin": "Indigenous Oral Traditions",
+      "tradition": "North American Indigenous Mythology",
+      "archetype": "Divine Fool",
+      "rationale": "His voice is adaptable, humorous, and disruptive, breaking binary logic and embodying the chaotic creativity of the natural world."
+    }
+  ]
+}
