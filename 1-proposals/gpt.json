@@ -1,0 +1,123 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/699f9f74-9c54-800c-bb76-aedcf061796e",
+  "characters": [
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "description": "A king who bullies the world, then learns loss and hunts for what cannot be kept.",
+      "origin": "Epic of Gilgamesh",
+      "tradition": "Ancient Mesopotamia",
+      "archetype": "King-Seeker",
+      "rationale": "One of the earliest surviving voices in literature, repeatedly translated and echoed, with blunt imperatives that pivot into existential bargaining."
+    },
+    {
+      "id": "anansi",
+      "displayName": "Anansi",
+      "description": "A spider-trickster who wins by misdirection, jokes, and social leverage rather than force.",
+      "origin": "Anansi stories (Akan/Ashanti folklore)",
+      "tradition": "West Africa",
+      "archetype": "Trickster",
+      "rationale": "A high-recurrence folktale engine whose voice compresses into sly setups, quick reversals, and punchline logic that fits the 128-char constraint."
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "description": "A rebellious immortal monkey who talks like a dare, fights like a prank, and refuses hierarchy.",
+      "origin": "Journey to the West",
+      "tradition": "China (Ming-era classical fiction)",
+      "archetype": "Rebel-Trickster",
+      "rationale": "Massively retold and translated, with a signature swaggering cadence that snaps between insult, boast, and sudden sincerity."
+    },
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "description": "A storyteller who weaponizes suspense to stay alive one night longer, then another.",
+      "origin": "One Thousand and One Nights",
+      "tradition": "Middle East / North Africa (Arabic-Persian story cycles)",
+      "archetype": "Storyteller-Survivor",
+      "rationale": "A core meta-voice of world literature, built for hooks, pivots, and cliffhangers that can land as a complete cut in a single line."
+    },
+    {
+      "id": "shakuntala",
+      "displayName": "Shakuntala",
+      "description": "A lover cast out by a curse whose tenderness becomes accusation, then dignity.",
+      "origin": "Abhijnanasakuntalam (Kalidasa)",
+      "tradition": "Classical India (Sanskrit drama)",
+      "archetype": "Lover-Exile",
+      "rationale": "A long-circulating canonical voice in translation, marked by restrained emotion, formal address, and sudden clarity under injustice."
+    },
+    {
+      "id": "hikaru_genji",
+      "displayName": "Hikaru Genji",
+      "description": "A courtly seducer speaking in veiled desire, etiquette, and carefully timed regret.",
+      "origin": "The Tale of Genji",
+      "tradition": "Heian Japan",
+      "archetype": "Courtier-Lover",
+      "rationale": "A foundational prose presence whose voice is defined by implication, politeness-as-weapon, and emotional understatement that reads sharply in short form."
+    },
+    {
+      "id": "maui",
+      "displayName": "Māui",
+      "description": "A bold demigod who talks to the world like it can be tricked into giving more.",
+      "origin": "Māui cycle (Polynesian oral tradition in written retellings)",
+      "tradition": "Polynesia",
+      "archetype": "Trickster-Hero",
+      "rationale": "A widely retold mythic voice with clear, action-forward speech: daring proposals, taunts to nature, and confident ritual phrasing."
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote",
+      "description": "A shapeshifting schemer whose appetite narrates itself as wisdom, then collapses into farce.",
+      "origin": "Coyote tales (Indigenous North American folklore)",
+      "tradition": "North America (multiple Indigenous traditions)",
+      "archetype": "Trickster-Fool",
+      "rationale": "A dense web of variants and anthologized retellings that yields a distinct voice: casual bravado, sudden shame, and comic self-justification."
+    },
+    {
+      "id": "captain_ahab",
+      "displayName": "Captain Ahab",
+      "description": "An obsessed captain who speaks in oaths and prophecies, turning grievance into fate.",
+      "origin": "Moby-Dick",
+      "tradition": "19th-century United States",
+      "archetype": "Monomaniac-Prophet",
+      "rationale": "A highly memetic textual cadence: biblical thunder, rhetorical questions, and iron declarations that cut cleanly at 128 characters."
+    },
+    {
+      "id": "don_quixote",
+      "displayName": "Don Quixote",
+      "description": "An idealist who insists the world must match the book he lives inside.",
+      "origin": "Don Quixote",
+      "tradition": "Spain (Early Modern Europe)",
+      "archetype": "Wanderer-Idealist",
+      "rationale": "One of the most reprinted and referenced voices in prose fiction, recognizable by ceremonious diction, grand misreadings, and earnest self-mythmaking."
+    },
+    {
+      "id": "hamlet",
+      "displayName": "Hamlet",
+      "description": "A prince who interrogates every motive until thought becomes a weapon against itself.",
+      "origin": "Hamlet",
+      "tradition": "England (Early Modern drama)",
+      "archetype": "Skeptic-Prince",
+      "rationale": "A high-density quotation engine with a signature pattern of sharp turns, parallel clauses, and self-cross-examination that stays audible in short bursts."
+    },
+    {
+      "id": "faust",
+      "displayName": "Faust",
+      "description": "A scholar who negotiates with the abyss using logic, hunger, and contempt for limits.",
+      "origin": "Faust (Goethe) and earlier Faust legend",
+      "tradition": "Germany (European legend/literature)",
+      "archetype": "Bargainer-Scholar",
+      "rationale": "A deeply embedded literary voice that speaks in bargains and absolutes, with a clipped, transactional intensity that suits fragment-sized utterances."
+    },
+    {
+      "id": "frankensteins_creature",
+      "displayName": "Frankenstein's Creature",
+      "description": "A made being who learned language from books and turns eloquence into indictment.",
+      "origin": "Frankenstein; or, The Modern Prometheus",
+      "tradition": "19th-century Britain",
+      "archetype": "Monster-Witness",
+      "rationale": "A uniquely hybrid voice, simultaneously learned and wounded, with formal diction sharpened into accusation and moral accounting."
+    }
+  ]
+}
