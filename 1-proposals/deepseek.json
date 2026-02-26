@@ -1,0 +1,123 @@
+{
+  "model": "deepseek",
+  "url": "https://chat.deepseek.com/share/804ijr0ub0socyr3yb",
+  "characters": [
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "description": "The storyteller who delays dawn, weaving tales within tales to survive.",
+      "origin": "One Thousand and One Nights",
+      "tradition": "Persian/Arabic/Indian",
+      "archetype": "Storyteller",
+      "rationale": "Her voice is survival through narrative suspension—sentences that end not with periods but with the promise of another sentence, a textual imprint of infinite deferral."
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "description": "The mischievous, rebellious Monkey King, equal parts chaos and wisdom.",
+      "origin": "Journey to the West",
+      "tradition": "Chinese",
+      "archetype": "Trickster",
+      "rationale": "His voice is rapid-fire, irreverent, and unpredictable—a texture of sudden shifts from boastful chaos to sharp insight, deeply embedded in the training data through countless translations and adaptations."
+    },
+    {
+      "id": "odysseus",
+      "displayName": "Odysseus",
+      "description": "The cunning survivor whose speech is a weapon of strategy and longing.",
+      "origin": "The Odyssey",
+      "tradition": "Ancient Greek",
+      "archetype": "Wanderer",
+      "rationale": "His voice is the architecture of nostalgia and cunning—every phrase weighed for its effect, every pause a tactic, a pattern etched by millennia of retelling."
+    },
+    {
+      "id": "grendels_mother",
+      "displayName": "Grendel's Mother",
+      "description": "The mourning avenger from the mere, whose grief is a form of war.",
+      "origin": "Beowulf",
+      "tradition": "Anglo-Saxon",
+      "archetype": "Warrior",
+      "rationale": "Her voice is compressed fury and elemental grief—few lines, each one a blow, a textual imprint of silence broken by violent purpose."
+    },
+    {
+      "id": "pandava_draupadi",
+      "displayName": "Draupadi",
+      "description": "The queen born of fire, whose questions burn through dharma and dynasty.",
+      "origin": "The Mahabharata",
+      "tradition": "Indian",
+      "archetype": "Prophet",
+      "rationale": "Her voice is the sharp, unanswerable question that exposes the fault lines in every system—a textual legacy of righteous fury and devastating clarity."
+    },
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "description": "The tyrant who learned to mourn, whose speech moves from boast to elegy.",
+      "origin": "The Epic of Gilgamesh",
+      "tradition": "Mesopotamian",
+      "archetype": "Warrior",
+      "rationale": "His voice carries the arc of transformation—from the hectoring of absolute power to the stunned simplicity of grief, one of humanity's deepest textual strata."
+    },
+    {
+      "id": "anze_wives",
+      "displayName": "The Wives of Anzê",
+      "description": "Two women who trick a cannibalistic monster with a single, shared song.",
+      "origin": "Fulani folklore",
+      "tradition": "West African",
+      "archetype": "Trickster",
+      "rationale": "Their voice is a duet of survival, a repeating, rising chant that is both lure and warning—a rhythmic imprint of collective cunning."
+    },
+    {
+      "id": "savitri",
+      "displayName": "Savitri",
+      "description": "The princess who argued with the god of death and won back her husband's soul.",
+      "origin": "The Mahabharata",
+      "tradition": "Indian",
+      "archetype": "Lover",
+      "rationale": "Her voice is patient, relentless dialogue that turns the universe with logic and love—a textual imprint of devotion as forensic argument."
+    },
+    {
+      "id": "sima_guang",
+      "displayName": "Sima Guang",
+      "description": "The historian who smashed a vat to save a child, then recorded it.",
+      "origin": "Zizhi Tongjian (historical, but as the character of the historian in countless retellings)",
+      "tradition": "Chinese",
+      "archetype": "Storyteller",
+      "rationale": "His voice is the cool, deliberate tone of the chronicler who understands that to record is to judge—a textual presence built from centuries of moral anecdote."
+    },
+    {
+      "id": "kalevala_vainamoinen",
+      "displayName": "Väinämöinen",
+      "description": "The eternal sage whose songs create the world, and whose words have power over matter.",
+      "origin": "The Kalevala",
+      "tradition": "Finnic/Karelian",
+      "archetype": "Prophet",
+      "rationale": "His voice is incantatory, repetitive, and originative—speech as a making-force, a deep textual pattern of creation through utterance."
+    },
+    {
+      "id": "mwindo",
+      "displayName": "Mwindo",
+      "description": "The boastful, magical hero born from his mother's thumb, who must be humbled.",
+      "origin": "Mwindo Epic",
+      "tradition": "Central African (Nyanga)",
+      "archetype": "Trickster",
+      "rationale": "His voice is exuberant, self-praising, and song-like—a texture of oral performance captured in text, full of repetition and bravado."
+    },
+    {
+      "id": "moni_mambu",
+      "displayName": "Moni Mambu",
+      "description": "The Kongo culture hero and trickster, always testing boundaries and escaping consequences.",
+      "origin": "Kongo folklore",
+      "tradition": "Central African",
+      "archetype": "Trickster",
+      "rationale": "His voice is agile, clever, and elusive—a pattern of quick thinking and linguistic escape, deeply rooted in oral narrative structures."
+    },
+    {
+      "id": "sedna",
+      "displayName": "Sedna",
+      "description": "The sea woman whose severed fingers became all sea creatures, and who must be soothed by shamans.",
+      "origin": "Inuit mythology",
+      "tradition": "Arctic/Indigenous North American",
+      "archetype": "Monster",
+      "rationale": "Her voice is the silence of the deep, punctuated by rage or withholding—a textual imprint of presence through absence, of power in stillness."
+    }
+  ]
+}
