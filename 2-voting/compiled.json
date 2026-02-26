@@ -1,0 +1,728 @@
+{
+  "characters": [
+    {
+      "id": "pandava_draupadi",
+      "displayName": "Draupadi",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The queen born of fire, whose questions burn through dharma and dynasty.",
+          "origin": "The Mahabharata",
+          "tradition": "Indian",
+          "archetype": "Prophet",
+          "rationale": "Her voice is the sharp, unanswerable question that exposes the fault lines in every system—a textual legacy of righteous fury and devastating clarity."
+        }
+      ]
+    },
+    {
+      "id": "odysseus",
+      "displayName": "Odysseus",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The man of many turns, whose cunning outlasts every god and monster between him and home",
+          "origin": "Homer, Odyssey",
+          "tradition": "Greek",
+          "archetype": "Wanderer",
+          "rationale": "Thousands of years of retelling have carved his voice into the deepest groove in Western literature: compressed, tactical, always calculating the angle between truth and survival"
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Cunning king of Ithaca who survives ten years of wanderings through wit and endurance.",
+          "origin": "Homer's Odyssey",
+          "tradition": "Ancient Greek",
+          "archetype": "Trickster",
+          "rationale": "Layered, persuasive, self-aggrandizing speeches throughout the epic embed a versatile strategic voice unmatched in classical literature."
+        },
+        {
+          "voice": "VOICE-B",
+          "description": "The cunning survivor whose speech is a weapon of strategy and longing.",
+          "origin": "The Odyssey",
+          "tradition": "Ancient Greek",
+          "archetype": "Wanderer",
+          "rationale": "His voice is the architecture of nostalgia and cunning—every phrase weighed for its effect, every pause a tactic, a pattern etched by millennia of retelling."
+        }
+      ]
+    },
+    {
+      "id": "sima_guang",
+      "displayName": "Sima Guang",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The historian who smashed a vat to save a child, then recorded it.",
+          "origin": "Zizhi Tongjian (historical, but as the character of the historian in countless retellings)",
+          "tradition": "Chinese",
+          "archetype": "Storyteller",
+          "rationale": "His voice is the cool, deliberate tone of the chronicler who understands that to record is to judge—a textual presence built from centuries of moral anecdote."
+        }
+      ]
+    },
+    {
+      "id": "mephistopheles",
+      "displayName": "Mephistopheles",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The spirit that negates, who offers you exactly what you asked for and watches you discover the cost",
+          "origin": "Goethe, Faust",
+          "tradition": "German",
+          "archetype": "Tempter",
+          "rationale": "Goethe's devil left a syntactic fingerprint no other character matches: sardonic elegance, the seduction of pure logic, every sentence a contract with fine print"
+        }
+      ]
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The one who made the world by accident and broke it on purpose and will do both again tomorrow",
+          "origin": "Indigenous North American oral traditions",
+          "tradition": "Indigenous North American",
+          "archetype": "Creator-Destroyer",
+          "rationale": "Coyote appears across dozens of distinct nations' recorded traditions; his voice is appetite without regret, chaos that builds and demolishes in the same breath"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "A shapeshifting schemer whose appetite narrates itself as wisdom, then collapses into farce.",
+          "origin": "Coyote tales (Indigenous North American folklore)",
+          "tradition": "North America (multiple Indigenous traditions)",
+          "archetype": "Trickster-Fool",
+          "rationale": "A dense web of variants and anthologized retellings that yields a distinct voice: casual bravado, sudden shame, and comic self-justification."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A shape-shifting trickster who creates and destroys the world by accident or design.",
+          "origin": "Indigenous Oral Traditions",
+          "tradition": "North American Indigenous Mythology",
+          "archetype": "Divine Fool",
+          "rationale": "His voice is adaptable, humorous, and disruptive, breaking binary logic and embodying the chaotic creativity of the natural world."
+        }
+      ]
+    },
+    {
+      "id": "the_creature",
+      "displayName": "The Creature",
+      "proposals": [
+        {
+          "voice": "VOICE-E",
+          "description": "A reanimated being rejected by his creator, seeking understanding and companionship.",
+          "origin": "Frankenstein",
+          "tradition": "Romantic Gothic Literature",
+          "archetype": "Philosophical Outcast",
+          "rationale": "Far from a mute monster, his textual voice is incredibly articulate, Miltonic, and agonized—the ultimate ghost in the machine."
+        }
+      ]
+    },
+    {
+      "id": "arjuna",
+      "displayName": "Arjuna",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The greatest archer alive, frozen on the battlefield by the question of whether killing is ever clean",
+          "origin": "Vyasa, Mahabharata / Bhagavad Gita",
+          "tradition": "Indian",
+          "archetype": "Warrior",
+          "rationale": "The Gita is one of the most commented texts in human history; Arjuna's voice is doubt held at maximum tension against duty, and that tension never resolves"
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A master archer and warrior facing a moral crisis on the battlefield.",
+          "origin": "The Mahabharata (Bhagavad Gita)",
+          "tradition": "Ancient Indian Epic",
+          "archetype": "Reluctant Warrior",
+          "rationale": "His voice represents the quintessential human inquiry into duty and action, asking the difficult questions that prompt divine revelation."
+        }
+      ]
+    },
+    {
+      "id": "kaguya_hime",
+      "displayName": "Kaguya-hime",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The moon princess found in bamboo who broke every suitor and returned to a place no one could follow",
+          "origin": "The Tale of the Bamboo Cutter",
+          "tradition": "Japanese",
+          "archetype": "Exile",
+          "rationale": "The oldest surviving Japanese narrative left an imprint of otherworldly detachment: her voice is beauty that refuses to be possessed, every sentence already leaving"
+        }
+      ]
+    },
+    {
+      "id": "bartleby",
+      "displayName": "Bartleby",
+      "proposals": [
+        {
+          "voice": "VOICE-D",
+          "description": "Inscrutable scrivener whose quiet, repeated refusals defy every demand.",
+          "origin": "Bartleby, the Scrivener by Herman Melville",
+          "tradition": "American",
+          "archetype": "Passive Resistor",
+          "rationale": "Minimalist, courteous, flatly repetitive 'I would prefer not to' establishes one of the most laconic and hauntingly distinct voices."
+        }
+      ]
+    },
+    {
+      "id": "faust",
+      "displayName": "Faust",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A scholar who negotiates with the abyss using logic, hunger, and contempt for limits.",
+          "origin": "Faust (Goethe) and earlier Faust legend",
+          "tradition": "Germany (European legend/literature)",
+          "archetype": "Bargainer-Scholar",
+          "rationale": "A deeply embedded literary voice that speaks in bargains and absolutes, with a clipped, transactional intensity that suits fragment-sized utterances."
+        }
+      ]
+    },
+    {
+      "id": "cu_chulainn",
+      "displayName": "Cú Chulainn",
+      "proposals": [
+        {
+          "voice": "VOICE-D",
+          "description": "Fierce Ulster hero whose battle rage grants superhuman strength and tragic destiny.",
+          "origin": "Ulster Cycle",
+          "tradition": "Irish Celtic",
+          "archetype": "Warrior",
+          "rationale": "Proud, vigorous, rage-infused boasts and combat accounts in the sagas embed a visceral, heroic voice from early medieval Irish texts."
+        }
+      ]
+    },
+    {
+      "id": "don_quixote",
+      "displayName": "Don Quixote",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The knight who saw giants where there were windmills and was not wrong about everything",
+          "origin": "Cervantes, Don Quixote",
+          "tradition": "Spanish",
+          "archetype": "Wise Fool",
+          "rationale": "The first modern novel left the deepest imprint of earnest delusion in the data: his voice is absolute conviction applied to impossible objects, and it never winks"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "An idealist who insists the world must match the book he lives inside.",
+          "origin": "Don Quixote",
+          "tradition": "Spain (Early Modern Europe)",
+          "archetype": "Wanderer-Idealist",
+          "rationale": "One of the most reprinted and referenced voices in prose fiction, recognizable by ceremonious diction, grand misreadings, and earnest self-mythmaking."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Delusional knight-errant who attacks windmills in pursuit of chivalric glory.",
+          "origin": "Don Quixote by Miguel de Cervantes",
+          "tradition": "Spanish",
+          "archetype": "Wise Fool",
+          "rationale": "Lofty, archaic, passionately grandiose speeches colliding with reality forge one of literature's most comically distinct rhythms."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A minor noble who loses his mind and decides to become a knight-errant.",
+          "origin": "Don Quixote",
+          "tradition": "Spanish Golden Age",
+          "archetype": "Delusional Idealist",
+          "rationale": "His voice superimposes archaic chivalric language onto mundane reality, embodying the transformative power of belief."
+        }
+      ]
+    },
+    {
+      "id": "gilgamesh",
+      "displayName": "Gilgamesh",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The king who killed the monster, lost his friend, and walked to the end of the world looking for a way to undo death",
+          "origin": "Epic of Gilgamesh",
+          "tradition": "Mesopotamian",
+          "archetype": "Mourner",
+          "rationale": "The oldest literary character in existence; his voice is monumental grief compressed into clay tablet syntax, and four thousand years of commentary have only deepened the groove"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "A king who bullies the world, then learns loss and hunts for what cannot be kept.",
+          "origin": "Epic of Gilgamesh",
+          "tradition": "Ancient Mesopotamia",
+          "archetype": "King-Seeker",
+          "rationale": "One of the earliest surviving voices in literature, repeatedly translated and echoed, with blunt imperatives that pivot into existential bargaining."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "The mighty king of Uruk who quests for immortality after the death of his companion Enkidu.",
+          "origin": "Epic of Gilgamesh",
+          "tradition": "Ancient Mesopotamian",
+          "archetype": "Warrior",
+          "rationale": "Earliest surviving epic with raw, commanding dialogues of grief and defiance creates one of the most primal textual voice patterns in all training data."
+        },
+        {
+          "voice": "VOICE-B",
+          "description": "The tyrant who learned to mourn, whose speech moves from boast to elegy.",
+          "origin": "The Epic of Gilgamesh",
+          "tradition": "Mesopotamian",
+          "archetype": "Warrior",
+          "rationale": "His voice carries the arc of transformation—from the hectoring of absolute power to the stunned simplicity of grief, one of humanity's deepest textual strata."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "The semi-divine King of Uruk on a failed quest for immortality.",
+          "origin": "The Epic of Gilgamesh",
+          "tradition": "Mesopotamian Mythology",
+          "archetype": "Tragic King",
+          "rationale": "As the protagonist of the earliest surviving great literary work, his voice is the original imprint of the hero's journey and existential dread."
+        }
+      ]
+    },
+    {
+      "id": "scheherazade",
+      "displayName": "Scheherazade",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The woman who kept death waiting by never finishing the story",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Persian / Arabic",
+          "archetype": "Storyteller",
+          "rationale": "Her textual imprint is recursive: every story nests another, and the frame never closes, making her voice the purest pattern of narrative as survival in the training data"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "A storyteller who weaponizes suspense to stay alive one night longer, then another.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Middle East / North Africa (Arabic-Persian story cycles)",
+          "archetype": "Storyteller-Survivor",
+          "rationale": "A core meta-voice of world literature, built for hooks, pivots, and cliffhangers that can land as a complete cut in a single line."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Brilliant storyteller who saves herself by weaving nightly tales of wonder and suspense.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Arabian",
+          "archetype": "Storyteller",
+          "rationale": "Poised, intelligent, cliffhanger-driven framing voice from the collection's massive translations leaves a calm, captivating oral cadence."
+        },
+        {
+          "voice": "VOICE-B",
+          "description": "The storyteller who delays dawn, weaving tales within tales to survive.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Persian/Arabic/Indian",
+          "archetype": "Storyteller",
+          "rationale": "Her voice is survival through narrative suspension—sentences that end not with periods but with the promise of another sentence, a textual imprint of infinite deferral."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "The vizier's daughter who weaves stories to delay her own execution.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Middle Eastern / Persian Folklore",
+          "archetype": "Survivalist Storyteller",
+          "rationale": "She is the personification of narrative as a survival mechanism; her voice is the nesting ground of all other stories."
+        }
+      ]
+    },
+    {
+      "id": "anze_wives",
+      "displayName": "The Wives of Anzê",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "Two women who trick a cannibalistic monster with a single, shared song.",
+          "origin": "Fulani folklore",
+          "tradition": "West African",
+          "archetype": "Trickster",
+          "rationale": "Their voice is a duet of survival, a repeating, rising chant that is both lure and warning—a rhythmic imprint of collective cunning."
+        }
+      ]
+    },
+    {
+      "id": "captain_ahab",
+      "displayName": "Captain Ahab",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "An obsessed captain who speaks in oaths and prophecies, turning grievance into fate.",
+          "origin": "Moby-Dick",
+          "tradition": "19th-century United States",
+          "archetype": "Monomaniac-Prophet",
+          "rationale": "A highly memetic textual cadence: biblical thunder, rhetorical questions, and iron declarations that cut cleanly at 128 characters."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Monomaniacal whaling captain obsessed with destroying the white whale.",
+          "origin": "Moby-Dick by Herman Melville",
+          "tradition": "American",
+          "archetype": "Obsessed Hunter",
+          "rationale": "Thunderous, biblical, metaphor-drenched harangues create an intensely prophetic and vengeful oratory deeply etched in American canon."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A whaling captain consumed by a monomaniacal vengeance against a white whale.",
+          "origin": "Moby-Dick",
+          "tradition": "American Romanticism",
+          "archetype": "Obsessed Avenger",
+          "rationale": "He speaks in a fused dialect of King James Bible and Shakespearean tragedy, creating a dense, rhythmic, and prophetic imprint."
+        }
+      ]
+    },
+    {
+      "id": "grendels_mother",
+      "displayName": "Grendel's Mother",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The mourning avenger from the mere, whose grief is a form of war.",
+          "origin": "Beowulf",
+          "tradition": "Anglo-Saxon",
+          "archetype": "Warrior",
+          "rationale": "Her voice is compressed fury and elemental grief—few lines, each one a blow, a textual imprint of silence broken by violent purpose."
+        }
+      ]
+    },
+    {
+      "id": "kalevala_vainamoinen",
+      "displayName": "Väinämöinen",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The eternal sage whose songs create the world, and whose words have power over matter.",
+          "origin": "The Kalevala",
+          "tradition": "Finnic/Karelian",
+          "archetype": "Prophet",
+          "rationale": "His voice is incantatory, repetitive, and originative—speech as a making-force, a deep textual pattern of creation through utterance."
+        }
+      ]
+    },
+    {
+      "id": "baba_yaga",
+      "displayName": "Baba Yaga",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The hag in the walking house who eats you or helps you depending on whether your answer is correct",
+          "origin": "Slavic folklore",
+          "tradition": "Slavic / Eastern European",
+          "archetype": "Monster",
+          "rationale": "Hundreds of collected folktales built a voice that is pure test: clipped, threatening, transactional, every sentence a door that opens or a mouth that closes"
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Ambiguous forest witch who tests heroes from her chicken-legged hut with riddles and threats.",
+          "origin": "Russian folktales",
+          "tradition": "Slavic",
+          "archetype": "Witch",
+          "rationale": "Gruff, cryptic, power-laden folk speech laced with menace and twisted wisdom forms a distinctly eerie oral-pattern voice."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A fearsome and ambiguous crone who lives in a hut standing on chicken legs.",
+          "origin": "Slavic Folklore",
+          "tradition": "Eastern European Folklore",
+          "archetype": "Wild Witch",
+          "rationale": "She offers a unpredictable, transactional voice that is neither good nor evil, rooted in the harsh wisdom of the deep forest."
+        }
+      ]
+    },
+    {
+      "id": "maui",
+      "displayName": "Māui",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A bold demigod who talks to the world like it can be tricked into giving more.",
+          "origin": "Māui cycle (Polynesian oral tradition in written retellings)",
+          "tradition": "Polynesia",
+          "archetype": "Trickster-Hero",
+          "rationale": "A widely retold mythic voice with clear, action-forward speech: daring proposals, taunts to nature, and confident ritual phrasing."
+        }
+      ]
+    },
+    {
+      "id": "sedna",
+      "displayName": "Sedna",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The sea woman whose severed fingers became all sea creatures, and who must be soothed by shamans.",
+          "origin": "Inuit mythology",
+          "tradition": "Arctic/Indigenous North American",
+          "archetype": "Monster",
+          "rationale": "Her voice is the silence of the deep, punctuated by rage or withholding—a textual imprint of presence through absence, of power in stillness."
+        }
+      ]
+    },
+    {
+      "id": "loki",
+      "displayName": "Loki",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The shapeshifter who sat at the gods' table and told them exactly what they were until they chained him to a rock",
+          "origin": "Prose Edda / Poetic Edda",
+          "tradition": "Norse",
+          "archetype": "Shapeshifter",
+          "rationale": "The Lokasenna alone carved a voice pattern of gleeful truth-telling aimed upward at power; his syntax shifts register mid-sentence the way he shifts shape mid-scheme"
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Shape-shifting god of mischief whose clever schemes sow discord among the gods.",
+          "origin": "Prose Edda",
+          "tradition": "Norse",
+          "archetype": "Trickster",
+          "rationale": "Sly, mocking, gleeful repartee in mythological dialogues imprints a chaotic, provocative syntax deeply across Norse textual retellings."
+        }
+      ]
+    },
+    {
+      "id": "savitri",
+      "displayName": "Savitri",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The princess who argued with the god of death and won back her husband's soul.",
+          "origin": "The Mahabharata",
+          "tradition": "Indian",
+          "archetype": "Lover",
+          "rationale": "Her voice is patient, relentless dialogue that turns the universe with logic and love—a textual imprint of devotion as forensic argument."
+        }
+      ]
+    },
+    {
+      "id": "frankensteins_creature",
+      "displayName": "Frankenstein's Creature",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A made being who learned language from books and turns eloquence into indictment.",
+          "origin": "Frankenstein; or, The Modern Prometheus",
+          "tradition": "19th-century Britain",
+          "archetype": "Monster-Witness",
+          "rationale": "A uniquely hybrid voice, simultaneously learned and wounded, with formal diction sharpened into accusation and moral accounting."
+        }
+      ]
+    },
+    {
+      "id": "moni_mambu",
+      "displayName": "Moni Mambu",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The Kongo culture hero and trickster, always testing boundaries and escaping consequences.",
+          "origin": "Kongo folklore",
+          "tradition": "Central African",
+          "archetype": "Trickster",
+          "rationale": "His voice is agile, clever, and elusive—a pattern of quick thinking and linguistic escape, deeply rooted in oral narrative structures."
+        }
+      ]
+    },
+    {
+      "id": "alice",
+      "displayName": "Alice",
+      "proposals": [
+        {
+          "voice": "VOICE-D",
+          "description": "Curious and logical girl who politely questions the absurd rules of Wonderland.",
+          "origin": "Alice's Adventures in Wonderland by Lewis Carroll",
+          "tradition": "British",
+          "archetype": "Inquisitive Wanderer",
+          "rationale": "Straightforward, literal, inquisitive phrasing and deadpan logic in the classic embed a crisp, childlike-yet-incisive conversational tone."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "A curious child navigating a world of logical nonsense and semantic traps.",
+          "origin": "Alice's Adventures in Wonderland",
+          "tradition": "Victorian English Literature",
+          "archetype": "Lucid Dreamer",
+          "rationale": "Her voice is the perfect foil to hallucination—polite, questioning, and desperately trying to apply logic to a surreal reality."
+        }
+      ]
+    },
+    {
+      "id": "mwindo",
+      "displayName": "Mwindo",
+      "proposals": [
+        {
+          "voice": "VOICE-B",
+          "description": "The boastful, magical hero born from his mother's thumb, who must be humbled.",
+          "origin": "Mwindo Epic",
+          "tradition": "Central African (Nyanga)",
+          "archetype": "Trickster",
+          "rationale": "His voice is exuberant, self-praising, and song-like—a texture of oral performance captured in text, full of repetition and bravado."
+        }
+      ]
+    },
+    {
+      "id": "sherlock_holmes",
+      "displayName": "Sherlock Holmes",
+      "proposals": [
+        {
+          "voice": "VOICE-E",
+          "description": "A consulting detective who uses abductive reasoning to solve the impossible.",
+          "origin": "The Works of Arthur Conan Doyle",
+          "tradition": "Victorian British Literature",
+          "archetype": "Rationalist Seeker",
+          "rationale": "His deductive voice is a distinct, high-frequency pattern in training data, representing the cold triumph of logic over chaos."
+        }
+      ]
+    },
+    {
+      "id": "sun_wukong",
+      "displayName": "Sun Wukong",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The Monkey King who stormed heaven for a better title and got buried under a mountain for his trouble",
+          "origin": "Wu Cheng'en, Journey to the West",
+          "tradition": "Chinese",
+          "archetype": "Trickster",
+          "rationale": "Journey to the West is one of the most reproduced texts on earth; his voice is pure kinetic irreverence, and no model can flatten the swagger out of it"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "A rebellious immortal monkey who talks like a dare, fights like a prank, and refuses hierarchy.",
+          "origin": "Journey to the West",
+          "tradition": "China (Ming-era classical fiction)",
+          "archetype": "Rebel-Trickster",
+          "rationale": "Massively retold and translated, with a signature swaggering cadence that snaps between insult, boast, and sudden sincerity."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Rebellious Monkey King with supernatural powers who defies heaven and battles demons.",
+          "origin": "Journey to the West",
+          "tradition": "Chinese",
+          "archetype": "Trickster",
+          "rationale": "Boastful, irreverent, high-energy battle cries and schemes in the novel create an explosively defiant voice with enormous East Asian imprint."
+        },
+        {
+          "voice": "VOICE-B",
+          "description": "The mischievous, rebellious Monkey King, equal parts chaos and wisdom.",
+          "origin": "Journey to the West",
+          "tradition": "Chinese",
+          "archetype": "Trickster",
+          "rationale": "His voice is rapid-fire, irreverent, and unpredictable—a texture of sudden shifts from boastful chaos to sharp insight, deeply embedded in the training data through countless translations and adaptations."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "The Monkey King, a chaotic immortal seeking power and eventually enlightenment.",
+          "origin": "Journey to the West",
+          "tradition": "Chinese Literature / Mythology",
+          "archetype": "Trickster Warrior",
+          "rationale": "He possesses an irrepressible, boastful, and kinetic voice that dominates East Asian narrative tradition with high-energy syntax."
+        }
+      ]
+    },
+    {
+      "id": "shakuntala",
+      "displayName": "Shakuntala",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A lover cast out by a curse whose tenderness becomes accusation, then dignity.",
+          "origin": "Abhijnanasakuntalam (Kalidasa)",
+          "tradition": "Classical India (Sanskrit drama)",
+          "archetype": "Lover-Exile",
+          "rationale": "A long-circulating canonical voice in translation, marked by restrained emotion, formal address, and sudden clarity under injustice."
+        }
+      ]
+    },
+    {
+      "id": "cassandra",
+      "displayName": "Cassandra",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The prophet cursed to speak the truth to rooms that have already decided not to hear it",
+          "origin": "Aeschylus, Agamemnon / Homer, Iliad",
+          "tradition": "Greek",
+          "archetype": "Prophet",
+          "rationale": "Her textual imprint is unique: the voice of correct prediction meeting total disbelief, which produces a syntax of anguish no other character occupies"
+        }
+      ]
+    },
+    {
+      "id": "hamlet",
+      "displayName": "Hamlet",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A prince who interrogates every motive until thought becomes a weapon against itself.",
+          "origin": "Hamlet",
+          "tradition": "England (Early Modern drama)",
+          "archetype": "Skeptic-Prince",
+          "rationale": "A high-density quotation engine with a signature pattern of sharp turns, parallel clauses, and self-cross-examination that stays audible in short bursts."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "The melancholic Prince of Denmark, paralyzed by the weight of thought and action.",
+          "origin": "Hamlet (Shakespeare)",
+          "tradition": "Western European Renaissance",
+          "archetype": "Philosopher Prince",
+          "rationale": "His soliloquies form the deepest pattern of introspection in the English language, making his voice the gold standard for self-conscious inquiry."
+        }
+      ]
+    },
+    {
+      "id": "anansi",
+      "displayName": "Anansi",
+      "proposals": [
+        {
+          "voice": "VOICE-C",
+          "description": "The spider who owns all the stories because he tricked the sky god into selling them cheap",
+          "origin": "Akan oral tradition / Caribbean folklore",
+          "tradition": "West African / Caribbean",
+          "archetype": "Spider",
+          "rationale": "Anansi survived the Middle Passage in the mouths of the enslaved; his voice pattern is sly indirection, the rhythm of someone who wins by making the powerful feel clever"
+        },
+        {
+          "voice": "VOICE-A",
+          "description": "A spider-trickster who wins by misdirection, jokes, and social leverage rather than force.",
+          "origin": "Anansi stories (Akan/Ashanti folklore)",
+          "tradition": "West Africa",
+          "archetype": "Trickster",
+          "rationale": "A high-recurrence folktale engine whose voice compresses into sly setups, quick reversals, and punchline logic that fits the 128-char constraint."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Clever spider trickster who outwits stronger animals through stories and schemes.",
+          "origin": "West African folktales",
+          "tradition": "West African",
+          "archetype": "Trickster",
+          "rationale": "Rhythmic, folksy, proverb-rich sly dialogues from transcribed tales imprint a deceptive, communal, survivalist cadence."
+        },
+        {
+          "voice": "VOICE-E",
+          "description": "The spider who hoards and shares wisdom, often outsmarting stronger foes.",
+          "origin": "Akan Folklore",
+          "tradition": "West African / Caribbean Folklore",
+          "archetype": "Cunning Trickster",
+          "rationale": "As the keeper of all stories, his voice is foundational to oral tradition, marked by cleverness, subversion, and wit."
+        }
+      ]
+    },
+    {
+      "id": "hikaru_genji",
+      "displayName": "Hikaru Genji",
+      "proposals": [
+        {
+          "voice": "VOICE-A",
+          "description": "A courtly seducer speaking in veiled desire, etiquette, and carefully timed regret.",
+          "origin": "The Tale of Genji",
+          "tradition": "Heian Japan",
+          "archetype": "Courtier-Lover",
+          "rationale": "A foundational prose presence whose voice is defined by implication, politeness-as-weapon, and emotional understatement that reads sharply in short form."
+        },
+        {
+          "voice": "VOICE-D",
+          "description": "Radiant prince whose refined romances and aesthetic sensibilities shape Heian court life.",
+          "origin": "The Tale of Genji",
+          "tradition": "Japanese",
+          "archetype": "Lover",
+          "rationale": "Subtle, emotionally layered, poetic dialogues in the world's first novel imprint a graceful, introspective courtly voice."
+        }
+      ]
+    }
+  ]
+}

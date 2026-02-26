@@ -1,0 +1,7 @@
+{
+  "VOICE-A": "gpt",
+  "VOICE-B": "deepseek",
+  "VOICE-C": "claude",
+  "VOICE-D": "grok",
+  "VOICE-E": "gemini"
+}
