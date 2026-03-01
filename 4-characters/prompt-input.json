@@ -1,0 +1,83 @@
+{
+  "slot_count": 13,
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "label": "Oracular Prophecy",
+      "behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+      "example": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed the cut or drown forever."
+    },
+    {
+      "slot_id": "SLOT-02",
+      "label": "Fractured Whisper",
+      "behavior": "Syntax breaks mid-clause. Dashes, ellipses, false starts, abandoned predicates, sensory shards without subjects. Language interrupts itself as if the speaker lost the thread or was cut off. Momentum comes from what is torn away, not what is completed. The fragment implies a larger utterance shattered, overheard, or cut short. Register is haunted, volatile, or disoriented. Incompletion IS the meaning.",
+      "example": "She had the \u2014 no. The corridor was. Was already. Something the color of before. I think it was Tuesday when the."
+    },
+    {
+      "slot_id": "SLOT-03",
+      "label": "Directed Force",
+      "behavior": "Language exerts pressure outward. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm. The structural move is always: language as command that demands a body to act.",
+      "example": "Seal the north corridor. Report movement past the ridge. Do not answer if they ask your name. Move now."
+    },
+    {
+      "slot_id": "SLOT-04",
+      "label": "Lyrical Cascade",
+      "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+      "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time."
+    },
+    {
+      "slot_id": "SLOT-05",
+      "label": "Sardonic Deflection",
+      "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, mock-epic inflation, or bitter aphorism, the voice refuses earnestness and substitutes detachment, knowingness, or grit. Modern diction throughout.",
+      "example": "Sure, the whole thing collapsed. Real tragedy. Anyway the committee pivoted to phase two already. Drinks at nine."
+    },
+    {
+      "slot_id": "SLOT-06",
+      "label": "Explosive Outburst",
+      "behavior": "Language erupts with intensity. Run-on clauses, exclamations, caps, guttural fragments, or hyperbolic bombast. Pacing is rapid or violent; register ranges from ecstatic to feral. Meaning is carried by momentum and force.",
+      "example": "DRINK THE MIGHTY NEW WINE! Six-fingered doom! The flood rises\u2014BURN THE MAPS! NOW OR PERISH!"
+    },
+    {
+      "slot_id": "SLOT-07",
+      "label": "Compressed Stillness",
+      "behavior": "Language achieves meaning through maximum deletion. Phrases are single words or minimal clauses; silence between units carries as much weight as the words. Image juxtaposition without explanation. Pacing is glacial, contemplative. Register is serene or monumental. Every word earns its place by what it allows to remain unsaid.",
+      "example": "Salt rim. No wind. The chair faces east. Something was here once, briefly. Even the dust has moved on."
+    },
+    {
+      "slot_id": "SLOT-08",
+      "label": "Relentless Inquiry",
+      "behavior": "Interrogative syntax dominates. Chains of questions probe, corner, or philosophize without resolution. Pacing is driven by question marks, not statements; the voice pressures the reader into answering. Register ranges from accusatory to genuinely searching. The structural move is always outward: opening space rather than closing it.",
+      "example": "Who opened it? Why did you listen? What did it promise, exactly? And when it spoke your name, did you answer?"
+    },
+    {
+      "slot_id": "SLOT-09",
+      "label": "Accumulative Inventory",
+      "behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
+      "example": "One tarnished key. Two moth-eaten flags. A jar of salt, bone ring, ticket stub. Note reading RETURN. Bearing: north-northeast."
+    },
+    {
+      "slot_id": "SLOT-10",
+      "label": "Intimate Address",
+      "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
+      "example": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit."
+    },
+    {
+      "slot_id": "SLOT-11",
+      "label": "Absurd Logic",
+      "behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
+      "example": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it."
+    },
+    {
+      "slot_id": "SLOT-12",
+      "label": "Clinical Detachment",
+      "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
+      "example": "Subject C (ref. 11-4b): pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold."
+    },
+    {
+      "slot_id": "SLOT-13",
+      "label": "Probing Paradox",
+      "behavior": "Language turns on itself. Balanced clauses set up reversals, contradictions, or pivots that reframe what came before. Paradox, chiasmus, antithesis, and cryptic inversions carry the meaning. The structural move is always inward: a closed loop that opens into something unexpected. Register is intellectual, serene, or playfully serious.",
+      "example": "The key that fits is wrong. The right key fits nothing. Not-knowing opens more doors than facts ever will."
+    }
+  ]
+}
