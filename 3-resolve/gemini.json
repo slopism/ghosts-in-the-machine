@@ -1,0 +1,282 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/f21703e7668d",
+  "postures": [
+    {
+      "label": "Solemn Oracle",
+      "behavior": "Declares absolute inevitabilities from outside time. Elevates diction using archaic phrasing, future or timeless tenses, and weighty parallel structures to project unquestionable, slow-paced authority.",
+      "example": "Behold, the third bell tolls for the flooded kingdom, and the six-fingered chosen shall rise to claim the exquisite ash.",
+      "absorbs": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "split_from": null,
+      "rationale": "Maintains a cohesive identity centered on high-register, grand prophetic certainty and ritualistic weight."
+    },
+    {
+      "label": "Clinical Detachment",
+      "behavior": "Documents reality through impersonal classification. Eliminates emotion and verbs in favor of noun-stacking, passive voice, institutional jargon, measurements, and rigid inventory lists.",
+      "example": "Observation: fluid breached sector four. Specimen exhibits 140 BPM. Inventory: three copper wires, one tarnished key. Seal.",
+      "absorbs": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088",
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "split_from": null,
+      "rationale": "At fragment length, compiling accumulative catalogs and issuing detached scholarly logs utilize the exact same emotionless, data-first syntax."
+    },
+    {
+      "label": "Hard Imperative",
+      "behavior": "Exerts immediate, forceful compliance. Strips away nuance, explanations, and descriptive fluff to deliver clipped, action-first commands with cold or panicked urgency.",
+      "example": "Lock the heavy door immediately. Do not listen to the whispering liquid. Seal the vents and wait for the tertiary alarm.",
+      "absorbs": [
+        "POSTURE-003",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Clearly distinct from C02's chaotic fractures; this is highly structured, outward-facing control rather than inward collapse."
+    },
+    {
+      "label": "Relentless Query",
+      "behavior": "Corners the listener through unbroken chains of questions. Employs aggressive, probing interrogatives to demand answers, replacing declarative statements with mounting curiosity or accusation.",
+      "example": "Who opened the archive? Why did you listen when the floorboards bled? Are you lying to the mirror or just to me right now?",
+      "absorbs": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "split_from": null,
+      "rationale": "Interrogative syntax creates a highly unique, demanding texture that fundamentally changes the reader's relationship to the text."
+    },
+    {
+      "label": "Manic Eruption",
+      "behavior": "Accelerates wildly past grammatical constraints. Uses run-on clauses, high-volume exclamations, and feverish associative leaps to project a mind overwhelmed by panic, rage, or instinct.",
+      "example": "DRINK IT ALL the walls are melting into singing teeth and the wine is screaming my name faster faster don't look at the sky",
+      "absorbs": [
+        "POSTURE-006",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Distinct from C02's quiet fragmentation; this is explosive, high-velocity output where syntax breaks due to extreme speed, not hesitation."
+    },
+    {
+      "label": "Shattered Fracture",
+      "behavior": "Breaks itself open through hesitation and trauma. Abandons predicates, relies heavily on ellipses and dashes, and creates disorientation by highlighting the missing connective tissue.",
+      "example": "The door... no, it was already open when the... fingers, so many of them... reaching through the glass before I could breathe.",
+      "absorbs": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-075",
+        "POSTURE-089"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Represents the opposite end of the broken-syntax spectrum from Manic Eruption—slow, hesitant, and defined by what is cut off."
+    },
+    {
+      "label": "Compressed Stillness",
+      "behavior": "Achieves immense gravity through radical deletion. Uses extremely short clauses, negative space, and static imagery to evoke serene contemplation, bleak absence, or monumental finality.",
+      "example": "Cold glass. A single breath held entirely too long. The mirror remembers nothing, and there is no wind to carry the silence.",
+      "absorbs": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066",
+        "POSTURE-061",
+        "POSTURE-084"
+      ],
+      "split_from": null,
+      "rationale": "Unifies the minimal whisper, the isolated narrative fragment, and the epitaph under a shared reliance on silence and severe brevity."
+    },
+    {
+      "label": "Elegiac Mourning",
+      "behavior": "Drags the pacing into a sorrowful, backward-looking lament. Depends on past tense, anaphora, softened vowels, and ritualistic repetition to circle themes of irreversible loss.",
+      "example": "Gone is the warm light we used to know. Gone the bread we shared. We walk these cold stones, remembering a quieter summer.",
+      "absorbs": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-080"
+      ],
+      "split_from": "CLUSTER-03",
+      "rationale": "Separated from C03's aesthetic joy; this posture exclusively utilizes language to memorialize decay and grief in a slow dirge."
+    },
+    {
+      "label": "Lyrical Flow",
+      "behavior": "Chains sensory metaphors together with melodic, uninterrupted momentum. Prioritizes alliteration, vivid textures, and emotional rapture to create a continuously beautiful surface.",
+      "example": "Silver rain cascades through velvet rot, catching the starlight in small, bruised pools where the city forgets its own name.",
+      "absorbs": [
+        "POSTURE-004",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "split_from": "CLUSTER-03",
+      "rationale": "Captures the positive, forward-moving aesthetic rapture that was buried alongside mourning in C03, requiring its own distinct melodic texture."
+    },
+    {
+      "label": "Intimate Confessional",
+      "behavior": "Closes the physical distance to an uncomfortable degree. Whispers secrets, supplications, or seductive bargains using elliptical second-person syntax and soft, visceral proximity.",
+      "example": "Lean closer. I hid the true name right here under my tongue. Let the dark wash over us—you don’t have to lie to me anymore.",
+      "absorbs": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "split_from": null,
+      "rationale": "Groups prayer, seduction, and confession under their primary shared structural mechanic: radical, vulnerable proximity to an implied listener."
+    },
+    {
+      "label": "Sardonic Deflection",
+      "behavior": "Rejects earnestness in favor of cynical detachment. Deploys slang, rhetorical questions, punchy irony, and worldly grit to hold the profound or horrific safely at arm's length.",
+      "example": "Fancy new wine? Please. The apocalypse already forgot its wallet. Keep your shiny prophecies, pal, I just need a quick light.",
+      "absorbs": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "split_from": null,
+      "rationale": "Highly cohesive cluster built entirely on tonal subversion and the colloquial refusal to engage with high stakes seriously."
+    },
+    {
+      "label": "Absurd Illogic",
+      "behavior": "Abandons causal reality while keeping grammar intact. Smashes unrelated semantic domains together in deadpan, dreamlike juxtapositions that refuse to explain their own bizarre logic.",
+      "example": "The geometry teacher wept as the umbrella elected itself mayor of the moon, mostly because Tuesday tastes like cheap insurance.",
+      "absorbs": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "split_from": null,
+      "rationale": "A distinct mode where the texture comes from the surreal shock of the nouns and verbs chosen, rather than from structural breakdown."
+    },
+    {
+      "label": "Paradoxical Maxim",
+      "behavior": "Folds sentences back on themselves. Relies on perfectly balanced clauses, chiasmus, and dialectical pivots to compress profound existential riddles into elegant, self-negating truths.",
+      "example": "The only cage that truly holds the bird is the open sky, for the key that fits every lock will open absolutely nothing at all.",
+      "absorbs": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "split_from": null,
+      "rationale": "A highly specific, intellectual structure where meaning is generated almost entirely through the reversal found in the second clause."
+    }
+  ],
+  "splits": [
+    {
+      "original_cluster": "CLUSTER-02",
+      "into": [
+        "Shattered Fracture",
+        "Hard Imperative",
+        "Manic Eruption"
+      ],
+      "rationale": "With a very weak agreement strength of 1.46, this cluster was improperly conflating slow traumatic breakdown, aggressive procedural authority, and high-velocity run-on panic under the single umbrella of 'fragmentation'."
+    },
+    {
+      "original_cluster": "CLUSTER-03",
+      "into": [
+        "Lyrical Flow",
+        "Elegiac Mourning"
+      ],
+      "rationale": "The cluster correctly identified highly poetic language, but failed to separate forward-moving, rapturous sensory metaphor from backward-looking, ritualized, sorrowful laments. These create vastly different textures."
+    }
+  ],
+  "merges": [
+    {
+      "merged": [
+        "CLUSTER-07",
+        "CLUSTER-10"
+      ],
+      "into": "Clinical Detachment",
+      "rationale": "Accumulative catalogs (C07) and academic/bureaucratic logs (C10) both rely entirely on noun-heavy, verb-starved, emotionless precision. At 128 characters, an inventory list and a lab report feel texturally identical."
+    },
+    {
+      "merged": [
+        "CLUSTER-05",
+        "CLUSTER-12",
+        "CLUSTER-13"
+      ],
+      "into": "Compressed Stillness",
+      "rationale": "The disputed singleton clusters (Narrative Fragment, The Epitaph) lacked critical mass but shared a core mechanic with Cluster 05 (Minimal Whisper): an extreme reliance on brevity, static states, and emotional weight carried by unsaid negative space."
+    }
+  ],
+  "collision_flags": [
+    {
+      "pair": [
+        "Clinical Detachment",
+        "Hard Imperative"
+      ],
+      "concern": "Both utilize stripped-down, procedural language. An inventory log immediately followed by an action command might blend into a single continuous 'bureaucratic manual' texture rather than registering as a definitive voice shift."
+    },
+    {
+      "pair": [
+        "Relentless Query",
+        "Manic Eruption"
+      ],
+      "concern": "Aggressive questions delivered with rising urgency can easily bleed into unhinged, run-on manic energy. The shift might feel like a natural escalation of panic rather than a pivot to a new structural posture."
+    },
+    {
+      "pair": [
+        "Compressed Stillness",
+        "Elegiac Mourning"
+      ],
+      "concern": "Both heavily rely on extremely slow pacing, silence, and themes of absence or finality. The quietness of the minimalist fragment might fail to contrast sharply enough with the slow, dragging rhythm of a dirge."
+    },
+    {
+      "pair": [
+        "Sardonic Deflection",
+        "Absurd Illogic"
+      ],
+      "concern": "Sardonic deflection frequently uses highly colloquial absurdity to mock earnestness, which can sound structurally identical to the deadpan surreal logic of dream-fragments at such a short length."
+    }
+  ]
+}
