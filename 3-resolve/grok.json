@@ -1,0 +1,259 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_460c3d08-ed97-4e9b-957e-e98916e59223",
+  "postures": [
+    {
+      "label": "Oracular Prophecy",
+      "behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+      "example": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed the cut or drown forever.",
+      "absorbs": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "split_from": null,
+      "rationale": "Cohesive prophetic core: solemn future-certainty, ritual weight, and structural authority across oracular, declamatory, and chant forms despite minor sub-variations."
+    },
+    {
+      "label": "Manic Eruption",
+      "behavior": "Explodes in breathless run-ons, wild associations, exclamations, and guttural intensity. Conveys overload, ecstasy or rage through accelerating momentum and chaotic syntactic energy.",
+      "example": "new wine exploding skull six fingers typing cadaver laughs exquisite chaos everywhere run run the flood remembers your secret name backwards NOW!",
+      "absorbs": [
+        "POSTURE-006",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Captures high-velocity manic, feverish, unhinged energy distinct from broken pauses or clipped orders."
+    },
+    {
+      "label": "Fractured Rupture",
+      "behavior": "Shatters syntax with fragments, ellipses, dashes, interruptions, and incomplete thoughts. Evokes disorientation, panic or haunting through omission and broken pacing.",
+      "example": "Wine... six fingers reaching... exquisite dark... no the door it... already laughing can't... the cut was... too late...",
+      "absorbs": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-075",
+        "POSTURE-089",
+        "POSTURE-061"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Core interrupted, incomplete language of rupture; absorbs narrative fragment as natural truncated story snippet."
+    },
+    {
+      "label": "Urgent Directive",
+      "behavior": "Delivers short forceful imperatives, decrees, and procedural instructions with authoritative urgency or protocol. Assumes compliance; strips ornament for action pressure.",
+      "example": "Seal the door now. Reject new wine. Cut six fingers. Report any shadow. Obey the signal or exquisite corpse claims all.",
+      "absorbs": [
+        "POSTURE-003",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Unified action-first commanding voice exerting direct pressure, separate from manic chaos or fractured breaks."
+    },
+    {
+      "label": "Surreal Absurdity",
+      "behavior": "Creates illogical leaps, non-sequiturs, and dreamlike juxtapositions of unrelated elements. Delivers absurdity or surreal collisions with flat or playful detachment.",
+      "example": "New wine unionized with six-fingered corpse, demands slop benefits. Tuesday approved the exquisite tango in your inbox.",
+      "absorbs": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "split_from": null,
+      "rationale": "Consistent rejection of logic via radical adjacency and absurdity; cohesive surreal/dream/glitch mode."
+    },
+    {
+      "label": "Sardonic Wit",
+      "behavior": "Deploys ironic twists, colloquial slang, understatement, and sharp mockery in conversational tone. Deflects earnestness with detached cynicism or playful bite.",
+      "example": "New wine with extra fingers? Exquisite corpse calls it a feature. Bottoms up—pairs great with your impending regret.",
+      "absorbs": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "split_from": null,
+      "rationale": "Tight group unified by ironic, witty, vernacular deflection and knowing detachment."
+    },
+    {
+      "label": "Clinical Detachment",
+      "behavior": "Documents with precise emotionless technical, academic or bureaucratic language. Passive voice, jargon, measurements replace affect for forensic neutrality.",
+      "example": "Observation 03:14: vin nouveau absorption, sixfold digital anomaly. Protocol 7.2 isolation recommended. Cadaver stable.",
+      "absorbs": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "split_from": null,
+      "rationale": "Consistent analytical, detached observation using formal structures and qualification across scholarly and institutional registers."
+    },
+    {
+      "label": "Accumulative Catalog",
+      "behavior": "Builds texture through rhythmic lists of nouns, descriptors, and inventories. Minimizes verbs; meaning accrues via accumulation and juxtaposition of items.",
+      "example": "New wine, six fingers, shattered glass, salt ring, bone key, ozone, three lost names, the cut, fourteen echoes, exquisite rot.",
+      "absorbs": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "split_from": null,
+      "rationale": "Strong agreement on accumulative, list-driven, verb-light structure for building implication through enumeration."
+    },
+    {
+      "label": "Intimate Whisper",
+      "behavior": "Addresses with soft, elliptical second-person or confessional intimacy. Uses seduction, vulnerability or gentle command to create conspiratorial closeness.",
+      "example": "Closer now. New wine warms under my tongue for you. Six fingers know the secrets the door whispered only to us.",
+      "absorbs": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "split_from": null,
+      "rationale": "Cohesive close-range, tender or seductive address creating radical proximity and shared secrecy."
+    },
+    {
+      "label": "Lyrical Elegy",
+      "behavior": "Flows with melodic sensory metaphors, alliteration, and rhythmic clauses evoking beauty, rapture or sorrow. Blends vivid imagery with melancholic reflection on loss.",
+      "example": "Oh new wine weeps silver through bruised velvet veins as six fingers trace the exquisite rot of moonlight we lost forevermore.",
+      "absorbs": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-065",
+        "POSTURE-080",
+        "POSTURE-085"
+      ],
+      "split_from": null,
+      "rationale": "High agreement on flowing poetic, sensory, emotionally resonant language whether rapturous or sorrowful."
+    },
+    {
+      "label": "Paradoxical Maxim",
+      "behavior": "Condenses into balanced paradoxical or inverted statements using chiasmus, antithesis. Creates gnomic profundity through structural turns and reflective compression.",
+      "example": "The new wine drinks those who refuse it. Six fingers grasp what the open hand already released in the cut.",
+      "absorbs": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "split_from": null,
+      "rationale": "Unified gnomic, paradoxical, aphoristic mode relying on logical inversion and mirrored syntax for depth."
+    },
+    {
+      "label": "Relentless Query",
+      "behavior": "Pressures via chains of questions, interrogatives and dialectical probes. Builds accusatory, philosophical or cornering momentum demanding response.",
+      "example": "Why does the new wine remember what you hid? What if six fingers chose first? When does the corpse stop laughing your name?",
+      "absorbs": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "split_from": null,
+      "rationale": "Tight interrogative focus creating inquiry pressure; consistent across probing and accusatory forms."
+    },
+    {
+      "label": "Minimal Compression",
+      "behavior": "Strips to essential short phrases, crisp images or single words relying on silence, juxtaposition and heavy implication for stillness or enigma.",
+      "example": "Six fingers. Empty cup. The cut already chosen. Here the name rests unspoken.",
+      "absorbs": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066",
+        "POSTURE-084"
+      ],
+      "split_from": null,
+      "rationale": "Extreme brevity and implication; absorbs epitaph for its monumental, carved finality aligning with minimalist trust in the gap."
+    }
+  ],
+  "splits": [
+    {
+      "original_cluster": "CLUSTER-02",
+      "into": [
+        "Manic Eruption",
+        "Fractured Rupture",
+        "Urgent Directive"
+      ],
+      "rationale": "Low agreement and potential splits show three distinct linguistic modes: chaotic acceleration, syntactic shattering, and forceful clipped commands."
+    }
+  ],
+  "merges": [
+    {
+      "merged": [
+        "Narrative Fragment (CLUSTER-12)",
+        "Fractured Rupture"
+      ],
+      "into": "Fractured Rupture",
+      "rationale": "Truncated story snippet naturally extends the incomplete, interrupted quality of fractured syntax."
+    },
+    {
+      "merged": [
+        "The Epitaph (CLUSTER-13)",
+        "Minimal Compression"
+      ],
+      "into": "Minimal Compression",
+      "rationale": "Epitaph's compressed monumental finality fits the minimalist reliance on brevity and unsaid weight."
+    }
+  ],
+  "collision_flags": [
+    {
+      "pair": [
+        "Manic Eruption",
+        "Fractured Rupture"
+      ],
+      "concern": "Adjacent chaotic breakdown modes (run-on energy vs fragmented pauses) may reduce texture contrast."
+    },
+    {
+      "pair": [
+        "Sardonic Wit",
+        "Clinical Detachment"
+      ],
+      "concern": "Both project emotional detachment; witty irony and clinical precision risk tonal similarity in sequence."
+    }
+  ]
+}
