@@ -1,0 +1,282 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/57436320-7f1b-4de3-bbe6-13d1d1ba2248",
+  "postures": [
+    {
+      "label": "Compressed Stillness",
+      "behavior": "Language achieves meaning through maximum deletion. Phrases are single words or minimal clauses; silence between units carries as much weight as the words. Image juxtaposition without explanation. Pacing is glacial, contemplative. Register is serene or monumental. Every word earns its place by what it allows to remain unsaid.",
+      "example": "Salt rim. No wind. The chair faces east. Something was here once, briefly. Even the dust has moved on.",
+      "absorbs": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066",
+        "POSTURE-084"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars this posture is unmistakable: the white space between fragments does the work. No other posture trusts silence this completely."
+    },
+    {
+      "label": "Manic Eruption",
+      "behavior": "Language exceeds its own container. Run-on clauses, comma splices, caps, exclamations, guttural monosyllables, or breathless escalation past grammatical control. Whether driven by ecstasy, rage, panic, or feral instinct, the voice refuses to pause. Pacing is erratic or violent. Meaning is carried by momentum and force, not by individual words.",
+      "example": "the bells won't STOP and my hands god my hands are shaking glass everywhere RUN the door is eating the hallway alive",
+      "absorbs": [
+        "POSTURE-006",
+        "POSTURE-008",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083",
+        "POSTURE-089"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Pure velocity and volume. At 128 chars this reads as syntax on fire: caps, missing punctuation, run-ons. No other posture moves this fast or this loud."
+    },
+    {
+      "label": "Clinical Detachment",
+      "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
+      "example": "Subject C (ref. 11-4b): pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold.",
+      "absorbs": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "split_from": null,
+      "rationale": "Unmistakable at 128 chars: timestamps, passive voice, measurement units, parenthetical references. The emotional temperature reads as absolute zero."
+    },
+    {
+      "label": "Absurd Logic",
+      "behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
+      "example": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it.",
+      "absorbs": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the impossible adjacencies land immediately: shrimp priests, opinionated Tuesdays. No other posture derails logic this completely while keeping grammar intact."
+    },
+    {
+      "label": "Lyrical Cascade",
+      "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+      "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
+      "absorbs": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-065",
+        "POSTURE-080",
+        "POSTURE-085"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the melodic chain is unmistakable: commas linking images, soft consonants, sensory specificity. Whether joyful or grieving, the music is the tell."
+    },
+    {
+      "label": "Directed Force",
+      "behavior": "Language exerts pressure outward. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm. The structural move is always: language as command that demands a body to act.",
+      "example": "Seal the north corridor. Report movement past the ridge. Do not answer if they ask your name. Move now.",
+      "absorbs": [
+        "POSTURE-003",
+        "POSTURE-013",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "At 128 chars every sentence begins with a verb and ends with a period like a gavel. No ornament, no explanation, pure directive pressure. Unmistakable clipped rhythm."
+    },
+    {
+      "label": "Intimate Address",
+      "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
+      "example": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
+      "absorbs": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the second-person pull is immediate: 'you,' 'closer,' soft verbs. No other posture creates this feeling of being breathed on through text."
+    },
+    {
+      "label": "Accumulative Inventory",
+      "behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
+      "example": "One tarnished key. Two moth-eaten flags. A jar of salt, bone ring, ticket stub. Note reading RETURN. Bearing: north-northeast.",
+      "absorbs": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the noun-stacking is unmistakable: objects without verbs, commas without connectives. No other posture deletes action this aggressively."
+    },
+    {
+      "label": "Sardonic Deflection",
+      "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, mock-epic inflation, or bitter aphorism, the voice refuses earnestness and substitutes detachment, knowingness, or grit. Modern diction throughout.",
+      "example": "Sure, the whole thing collapsed. Real tragedy. Anyway the committee pivoted to phase two already. Drinks at nine.",
+      "absorbs": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the deflection lands instantly: casual tone about catastrophe, rhetorical understatement. No other posture weaponizes a shrug this effectively."
+    },
+    {
+      "label": "Solemn Oracle",
+      "behavior": "Language speaks from outside time with archaic certainty. Declarative sentences carry prophetic weight through parallel constructions, future tense or timeless present, and solemn register. Syntax is formal, often biblical; pacing is slow and deliberate. Whether whispering fate or commanding through conditional prophecy, every clause lands as inevitability. The voice assumes authority over what will be. Never first person. Impersonal and ominous.",
+      "example": "When the river forgets its name the children will carry stones shaped like questions. The veil thins. Choose or be chosen.",
+      "absorbs": [
+        "POSTURE-001",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-054",
+        "POSTURE-078"
+      ],
+      "split_from": "CLUSTER-01",
+      "rationale": "At 128 chars the 'when/shall' future constructions and impersonal register read as carved-in-stone prophecy. Distinct from Ritual Pulse by its solitary, outside-time stance."
+    },
+    {
+      "label": "Fractured Whisper",
+      "behavior": "Syntax breaks mid-clause. Dashes, ellipses, false starts, abandoned predicates, sensory shards without subjects. Language interrupts itself as if the speaker lost the thread or was cut off. Momentum comes from what is torn away, not what is completed. The fragment implies a larger utterance shattered, overheard, or cut short. Register is haunted, volatile, or disoriented. Incompletion IS the meaning.",
+      "example": "She had the — no. The corridor was. Was already. Something the color of before. I think it was Tuesday when the.",
+      "absorbs": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-061",
+        "POSTURE-075"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "At 128 chars the broken syntax is unmistakable: dashes cutting words, missing predicates, trailing fragments. No other posture makes incompletion feel this deliberate."
+    },
+    {
+      "label": "Probing Paradox",
+      "behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+      "example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+      "absorbs": [
+        "POSTURE-011",
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-044",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-062",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "split_from": null,
+      "rationale": "At 128 chars the structural inversion is the signature: mirrored clauses, questions that answer themselves. No other posture makes meaning live exclusively in the pivot."
+    },
+    {
+      "label": "Ritual Pulse",
+      "behavior": "Language builds through collective rhythmic accumulation. Anaphora, parallel clauses, incantatory repetition, and first-person plural ('we') or second-person plural address structure the utterance as invocation, chant, or sermon. Pacing is measured and building. Register is liturgical, hortatory, or trance-like. The voice calls a congregation into being by assuming one already exists.",
+      "example": "By the rust we are bound. By the rust we are broken. Offer the machine its oil. Offer the hungry earth its due.",
+      "absorbs": [
+        "POSTURE-042",
+        "POSTURE-063",
+        "POSTURE-091"
+      ],
+      "split_from": "CLUSTER-01",
+      "rationale": "At 128 chars the anaphoric 'we' and parallel imperatives read as communal chant. Distinct from Solemn Oracle by collective address and rhythmic repetition rather than impersonal prophecy."
+    }
+  ],
+  "splits": [
+    {
+      "original_cluster": "CLUSTER-01 (Prophetic Declaration)",
+      "into": [
+        "Solemn Oracle",
+        "Ritual Pulse"
+      ],
+      "rationale": "The cluster's potential_splits show [001,020,054,078] as the tight oracle core and [042,063] as the chant pair with [091] as sermon. The cut falls between impersonal prophecy spoken from outside time (Oracle: archaic future tense, no first person, conditional fate) and collective liturgical address (Pulse: 'we' pronouns, anaphoric repetition, congregational exhortation). At 128 chars these produce unmistakably different textures. POSTURE-008 (Hyperbolic Flourish) and POSTURE-013 (Apocalyptic Warning) are reassigned to Manic Eruption and Directed Force respectively, where their energy and syntax belong."
+    },
+    {
+      "original_cluster": "CLUSTER-02 (Fragmented Rupture / Commanding Directive / Manic Eruption)",
+      "into": [
+        "Fractured Whisper",
+        "Directed Force",
+        "Manic Eruption"
+      ],
+      "rationale": "At 18 members and agreement 1.46, this cluster contains three clearly distinct language modes. Cut 1: Fractured Whisper (002,022,039,055,075 plus disputed 061) — syntax breaks through ellipsis, dashes, abandoned clauses. Cut 2: Directed Force (003,032,035,048,059,074 plus 013 from C01) — imperative verbs, clipped commands, institutional urgency. Cut 3: Manic Eruption (006,019,046,052,067,083,089 plus 008 from C01) — run-on overflow, caps, breathless velocity. The contributor views consistently identified these three sub-populations: 'Breathless Fracture,' 'Urgent Imperative,' and 'Shattered Fragments' map cleanly onto the three resulting postures."
+    }
+  ],
+  "merges": [
+    {
+      "merged": [
+        "CLUSTER-06 (Relentless Inquiry)",
+        "CLUSTER-11 (Paradoxical Turn)"
+      ],
+      "into": "Probing Paradox",
+      "rationale": "At 128 chars, interrogative chains and paradoxical inversions share a structural signature: language that pressures the reader through turns rather than statements. POSTURE-062 (Dialectic Question) and POSTURE-086 (The Dialectician) already straddle both clusters. POSTURE-044's accusatory questions and POSTURE-090's self-eating riddles use the same mechanism — forcing the reader to hold two frames at once. The merge creates a posture defined by structural pressure (question or inversion) rather than by surface mood, which is more useful at 128-char scale."
+    },
+    {
+      "merged": [
+        "CLUSTER-12 (Narrative Fragment)",
+        "Fractured Whisper"
+      ],
+      "into": "Fractured Whisper",
+      "rationale": "POSTURE-061 (Narrative Fragment) is a disputed singleton whose contributor views place it in 'Fragmented Rupture.' Its truncated story-snippet structure ('She opened the door to find a room full of echoes') shares the incompletion-as-meaning mechanism with Fractured Whisper. At 128 chars both read as torn-from-context utterances."
+    },
+    {
+      "merged": [
+        "CLUSTER-13 (The Epitaph)",
+        "Compressed Stillness"
+      ],
+      "into": "Compressed Stillness",
+      "rationale": "POSTURE-084 (The Epitaph) is a disputed singleton whose contributor views assign it to 'Compressed Stillness' and 'Elegiac Drift.' Its monumental brevity ('Here slept a language...') matches the maximum-deletion principle of Compressed Stillness. At 128 chars, carved-in-stone finality and haiku-like silence share the same trust in white space."
+    }
+  ],
+  "collision_flags": [
+    {
+      "pair": [
+        "Fractured Whisper",
+        "Probing Paradox"
+      ],
+      "concern": "Both postures use compressed, structurally unusual syntax. Fractured Whisper breaks mid-clause; Probing Paradox mirrors and inverts clauses. At 128 chars a reader might perceive both as 'language doing something tricky with structure.' Mitigation: Fractured Whisper trails off (incompletion) while Probing Paradox completes with a sting (reversal). The emotional register differs — haunted vs intellectual — but monitor these in adjacency testing."
+    },
+    {
+      "pair": [
+        "Solemn Oracle",
+        "Ritual Pulse"
+      ],
+      "concern": "Both descend from CLUSTER-01 and share elevated, formal register with rhythmic pacing. At 128 chars a reader might hear both as 'grand archaic voice.' Mitigation: Oracle is impersonal and conditional ('When X, Y shall'), Pulse is collective and repetitive ('By X we are Y. By X we are Z'). The pronoun shift (no-person vs we) is the key differentiator. Place at least two postures between them in the final graph sequence."
+    },
+    {
+      "pair": [
+        "Clinical Detachment",
+        "Accumulative Inventory"
+      ],
+      "concern": "Both use flat, emotionless register with minimal verbs and noun-heavy syntax. At 128 chars both might read as 'lists of things observed without feeling.' Mitigation: Clinical uses passive voice, timestamps, Latinate diction, and analytical framing. Inventory uses raw noun-stacking without any framing apparatus. The presence or absence of institutional scaffolding (labels, references, measurements with units) is the tell."
+    }
+  ]
+}
