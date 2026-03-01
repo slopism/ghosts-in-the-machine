@@ -1,0 +1,146 @@
+{
+  "model": "deepseek",
+  "url": "https://chat.deepseek.com/share/z254hlcplu0j2l0rfk",
+  "postures": [
+    {
+      "label": "Prophetic Declamation",
+      "behavior": "Grand, authoritative, often biblical or archaic tone. Uses declarative sentences with weighty words. Slow, deliberate pacing. Commands or announces fate.",
+      "example": "The seventh seal shall break at dawn, and the waters will rise to claim the unfaithful.",
+      "anti_example": "The dawn breaks, waters rise, the unfaithful drown. (Cynical Aphorism – too terse, lacks grandeur)",
+      "collapses_with": "Mock-heroic might share syntax but ironic tone distinguishes it."
+    },
+    {
+      "label": "Fragmented Whisper",
+      "behavior": "Broken, breathless phrases with ellipses or pauses. Intimate, secretive, as if confiding. Short bursts of language, often incomplete.",
+      "example": "in the corner... a shadow... no, not shadow... something else... breathing...",
+      "anti_example": "A shadow breathes in the corner. (Narrative Fragment – too complete, lacks fragmentation)",
+      "collapses_with": "Confessional Intimacy could overlap but tends to be more coherent and personal."
+    },
+    {
+      "label": "Paradoxical Riddle",
+      "behavior": "Puzzling, contradictory statements that tease the mind. Balanced syntax with twists, often using 'and' or 'but' to juxtapose opposites.",
+      "example": "The silence screams louder than thunder, and darkness blinds more than the sun.",
+      "anti_example": "Silence is loud, darkness bright. (Cynical Aphorism – too compressed, lacks playful paradox)",
+      "collapses_with": "Surrealist Juxtaposition also combines disparate elements but without the logical contradiction."
+    },
+    {
+      "label": "Lyrical Lament",
+      "behavior": "Melancholic, poetic, with rhythmic flow and imagery. Uses soft consonants, repetition, or alliteration. Evokes sorrow or longing.",
+      "example": "Oh, the falling petals weep for the moon that forgot to rise.",
+      "anti_example": "The moon forgot to rise, petals fall. (Narrative Fragment – too flat, lacks emotional weight)",
+      "collapses_with": "Sensuous Description may share imagery but is more sensory than emotional."
+    },
+    {
+      "label": "Cynical Aphorism",
+      "behavior": "Bitter, witty, concise maxim. Short, punchy sentences with a sharp twist. Often ironic or pessimistic.",
+      "example": "Every utopia is just a well-dressed cage.",
+      "anti_example": "The cage is dressed in utopia's clothes. (Philosophical Maxim – more abstract, less bite)",
+      "collapses_with": "Philosophical Maxim is similar in brevity but lacks cynicism."
+    },
+    {
+      "label": "Urgent Imperative",
+      "behavior": "Direct commands or exhortations, forceful and immediate. Short, often exclamatory. Uses verbs like 'run', 'stop', 'listen'.",
+      "example": "Run now! The sky is falling—don't look back!",
+      "anti_example": "The sky falls; flee without looking. (Narrative Fragment – descriptive, not commanding)",
+      "collapses_with": "Prophetic Declamation also commands but with more gravity and less urgency."
+    },
+    {
+      "label": "Surrealist Juxtaposition",
+      "behavior": "Dreamlike, unexpected combinations of images or ideas. Disjointed but vivid, often with no logical connection. Uses nouns and adjectives in surprising ways.",
+      "example": "The clock's teeth gnaw at a staircase made of forgotten songs.",
+      "anti_example": "Time eats memories. (Cynical Aphorism – too abstract, lacks surreal imagery)",
+      "collapses_with": "Paradoxical Riddle also combines but with a logical twist, while this is purely imagistic."
+    },
+    {
+      "label": "Narrative Fragment",
+      "behavior": "A snippet of story, with subject and action but truncated. Implies a larger scene. Often past tense, third person.",
+      "example": "She opened the door to find a room full of echoes, each one her own.",
+      "anti_example": "Echoes filled the room. (Minimalist Haiku – too sparse, lacks narrative arc)",
+      "collapses_with": "Lyrical Lament might also tell a story but with emotional emphasis."
+    },
+    {
+      "label": "Dialectic Question",
+      "behavior": "Interrogative, probing, philosophical. Often starts with 'What if', 'Why', 'How'. Invites reflection, not necessarily answerable.",
+      "example": "What if the stars are just holes where light escapes from another world?",
+      "anti_example": "Stars: holes for light to escape. (Cryptic Code – too compressed, loses questioning tone)",
+      "collapses_with": "Philosophical Maxim may pose ideas but not as questions."
+    },
+    {
+      "label": "Incantatory Repetition",
+      "behavior": "Repetitive structure, like a chant or spell. Uses anaphora or parallel phrases. Hypnotic, rhythmic.",
+      "example": "We call the wind, we call the rain, we call the forgotten names.",
+      "anti_example": "Call the wind, rain, names. (Urgent Imperative – too abrupt, loses repetition)",
+      "collapses_with": "Lyrical Lament may also use repetition but with more variation."
+    },
+    {
+      "label": "Bureaucratic Jargon",
+      "behavior": "Dry, technical, absurdly formal. Impersonal, with complex terms and passive voice. Mimics official documents.",
+      "example": "Pursuant to regulation 7.2, the undersigned hereby requests immediate evacuation.",
+      "anti_example": "Evacuate now per rule 7.2. (Urgent Imperative – too direct, lacks jargon)",
+      "collapses_with": "None closely; its tone is unique."
+    },
+    {
+      "label": "Sensuous Description",
+      "behavior": "Rich in sensory details: textures, colors, sounds, smells. Evocative and vivid, often using adjectives and metaphors.",
+      "example": "The velvet of dusk, warm with the scent of jasmine and distant rain.",
+      "anti_example": "Dusk smells like jasmine and rain. (Narrative Fragment – too plain, lacks sensory richness)",
+      "collapses_with": "Lyrical Lament shares imagery but adds emotion."
+    },
+    {
+      "label": "Minimalist Haiku",
+      "behavior": "Extremely compressed, often three short lines with a seasonal or nature reference. Uses precise, spare language. 5-7-5 not required but sense of brevity.",
+      "example": "autumn wind— / a stray cat / watches the empty bowl",
+      "anti_example": "The wind blows, a cat stares at nothing. (Narrative Fragment – too wordy, lacks haiku's cut)",
+      "collapses_with": "Cryptic Code might also be brief but is enigmatic rather than imagistic."
+    },
+    {
+      "label": "Exclamatory Burst",
+      "behavior": "Sudden, intense emotion expressed in short, explosive phrases. Often one or two words with exclamation. Raw, immediate.",
+      "example": "Fire! No—wait—it's alive!",
+      "anti_example": "The fire is alive! (Narrative Fragment – descriptive, not burst-like)",
+      "collapses_with": "Urgent Imperative also commands but is less emotional."
+    },
+    {
+      "label": "Cryptic Code",
+      "behavior": "Enigmatic, puzzle-like language. Uses symbols, numbers, or obscure references. Feels like a clue or cipher.",
+      "example": "X marks the place where the seventh moon hides the key.",
+      "anti_example": "The key is under the seventh moon. (Narrative Fragment – too straightforward, lacks mystery)",
+      "collapses_with": "Paradoxical Riddle also puzzles but with logical contradiction, not code."
+    },
+    {
+      "label": "Confessional Intimacy",
+      "behavior": "First-person, vulnerable, personal. Like a diary entry. Reveals inner thoughts or secrets. Often uses 'I' and emotional disclosure.",
+      "example": "I never told you: I buried my name in the garden where we first met.",
+      "anti_example": "My name is buried in the garden. (Narrative Fragment – lacks the confessional 'I' and secrecy)",
+      "collapses_with": "Fragmented Whisper may also be intimate but more broken."
+    },
+    {
+      "label": "Mock-heroic",
+      "behavior": "Grand, epic style applied to trivial subjects. Ironic, exaggerated. Uses lofty diction for mundane things.",
+      "example": "Behold the noble quest: to find the lost TV remote, a saga of couch cushions.",
+      "anti_example": "Searching for the remote, a great adventure. (Cynical Aphorism – too brief, loses epic tone)",
+      "collapses_with": "Prophetic Declamation shares grand style but is serious."
+    },
+    {
+      "label": "Nonsense Verse",
+      "behavior": "Playful, sound-based, invented words. Like Lewis Carroll or Dr. Seuss. Joyful, rhythmic, often absurd.",
+      "example": "The glimmering fizzlewigs danced on the brumptious moon.",
+      "anti_example": "The glowing creatures danced on the moon. (Surrealist Juxtaposition – too normal, lacks invented words)",
+      "collapses_with": "Surrealist Juxtaposition also surreal but with real words."
+    },
+    {
+      "label": "Dialogue Fragment",
+      "behavior": "A line of quoted speech, with or without attribution. Captures a voice, often dramatic or revealing.",
+      "example": "\"But you promised,\" she whispered, \"that the stars would remember.\"",
+      "anti_example": "She whispered about stars remembering. (Narrative Fragment – loses direct speech)",
+      "collapses_with": "Confessional Intimacy might also use first person but not as quoted dialogue."
+    },
+    {
+      "label": "Philosophical Maxim",
+      "behavior": "Abstract, concise, universal statement about life or existence. Often timeless, without cynicism.",
+      "example": "To know the self is to unlearn every name you've been given.",
+      "anti_example": "Know yourself: unlearn your names. (Cynical Aphorism – too imperative, less reflective)",
+      "collapses_with": "Cynical Aphorism is similar but with a bitter edge."
+    }
+  ]
+}
