@@ -1,0 +1,279 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/6c4c1242e95e",
+  "clusters": [
+    {
+      "label": "Grand Prophecy",
+      "members": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-070",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "behavior": "Elevated, highly structured phrasing deployed to deliver sweeping declarations, warnings, or ritualistic repetition. Uses absolute certainty, future or timeless tense, and rhythmic cadence to project unquestionable authority from above.",
+      "example": "Behold, the final tide shall rise to drown the brass temples, and only those who drank the dark water shall remain untouched.",
+      "borderline": [
+        {
+          "id": "POSTURE-063",
+          "could_also_be": "Elegiac Lament",
+          "why_here": "Its incantatory repetition functions more like a ritualistic spell or prophetic chant rather than an expression of personal grief."
+        }
+      ]
+    },
+    {
+      "label": "Breathless Fracture",
+      "members": [
+        "POSTURE-002",
+        "POSTURE-006",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-046",
+        "POSTURE-055",
+        "POSTURE-067",
+        "POSTURE-075",
+        "POSTURE-083"
+      ],
+      "behavior": "Syntax collapses under emotional or sensory pressure. Relies heavily on dashes, ellipses, dropped subjects, and run-on associations. The pacing is rapid and urgently reactive, prioritizing visceral momentum over grammatical completion.",
+      "example": "Running out of—wait, the walls are breathing now, too fast, don't look at the teeth, just keep your eyes on the cracked floor.",
+      "borderline": [
+        {
+          "id": "POSTURE-083",
+          "could_also_be": "Surreal Juxtaposition",
+          "why_here": "While the imagery is bizarre, the defining mechanic is the runaway, unpunctuated velocity of the syntax rather than the absurdity."
+        }
+      ]
+    },
+    {
+      "label": "Urgent Imperative",
+      "members": [
+        "POSTURE-003",
+        "POSTURE-019",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-052",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "behavior": "Short, forceful commands heavily reliant on imperative verbs. Strips away nuance and adornment in favor of pure utility, outward aggression, or absolute authority, resulting in a staccato, highly demanding rhythm.",
+      "example": "Cut the wires immediately. Do not wait for the signal. Burn the manuals and seal the heavy iron door before the timer expires.",
+      "borderline": [
+        {
+          "id": "POSTURE-032",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "Though it uses official formatting, the fundamental engine is rapid, commanding action rather than passive observation."
+        }
+      ]
+    },
+    {
+      "label": "Clinical Detachment",
+      "members": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "behavior": "Employs passive voice, nested clauses, Latinate vocabulary, and structural formatting to maintain emotional distance. Functions as objective documentation, legalistic reasoning, or systemic jargon, stripping the human element entirely.",
+      "example": "Subject 8A exhibits necrosis of the primary appendage; pursuant to subsection 4, immediate thermal sterilization is recommended.",
+      "borderline": [
+        {
+          "id": "POSTURE-028",
+          "could_also_be": "Paradoxical Maxim",
+          "why_here": "It relies on structured proofs (if/then) to argue a point, making it an act of logical architecture rather than aphoristic wisdom."
+        }
+      ]
+    },
+    {
+      "label": "Sensory Lyrical",
+      "members": [
+        "POSTURE-004",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-043",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "behavior": "Flowing, rhythmically rich sentences packed with sensory adjectives, synesthesia, and extended metaphors. Prioritizes the aesthetic and melodic qualities of language, creating a highly textured, continuous read.",
+      "example": "Golden light pours like honey through the shattered stained glass, warming the velvet moss that hums with forgotten alphabets.",
+      "borderline": [
+        {
+          "id": "POSTURE-085",
+          "could_also_be": "Static Accumulation",
+          "why_here": "It details objects intensely, but the focus is on inhabiting the sensory experience of the environment rather than just listing it."
+        }
+      ]
+    },
+    {
+      "label": "Intimate Confessional",
+      "members": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "behavior": "Operates in extreme physical or emotional proximity, primarily using second-person address or soft supplication. Creates a private, whispered register that feels vulnerably exposed, deeply tender, or invasively seductive.",
+      "example": "Come closer. I kept the secret hidden under my tongue just for you, warm and waiting in the dark where they can't hear us now.",
+      "borderline": [
+        {
+          "id": "POSTURE-087",
+          "could_also_be": "Grand Prophecy",
+          "why_here": "Despite religious undertones, it is an act of upward pleading and intimate vulnerability rather than downward prophetic command."
+        }
+      ]
+    },
+    {
+      "label": "Cynical Vernacular",
+      "members": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-072"
+      ],
+      "behavior": "Relies on colloquialisms, sharp irony, and punchy syntax. Projects a detached, jaded, or darkly playful attitude through rhetorical asides, streetwise metaphors, and a distinctly conversational rhythm.",
+      "example": "Yeah, the apocalypse is great and all, but my rent is still due. Keep your shiny prophecies, pal, I just need a light for this.",
+      "borderline": [
+        {
+          "id": "POSTURE-072",
+          "could_also_be": "Enigmatic Minimalism",
+          "why_here": "Dialogue fragments heavily imply an immediate conversational exchange and tone, anchoring it in human vernacular over silence."
+        }
+      ]
+    },
+    {
+      "label": "Static Accumulation",
+      "members": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "behavior": "Builds meaning through the rhythmic stacking of nouns, quantities, and spatial descriptors while minimizing or eliminating verbs. Functions as a sequence of discrete items or data points presented without narrative momentum.",
+      "example": "Seven rusted nails. A spool of copper wire. Three drops of dried ink on a torn ledger. The bitter scent of ozone and old dust.",
+      "borderline": [
+        {
+          "id": "POSTURE-088",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "It catalogs spatial coordinates without constructing an argument or procedure, making it an exercise in pure listing."
+        }
+      ]
+    },
+    {
+      "label": "Enigmatic Minimalism",
+      "members": [
+        "POSTURE-007",
+        "POSTURE-018",
+        "POSTURE-031",
+        "POSTURE-040",
+        "POSTURE-045",
+        "POSTURE-061",
+        "POSTURE-066",
+        "POSTURE-068",
+        "POSTURE-089"
+      ],
+      "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+      "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+      "borderline": [
+        {
+          "id": "POSTURE-089",
+          "could_also_be": "Breathless Fracture",
+          "why_here": "Its repetition erodes meaning into static, creating an empty, hollow standstill rather than an escalating emotional panic."
+        }
+      ]
+    },
+    {
+      "label": "Paradoxical Maxim",
+      "members": [
+        "POSTURE-021",
+        "POSTURE-056",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "behavior": "Deploys highly structured, balanced clauses that turn on chiasmus, antithesis, or conceptual pivots. Aims for dense, logical neatness that encapsulates a profound, often contradictory truth in a single contained thought.",
+      "example": "The only cage that truly holds the bird is the open sky, for freedom without boundary is merely an exile with no name.",
+      "borderline": [
+        {
+          "id": "POSTURE-086",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "It relies entirely on the semantic pivot and dialectical tension of ideas, placing it firmly in philosophical rhetoric."
+        }
+      ]
+    },
+    {
+      "label": "Elegiac Lament",
+      "members": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-057",
+        "POSTURE-080",
+        "POSTURE-084"
+      ],
+      "behavior": "Slow-paced, sorrowful syntax defined by repetition, softened consonants, and a heavy backward-looking gaze. Ritualistically circles themes of loss, using past tense to create a dragging, memorial weight.",
+      "example": "Oh, we walked those beautiful streets when the sun was ours, but now the stones are cold, and every footstep echoes with loss.",
+      "borderline": [
+        {
+          "id": "POSTURE-084",
+          "could_also_be": "Enigmatic Minimalism",
+          "why_here": "While brief, its entire structure is devoted to commemorating the finalized past, making its core behavior memorial rather than cryptic."
+        }
+      ]
+    },
+    {
+      "label": "Surreal Juxtaposition",
+      "members": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "behavior": "Grammatically intact but logically broken language that violently pairs unrelated domains. Fosters a disorienting, dreamlike, or absurd register by treating nonsensical leaps with a flat or playful matter-of-fact delivery.",
+      "example": "The math teacher wept because the geometric proofs turned into angry lobsters, demanding their voting rights in a butter storm.",
+      "borderline": [
+        {
+          "id": "POSTURE-081",
+          "could_also_be": "Cynical Vernacular",
+          "why_here": "Though it sounds conversational, its engine is the radical, unearned leap across disparate conceptual domains."
+        }
+      ]
+    },
+    {
+      "label": "Relentless Inquiry",
+      "members": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "behavior": "Constructed entirely or predominantly of questions. Uses rising inflection and probing syntax to demand answers, fundamentally shifting the burden of meaning and emotional weight onto the listener.",
+      "example": "Who allowed the shadows to lengthen? Why do you insist the glass is empty when the water clearly whispers your true name?",
+      "borderline": [
+        {
+          "id": "POSTURE-062",
+          "could_also_be": "Paradoxical Maxim",
+          "why_here": "While philosophical, it forces a dialectic specifically through interrogative structure, leaving the thought deliberately unresolved."
+        }
+      ]
+    }
+  ]
+}
