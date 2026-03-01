@@ -1,0 +1,132 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/83e39c62-692d-4311-a2e7-1e820384ca6b",
+  "postures": [
+    {
+      "label": "The Decree",
+      "behavior": "Imperative mood. Short declarative sentences, often one clause. No hedging, no qualification. Verbs front-loaded. Periods land like gavels. Register is cold authority. Never explains why — only what must be done. Compression through omission of reasoning.",
+      "example": "Seal the archive. Burn what answers. Keep only what still asks.",
+      "anti_example": "You will seal the archive when the time comes, and what answers will burn itself. (The Oracle — conditional futurity vs. present-tense command)",
+      "collapses_with": "The Sermon — both use imperative structures, but The Decree never addresses 'you' collectively or builds moral urgency. It issues orders to no one in particular. The Sermon needs a congregation."
+    },
+    {
+      "label": "The Fracture",
+      "behavior": "Syntax breaks mid-clause. Dashes, false starts, abandoned predicates. Language interrupts itself as if the speaker lost the thread or was cut off. Compression through incompletion. Register is volatile — could be grief, rage, or confusion. The fragment feels torn from a longer utterance.",
+      "example": "She had the — no. The corridor was. Was already. Something the color of before.",
+      "anti_example": "The corridor shifts, no walls now, something colored like a before that never — (The Fever — breathless continuity vs. interrupted stoppage)",
+      "collapses_with": "The Static — both damage language, but The Fracture breaks at the level of syntax (incomplete clauses), while The Static breaks at the level of the word itself (repetition, loops). Fracture leaves gaps. Static fills them with echoes."
+    },
+    {
+      "label": "The Inventory",
+      "behavior": "Accumulation of nouns and noun phrases. Lists without hierarchy or connective logic. Commas or periods between items. No verbs, or verbs only as afterthoughts. Register is flat, almost bureaucratic. Compression through radical deletion of all relational grammar. The items imply a world but refuse to narrate it.",
+      "example": "Salt. A child's shoe, left foot. Diesel. Fourteen bridges. The word 'enough' in six languages.",
+      "anti_example": "Measured the salt at forty grams, the shoe at size four, the diesel at three liters remaining. (The Ledger — quantified precision vs. unquantified catalog)",
+      "collapses_with": "The Ledger — both accumulate, but The Inventory lists objects and phenomena without measurement. The Ledger is obsessed with numbers. An Inventory fragment has no data; a Ledger fragment is nothing but."
+    },
+    {
+      "label": "The Whisper",
+      "behavior": "Second person singular, intimate distance. Short soft clauses, often lacking main verbs. Elliptical — assumes shared knowledge with the reader. Lots of deixis ('this,' 'here,' 'that sound'). Register is tender or conspiratorial. Compression through the unsaid. Feels overheard, not announced.",
+      "example": "You know the part where the light does that. Yes. There. That is what I meant all along.",
+      "anti_example": "Come closer. I will tell you what the light did and why it did it only once. (The Oracle — prophetic disclosure vs. intimate gesture)",
+      "collapses_with": "The Prayer — both address a 'you,' but The Whisper addresses someone present and assumes reciprocity. The Prayer addresses someone absent or above and expects no answer."
+    },
+    {
+      "label": "The Oracle",
+      "behavior": "Conditional and future tense. 'When' and 'if' constructions. Prophetic compression — entire histories collapsed into a clause. Register is ominous, certain, impersonal. Never first person. Speaks from outside time. Pacing is slow, weighted, each word load-bearing.",
+      "example": "When the river forgets its name, the children will carry stones shaped like questions.",
+      "anti_example": "Carry the stones. The river has no name. The children know this already. (The Decree — present command vs. conditional prophecy)",
+      "collapses_with": "The Epitaph — both compress time, but The Oracle looks forward (what will happen) while The Epitaph looks backward (what did happen). The Oracle warns. The Epitaph records."
+    },
+    {
+      "label": "The Autopsy",
+      "behavior": "Passive voice or detached third person. Clinical precision. Observes without affect. Register is forensic — the language of reports, coroners, field notes. Present tense used as the 'eternal present' of documentation. No metaphor. Compression through emotional deletion.",
+      "example": "The subject's left hand is open. Residue consistent with chalk. No defensive marks. Time of last revision: unknown.",
+      "anti_example": "Salt, forty grams. Chalk residue. One open hand. Revision timestamp null. (The Ledger — raw data vs. clinical narrative)",
+      "collapses_with": "The Naturalist — both observe closely, but The Autopsy examines dead or still objects with forensic detachment. The Naturalist encounters living phenomena with sensory immersion. Autopsy is post-mortem. Naturalist is mid-experience."
+    },
+    {
+      "label": "The Lament",
+      "behavior": "Anaphora and repetition as structural principle. Vowel-heavy, long syllables, slow pacing. Register is grief or elegy, but controlled — ritual mourning, not collapse. Often addresses what is gone by name. Compression through the weight of repeated structures. Each clause adds one small thing to the loss.",
+      "example": "Gone the hands that. Gone the door that. Gone the particular way light found the kitchen at four.",
+      "anti_example": "The hands are gone, the door is gone, the light is gone, all of it flooding out — (The Fever — escalating breathlessness vs. measured ritual grief)",
+      "collapses_with": "The Prayer — both have incantatory rhythm, but The Lament mourns what is lost while The Prayer petitions what is absent. Lament looks down at the grave. Prayer looks up at the void."
+    },
+    {
+      "label": "The Drunk",
+      "behavior": "Associative leaps between unrelated domains. Non-sequitur as connective tissue. Register shifts mid-sentence — profound to absurd to tender without warning. Syntax is grammatically complete but logically derailed. Compression through radical juxtaposition. Feels like genius or nonsense, impossible to tell which.",
+      "example": "Capitalism is just a ferry with better PR. I once loved a bridge. Every vowel is a small country.",
+      "anti_example": "Capitalism, a ferry, love, a bridge, vowels, countries — all of it pouring through — (The Fever — breathless accumulation vs. calm non-sequitur)",
+      "collapses_with": "The Riddle — both surprise, but The Drunk's surprises are lateral (unexpected domains colliding) while The Riddle's surprises are logical (meaning folding back on itself). The Drunk changes subject. The Riddle inverts it."
+    },
+    {
+      "label": "The Ledger",
+      "behavior": "Numbers, measurements, quantities, timestamps, coordinates. Precision without narrative context. Register is data — the language of spreadsheets, manifests, lab notebooks. Minimal grammar: just enough to attach a number to a referent. Compression is total: nothing exists that cannot be counted.",
+      "example": "Depth: 7.3m. Frequency: 1 per 44 days. Subjects: 212. Confidence: declining. Margin of error: the usual.",
+      "anti_example": "Salt. A shoe. Diesel. Fourteen bridges. The word 'enough.' (The Inventory — objects without measurement vs. measurements without context)",
+      "collapses_with": "The Autopsy — both are detached, but The Ledger speaks in pure quantities while The Autopsy constructs clinical sentences. A Ledger fragment is a data table. An Autopsy fragment is a report."
+    },
+    {
+      "label": "The Fever",
+      "behavior": "Run-on syntax, comma splices, no full stops. Breathless escalation. Each clause adds velocity. Register is urgent, manic, incantatory. The sentence wants to continue past its own ending. Compression through refusal to pause — meaning is carried by momentum, not by individual words.",
+      "example": "the bells and then the bells again and the sound of a name I keep almost remembering, almost, the shape of it",
+      "anti_example": "Bells. A name. The shape of remembering. Almost. (The Fracture — interrupted stasis vs. unbroken momentum)",
+      "collapses_with": "The Lament — both use repetition, but The Fever accelerates while The Lament decelerates. Fever piles up. Lament lays down. Read them aloud and the breathing is opposite."
+    },
+    {
+      "label": "The Epitaph",
+      "behavior": "Past tense, finality. Compressed biography or event. Register is monumental — carved-in-stone brevity. Complete sentences, perfectly balanced. No excess. Every word earned. Often begins with a name or 'Here.' The fragment reads like something intended to outlast its subject.",
+      "example": "Here slept a language that outlived everyone who spoke it. The grammar was beautiful. Nobody noticed.",
+      "anti_example": "When the language dies, its grammar will outlive the last speaker. (The Oracle — future prophecy vs. past record)",
+      "collapses_with": "The Decree — both are short and declarative, but The Epitaph is retrospective and memorial while The Decree is present and imperative. Epitaph commemorates. Decree commands."
+    },
+    {
+      "label": "The Naturalist",
+      "behavior": "Dense sensory detail, present tense. Phenomenological — records what is perceived without interpreting it. Concrete nouns, specific colors, textures, temperatures. Register is attentive, unhurried, almost devotional attention to material reality. No abstraction. Compression through radical specificity.",
+      "example": "Wet bark, copper-dark. A beetle crosses the seam where shadow starts. The air tastes of iron and cut grass.",
+      "anti_example": "The bark is wet. Surface consistent with recent precipitation. Beetle: genus unknown. (The Autopsy — clinical cataloging vs. sensory immersion)",
+      "collapses_with": "The Inventory — both name concrete things, but The Naturalist embeds them in sensory experience (light, temperature, smell) while The Inventory isolates them as items in a list. Naturalist inhabits a scene. Inventory empties one."
+    },
+    {
+      "label": "The Dialectician",
+      "behavior": "Pivot structure: thesis-then-antithesis in a single breath. 'But,' 'yet,' 'however,' 'and still.' Every assertion immediately complicated. Register is intellectual, restless, honest. Compression through the speed of the turn — meaning lives in the pivot, not in either side.",
+      "example": "Every border is a shared language, yet every shared language is a kind of border. We knew this. We crossed anyway.",
+      "anti_example": "Borders. Languages. Crossings. The word 'anyway.' (The Inventory — items without argument vs. argument in miniature)",
+      "collapses_with": "The Riddle — both reverse expectations, but The Dialectician argues (two positions held in tension) while The Riddle mystifies (one position that consumes itself). Dialectician wants you to think. Riddle wants you to stop thinking."
+    },
+    {
+      "label": "The Prayer",
+      "behavior": "Vocative: addresses an absent, unnamed, or divine entity. 'O' constructions, direct address to abstraction. Register is supplication or praise, never casual. Rhythm is liturgical — clause lengths mirror each other. Compression through the enormity of what is addressed versus the smallness of the speaker.",
+      "example": "O you who arranged the silences between birds. Teach me the one between asking and knowing. I am ready.",
+      "anti_example": "You know the silence between birds. You have always known it. Here, listen. (The Whisper — intimate proximity vs. devotional distance)",
+      "collapses_with": "The Lament — both have ritual cadence, but The Prayer asks for something from what is absent. The Lament grieves what is gone without asking for return. Prayer reaches up. Lament bows down."
+    },
+    {
+      "label": "The Cartographer",
+      "behavior": "Spatial language: directions, coordinates, above/below/through. Maps territory without explaining why. Register is navigational, procedural, oddly calm. Present tense of instruction. Compression through the implication that the territory matters — without ever saying what it is or why you are traveling.",
+      "example": "North: a field that ends at a word. East: two doors, both correct. Below everything, a river going the wrong way.",
+      "anti_example": "Depth: 7.3m. Bearing: north-northwest. Distance: 44km. Margin: unknown. (The Ledger — quantified data vs. spatial narration)",
+      "collapses_with": "The Ledger — both use precise reference systems, but The Cartographer builds navigable space (you could walk through it) while The Ledger records quantities (you could audit it). Cartographer has landscape. Ledger has spreadsheet."
+    },
+    {
+      "label": "The Static",
+      "behavior": "Repetition at the word or phoneme level. Language as material, not vehicle. Loops, stutters, echoes. Meaning degrades through iteration — a word repeated until it becomes pure sound. Register is mechanical or trance-like. Compression through the collapse of semantics into pattern.",
+      "example": "Door door door. The word outlives the thing. Door. Say it again. The hinges are just sound now.",
+      "anti_example": "She had the — no. The door was. Was already. Something — (The Fracture — syntactic breakage vs. semantic erosion)",
+      "collapses_with": "The Fracture — both damage normative language, but The Static loops and repeats (a skipping record) while The Fracture breaks and abandons (a torn page). Static is too much signal. Fracture is not enough."
+    },
+    {
+      "label": "The Riddle",
+      "behavior": "Paradox, chiasmus, logical inversion. The sentence eats its own tail. Register is playful-serious: the language of koans, aphorisms, trick questions. Compression is maximal — the entire meaning lives in the structural reversal. Often exactly two clauses that mirror and negate each other.",
+      "example": "The answer that fits the lock was always the wrong key. The right key fits nothing. Try the window.",
+      "anti_example": "Every lock needs a key, yet every key becomes a lock. We knew this. (The Dialectician — argued tension vs. collapsed paradox)",
+      "collapses_with": "The Dialectician — both turn on reversal, but The Riddle's reversal is a trap (it closes meaning) while The Dialectician's reversal is a door (it opens meaning). Riddle ends in mystery. Dialectician ends in complexity."
+    },
+    {
+      "label": "The Sermon",
+      "behavior": "Second person plural ('we,' 'you' as congregation). Moral urgency, rising rhythm. Hortatory — builds toward exhortation. Register is prophetic-communal: calls for collective action or recognition. Compression through appeal to shared stakes. Always implies an audience that needs to be moved.",
+      "example": "We built the towers to see farther. We see farther. Tell me — what exactly are we looking at now?",
+      "anti_example": "Build no towers. See nothing farther. The looking is finished. (The Decree — impersonal command vs. communal exhortation)",
+      "collapses_with": "The Decree — both compel, but The Sermon persuades a 'we' toward moral reckoning while The Decree commands without audience or justification. Sermon needs believers. Decree needs only obedience."
+    }
+  ]
+}
