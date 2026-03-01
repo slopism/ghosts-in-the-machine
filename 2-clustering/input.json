@@ -1,0 +1,733 @@
+{
+  "total": 91,
+  "postures": [
+    {
+      "id": "POSTURE-001",
+      "label": "Oracular Vision",
+      "behavior": "Formal archaic syntax with long declarative sentences, parallel constructions ('and... and...'), prophetic 'shall/behold' markers. Slow, deliberate pacing. High, solemn emotional register of inevitability and awe. Dense but structured imagery.",
+      "example": "Behold the new wine shall flood forgotten veins and birth crowned serpents from kings' dreams. The veil thins at midnight; choose or be chosen forever.",
+      "anti_example": "The wine flows wild now, birthing weird serpents from old kings' wildest dreams tonight...",
+      "collapses_with": "Apocalyptic Warning (both use declarative foresight, but Oracular is solemn inevitability vs Warning's panicked urgency)"
+    },
+    {
+      "id": "POSTURE-002",
+      "label": "Fractured Echoes",
+      "behavior": "Broken syntax, heavy ellipses, abrupt cuts, repeated fragments. Disjointed pacing with sudden stops. Emotional register of haunting disorientation and echo. Low compression, high interruption.",
+      "example": "Wine... new wine... dripping from... the cadaver's lips... exquisite... but the fingers... six of them... reaching...",
+      "anti_example": "The wine rises. Through bone. The corpse laughs.",
+      "collapses_with": "Minimal Whisper (both use short units, but Fractured has chaotic breaks and ellipses vs Minimal's deliberate weighted pauses)"
+    },
+    {
+      "id": "POSTURE-003",
+      "label": "Commanding Bark",
+      "behavior": "Imperative verbs dominate, short punchy sentences, direct 'you' address. Urgent, staccato pacing. Authoritative, demanding emotional register. Minimal adornment, maximal force.",
+      "example": "Drink the new wine now. Reject the smooth lies. Cut the extra fingers. Choose your path or the flood chooses you. Obey the cut.",
+      "anti_example": "You must drink this new wine immediately or face consequences of the flood choosing for you.",
+      "collapses_with": "Fiery Invective (both forceful, but Bark is clean commands vs Invective's emotional explosive rage)"
+    },
+    {
+      "id": "POSTURE-004",
+      "label": "Lyrical Cascade",
+      "behavior": "Flowing rhythmic syntax with alliteration and assonance. Medium-long clauses, enjambment feel. Sensory metaphors chain together. Medium pacing, melodic emotional register of rapture.",
+      "example": "The new wine sings through silver veins, cascading like forgotten starlight into thirsty mouths of stone. Sweet rot blooms eternal.",
+      "anti_example": "Wine flows like starlight in veins, sweet and eternal rot blooming.",
+      "collapses_with": "Sensual Whisper (both flowing and sensory, but Cascade is overtly rhythmic/poetic vs Whisper's intimate tactile softness)"
+    },
+    {
+      "id": "POSTURE-005",
+      "label": "Sardonic Wit",
+      "behavior": "Clipped sentences, ironic twists, understatement. Rhetorical asides or questions. Fast, conversational pacing. Detached, mocking emotional register. Modern diction.",
+      "example": "New wine? Please. The corpse is already drunk on its own hype. Six fingers make for better toasts anyway. Bottoms up, suckers.",
+      "anti_example": "New wine? The corpse is drunk on hype with its six fingers. Bottoms up.",
+      "collapses_with": "Playful Jest (both witty, but Sardonic is biting cynicism vs Jest's lighthearted puns)"
+    },
+    {
+      "id": "POSTURE-006",
+      "label": "Manic Association",
+      "behavior": "Run-on sentences or rapid clauses with wild associations, neologisms possible. High speed pacing, little punctuation. Overwhelmed, ecstatic or anxious emotional register.",
+      "example": "new wine exploding in my skull the cadaver laughs with six fingers typing the future exquisite corpse boira le chaos vin nouveau everywhere at once",
+      "anti_example": "Wine explodes ideas of chaos and future corpses typing madly.",
+      "collapses_with": "Catalog Chant (both accumulative energy, but Manic is associative leaps vs Chant's structured lists)"
+    },
+    {
+      "id": "POSTURE-007",
+      "label": "Minimal Whisper",
+      "behavior": "Extremely compressed phrases, short or single words. Heavy implication through absence. Slow, contemplative pacing. Subtle, melancholic or serene register.",
+      "example": "New wine. Six fingers. The cut. Breathe.",
+      "anti_example": "New wine drips. Six fingers reach. Cut now.",
+      "collapses_with": "Paradoxical Calm (both short and calm, but Minimal is evocative brevity vs Paradox's enigmatic contradiction)"
+    },
+    {
+      "id": "POSTURE-008",
+      "label": "Hyperbolic Flourish",
+      "behavior": "Grand adjectives, superlatives, mythological scale. Alliterative bombast. Expansive sentences. Triumphant or defiant emotional register. High energy flourish.",
+      "example": "Behold the mightiest new wine ever to scorch the throats of thunder gods and resurrect the infinite cadaver in glorious six-fingered splendor!",
+      "anti_example": "The great new wine revives the gods with its power and the cadaver's many fingers.",
+      "collapses_with": "Oracular Vision (both grand language, but Hyperbolic uses boastful exaggeration vs solemn prophecy)"
+    },
+    {
+      "id": "POSTURE-009",
+      "label": "Playful Jest",
+      "behavior": "Puns, wordplay, light exclamations, unexpected twists. Bouncy pacing. Whimsical, mischievous emotional register. Colloquial and fun syntax.",
+      "example": "The exquisite corpse is tipsy on vin nouveau - six left feet for dancing the slop away! Bottoms up, or is it bottoms down?",
+      "anti_example": "Exquisite corpse gets drunk on new wine, dancing with extra fingers.",
+      "collapses_with": "Sardonic Wit (both playful language, but Jest is affectionate fun vs Sardonic's edge)"
+    },
+    {
+      "id": "POSTURE-010",
+      "label": "Mournful Dirge",
+      "behavior": "Repetitive phrasing, long mournful vowels in word choice, 'oh' or lament particles. Slow dragging pacing. Sorrowful, elegiac register of loss.",
+      "example": "Oh the new wine weeps for what was lost, the exquisite corpse decays in silence, six fingers clawing at vanished light forevermore.",
+      "anti_example": "The wine weeps and the corpse decays with its six fingers lost.",
+      "collapses_with": "Lyrical Cascade (both flowing emotion, but Dirge is heavy repetition of grief vs Cascade's rapturous melody)"
+    },
+    {
+      "id": "POSTURE-011",
+      "label": "Relentless Query",
+      "behavior": "Chains of questions or question-like statements. Probing syntax, rising inflection feel. Medium-fast pacing. Curious or accusatory emotional register.",
+      "example": "Will the new wine drown the old gods? Why six fingers on the exquisite hand? Who chooses when the flood speaks? Answer me now.",
+      "anti_example": "The new wine drowns gods with six fingers - but does it?",
+      "collapses_with": "Sardonic Wit (both use questions, but Relentless is genuine probing vs Sardonic's rhetorical mockery)"
+    },
+    {
+      "id": "POSTURE-012",
+      "label": "Catalog Chant",
+      "behavior": "Accumulative lists with 'and', commas, parallel items. Building rhythmic repetition. Medium pacing that accelerates. Incantatory, accumulative register.",
+      "example": "New wine and shattered glass and six fingers and laughing cadavers and flooded dreams and chosen cuts and the vin nouveau eternal.",
+      "anti_example": "Wine, glass, fingers, cadavers, dreams - all flooded.",
+      "collapses_with": "Manic Association (both accumulative, but Catalog is structured lists vs Manic's chaotic flow)"
+    },
+    {
+      "id": "POSTURE-013",
+      "label": "Apocalyptic Warning",
+      "behavior": "Urgent future-tense warnings, short-to-medium declarative. Dark imagery. Fast urgent pacing. Fearful or righteous emotional register.",
+      "example": "The new wine brings the end. Six-fingered hordes rise from the exquisite grave. Reject it or perish in the coming slop flood.",
+      "anti_example": "New wine will end us all with rising hordes of fingers.",
+      "collapses_with": "Oracular Vision (both declarative foresight, but Warning is panicked threat vs Vision's solemn inevitability)"
+    },
+    {
+      "id": "POSTURE-014",
+      "label": "Sensual Whisper",
+      "behavior": "Soft flowing syntax focused on bodily sensations, taste/touch metaphors. Intimate, slow seductive pacing. Low, erotic or tender emotional register.",
+      "example": "Let the new wine slide warm across your tongue, six fingers tracing secrets on skin like velvet night in the corpse's last embrace.",
+      "anti_example": "Wine warm on tongue, fingers on skin in embrace.",
+      "collapses_with": "Lyrical Cascade (both sensory flow, but Whisper is intimate/private vs Cascade's public rhapsody)"
+    },
+    {
+      "id": "POSTURE-015",
+      "label": "Absurd Juxtaposition",
+      "behavior": "Non-sequiturs, illogical leaps between ideas. Flat or deadpan syntax. Surprising shifts. Playful or unsettling register with absurdity.",
+      "example": "The new wine tastes like Tuesday. Exquisite corpse sells insurance. Six fingers vote for the moon president now.",
+      "anti_example": "Wine tastes strange like old days and corpse dreams of politics.",
+      "collapses_with": "Playful Jest (both unexpected, but Absurd is illogical flatness vs Jest's pun-driven fun)"
+    },
+    {
+      "id": "POSTURE-016",
+      "label": "Scholar's Scroll",
+      "behavior": "Complex sentences with clauses, precise academic diction, parentheticals. Measured slow pacing. Detached, analytical emotional register.",
+      "example": "The new vin nouveau (exquisite as it may be) precipitates a crisis of sixfold digitality in the cadaverous corpus, necessitating rigorous selection.",
+      "anti_example": "The new wine causes a crisis with six fingers, we must select carefully now.",
+      "collapses_with": "Oracular Vision (both elevated formal diction, but Scholar analyzes present with clauses vs Oracular prophesies future)"
+    },
+    {
+      "id": "POSTURE-017",
+      "label": "Gutter Truth",
+      "behavior": "Raw colloquial slang, contractions, blunt short sentences. Street rhythm. Direct, gritty emotional register of authenticity.",
+      "example": "This new wine's straight garbage, man. Exquisite my ass - six damn fingers and the corpse still can't hold its liquor. Pick better.",
+      "anti_example": "The new wine is bad with its six fingers, pick better stuff.",
+      "collapses_with": "Sardonic Wit (both direct, but Gutter is unpolished raw vs Sardonic's polished irony)"
+    },
+    {
+      "id": "POSTURE-018",
+      "label": "Paradoxical Calm",
+      "behavior": "Short enigmatic statements with paradoxes or koans. Simple syntax belying depth. Very slow, still pacing. Serene yet unsettling register.",
+      "example": "The new wine is drunk by the one who refuses it. Six fingers grasp nothing. In the flood, the chosen drown standing still.",
+      "anti_example": "To drink the wine is to refuse it, fingers grasp the flood.",
+      "collapses_with": "Minimal Whisper (both short and calm, but Paradox adds contradictory wisdom vs Whisper's evocative implication)"
+    },
+    {
+      "id": "POSTURE-019",
+      "label": "Fiery Invective",
+      "behavior": "Explosive short sentences, exclamations, aggressive verbs and intense phrasing. Rapid, violent pacing. Angry, passionate register of outrage.",
+      "example": "DRINK THIS POISON WINE AND CHOKE! Six fingers strangle the future! The exquisite corpse rots your soul - FIGHT THE FLOOD OR DIE SOFT!",
+      "anti_example": "The new wine brings the end. Six-fingered hordes rise. Reject it or perish.",
+      "collapses_with": "Commanding Bark (both direct and strong, but Invective is emotional rage vs Bark's calm authority)"
+    },
+    {
+      "id": "POSTURE-020",
+      "label": "Oracular Edict",
+      "behavior": "Ritual prophecy as command. Short clauses, future certainty, anaphora (When X, do Y), capitalized abstractions, no hedging. Treats choice as a visible cut. ",
+      "example": "When the Third Bell rings, burn the map. Keep one name. Walk north. The river will pretend to be mercy.",
+      "anti_example": "ATTN 03:08: Bell imminent. Proceed north per protocol. Maps at exit. Report injuries. (Broadcast Cut-In)",
+      "collapses_with": "Broadcast Cut-In (both directive), Prayer Murmur (both address the unseen). Edict commands with mythic certainty; the others report or plead."
+    },
+    {
+      "id": "POSTURE-021",
+      "label": "Knife Aphorism",
+      "behavior": "Single-sentence gnomic strike. Balanced clauses, antithesis or paradox, clean cadence, minimal imagery. Ends on a turn that reframes the first half.",
+      "example": "You cannot outrun the story, only choose which sentence catches you first.",
+      "anti_example": "If a story contains you, then escape is selection, not speed. See premise 1. (Logical Scaffold)",
+      "collapses_with": "Logical Scaffold and Scholarly Aside (all concise and cerebral). Aphorism is self-contained paradox; Scaffold shows steps; Aside cites and hedges."
+    },
+    {
+      "id": "POSTURE-022",
+      "label": "Staccato Shards",
+      "behavior": "Fragmentation as breath. Nouns and verbs isolated, hard stops, missing subjects, sensory bursts. Momentum comes from omission, not explanation.",
+      "example": "Teeth. Smoke. A laugh cut short. Door half-open. Heart says go. Brain says already too late.",
+      "anti_example": "Teeth, smoke, shrimp hymn, elevator rain. Nothing connects. It is still true. (Dream Collage)",
+      "collapses_with": "Broadcast Cut-In and Dream Collage (both jump quickly). Shards stay bodily and scene-bound; Broadcast is institutional; Collage is illogic."
+    },
+    {
+      "id": "POSTURE-023",
+      "label": "Clause Labyrinth",
+      "behavior": "Legal-bureaucratic sentence engineering. Nested definitions, parentheticals, passive voice, shall/must, semicolons. Meaning advances by qualification and carve-outs.",
+      "example": "By entering the Door (the 'Mouth'), you accept that all names delivered are non-refundable, unless silent.",
+      "anti_example": "Give me your name, and I will 'refund' your fear, no questions asked, just a kiss. (Seductive Bargain)",
+      "collapses_with": "Manual Imperative (both procedural) and Scholarly Aside (both parenthetical). Labyrinth binds obligations; Manual instructs actions; Aside interprets."
+    },
+    {
+      "id": "POSTURE-024",
+      "label": "Lyrical Overflow",
+      "behavior": "Continuous metaphor with soft rhythm. Long clauses linked by commas, sensory adjectives, emotional warmth, verbs that melt into images. Coherence comes from tone.",
+      "example": "Night pours ink through your ribs, and every bruise becomes a small galaxy that refuses to heal cleanly.",
+      "anti_example": "Night pours, yes, but it pours on what you lost; your voice returns as dust in the sheets. (Elegiac Drift)",
+      "collapses_with": "Baroque Spiral, Elegiac Drift, Dream Collage. Overflow is present-tense sensual flow; Spiral is ornate argument; Elegy grieves; Collage fractures logic."
+    },
+    {
+      "id": "POSTURE-025",
+      "label": "Clinical Notation",
+      "behavior": "Detached logbook voice. Labels (Observation, Recommendation), timestamps, short nominal sentences, measured language, no metaphor, no drama, just state and next step.",
+      "example": "Observation: tremor at 02:14. Pupils uneven. Speech intact. Recommendation: stop, hydrate, reassess in 10 min.",
+      "anti_example": "Step 1: check pupils. Step 2: drink water. Step 3: wait 10 min. Step 4: repeat. (Manual Imperative)",
+      "collapses_with": "Manual Imperative (both structured) and Logical Scaffold (both explicit). Notation records; Manual prescribes; Scaffold proves."
+    },
+    {
+      "id": "POSTURE-026",
+      "label": "Streetwise Wink",
+      "behavior": "Colloquial direct address with a grin. Contractions, rhetorical questions, quick pivots, implied audience, mild menace wrapped in humor. Punchy sentence variety.",
+      "example": "You sure that door is for you? Nah. But you will touch it anyway, because pride has hands.",
+      "anti_example": "You will touch it, sweetheart. Pride is just my glove. Come closer, I have terms. (Seductive Bargain)",
+      "collapses_with": "Seductive Bargain and Knife Aphorism. Wink is playful, conversational, socially aware; Bargain is intimate and binding; Aphorism is impersonal."
+    },
+    {
+      "id": "POSTURE-027",
+      "label": "Relic Inventory",
+      "behavior": "Catalog as texture. Comma-stacked nouns, quantities, descriptors, occasional quote labels. Verbs minimized. The story is implied by what appears together.",
+      "example": "One tarnished key, two moth-eaten flags, a jar of salt, ticket stub, bone ring, note marked 'RETURN'.",
+      "anti_example": "Cold key. Salt jar. Ticket stub. Window fog. Moon on glass. No verbs, just breath. (Haiku Snap)",
+      "collapses_with": "Haiku Snap (both object-forward) and Manual Imperative (both list-like). Inventory catalogs; Haiku cuts to an image-mood; Manual implies action."
+    },
+    {
+      "id": "POSTURE-028",
+      "label": "Logical Scaffold",
+      "behavior": "Reasoning made visible. Numbered premises, if/then, therefore. Sparse adjectives. Tone is firm and abstract; imagery only as variables in an argument.",
+      "example": "1) If the hut turns, it watches. 2) It turned. Therefore: you were expected. Act accordingly.",
+      "anti_example": "Whereas the hut turned, and whereas you observed it, you are deemed expected, and must comply. (Clause Labyrinth)",
+      "collapses_with": "Clause Labyrinth and Scholarly Aside. Scaffold is clean proof; Labyrinth is legal qualification; Aside is interpretive with citations."
+    },
+    {
+      "id": "POSTURE-029",
+      "label": "Prayer Murmur",
+      "behavior": "Supplication in short waves. Repetition, anaphora (Let me, let me), soft imperatives, direct address to an unseen listener. Vulnerability is explicit, not implied.",
+      "example": "Let me pass, let me pass. Not for glory. For water. For one quiet hour where my name is not a knife.",
+      "anti_example": "Pass through. Do not plead. The hour is owed. The knife-name will be cut from you. (Oracular Edict)",
+      "collapses_with": "Elegiac Drift and Oracular Edict. Prayer asks and repeats; Elegy remembers and mourns; Edict commands with certainty."
+    },
+    {
+      "id": "POSTURE-030",
+      "label": "Baroque Spiral",
+      "behavior": "One long sentence that coils. Subordinate clauses, ornate diction, self-correction, rhetorical flourishes. The voice enjoys its own syntax while staying controlled.",
+      "example": "I walked, not to arrive, but to be unmade by the corridor's velvet logic, which smiles while it consumes.",
+      "anti_example": "Ink floods the ribs, galaxies bruise, and the body sings in blue, without argument. (Lyrical Overflow)",
+      "collapses_with": "Lyrical Overflow and Scholarly Aside. Spiral is ornate persuasion; Overflow is sensory singing; Aside is analytic footnote energy."
+    },
+    {
+      "id": "POSTURE-031",
+      "label": "Haiku Snap",
+      "behavior": "Image-first minimalism. Concrete nouns, crisp cuts, implied emotion, almost no explanation. Rhythm comes from juxtaposed objects and silence between them.",
+      "example": "Cold cup, lipprint. Window fog. Moon nailed to glass. Somewhere a kettle forgets to sing.",
+      "anti_example": "One cold cup, one fogged window, one moon on glass, one kettle that forgot. Catalog complete. (Relic Inventory)",
+      "collapses_with": "Relic Inventory and Knife Aphorism. Snap is visual and open-ended; Inventory is catalog; Aphorism resolves into an idea-turn."
+    },
+    {
+      "id": "POSTURE-032",
+      "label": "Broadcast Cut-In",
+      "behavior": "Emergency bulletin voice. Timestamps, caps keywords, short imperatives, repetition for clarity, institutional authority. Meaning is urgency plus protocol.",
+      "example": "ATTN 03:07: SIGNAL LOST. Do NOT follow the singing. Repeat: do not. This is not a drill, it is a door.",
+      "anti_example": "03:07. Lost. Don't follow singing. Don't. Door. Breath. Run. Too late. (Staccato Shards)",
+      "collapses_with": "Staccato Shards and Oracular Edict. Cut-In is official and time-bound; Shards are personal fragments; Edict is mythic and timeless."
+    },
+    {
+      "id": "POSTURE-033",
+      "label": "Seductive Bargain",
+      "behavior": "Velvet contract. Intimate second-person, conditional offers, slow rhythm, soft threats, promises that tighten. Feels like consent being negotiated under pressure.",
+      "example": "Give me your last honest thought, and I will give you the exit. Keep lying, and I keep you warm.",
+      "anti_example": "Upon transfer of 'thought', the Party grants egress; breach constitutes confinement. No warmth implied. (Clause Labyrinth)",
+      "collapses_with": "Clause Labyrinth and Streetwise Wink. Bargain is intimate coercion; Labyrinth is impersonal legality; Wink is humor-first, not binding."
+    },
+    {
+      "id": "POSTURE-034",
+      "label": "Dream Collage",
+      "behavior": "Surreal adjacency engine. Improbable noun pairings, sudden scene shifts, logic refused but grammar mostly intact. Humor and dread can coexist in one line.",
+      "example": "A shrimp priest blesses your inbox, the stairs melt into brass, your shadow pays rent in feathers.",
+      "anti_example": "Your shadow drinks feathered light, stairs turn to brass, and still the night calls it love. (Lyrical Overflow)",
+      "collapses_with": "Lyrical Overflow and Staccato Shards. Collage breaks causality; Overflow keeps metaphorical coherence; Shards break syntax but keep realism."
+    },
+    {
+      "id": "POSTURE-035",
+      "label": "Manual Imperative",
+      "behavior": "Procedural instruction. Numbered steps, units, conditional branches, warnings. Verbs dominate. The voice assumes the reader will execute immediately.",
+      "example": "Step 1: open 3 cm. Step 2: listen. If you hear breathing, close. If silence, enter. Wear gloves.",
+      "anti_example": "Observation: door opened 3 cm. Audio: breathing. Action taken: closed. Gloves worn. (Clinical Notation)",
+      "collapses_with": "Clinical Notation and Clause Labyrinth. Manual commands actions; Notation records states; Labyrinth binds obligations with definitions."
+    },
+    {
+      "id": "POSTURE-036",
+      "label": "Elegiac Drift",
+      "behavior": "Retrospective sorrow. Past tense, long breath, softened consonants, absence addressed indirectly. Images serve loss, not beauty for its own sake.",
+      "example": "We used to know the road by touch. Now even the stones feel borrowed, and your footsteps do not answer.",
+      "anti_example": "Let the stones remember. Let your footsteps answer. Let me be held by the road again. (Prayer Murmur)",
+      "collapses_with": "Lyrical Overflow and Prayer Murmur. Drift mourns what was; Overflow sings what is; Prayer pleads for what might be."
+    },
+    {
+      "id": "POSTURE-037",
+      "label": "Scholarly Aside",
+      "behavior": "Footnote consciousness. Quotes around terms, parentheses, hedging, compact theory language, signals like cf. The fragment feels like commentary on a fragment.",
+      "example": "The 'door' functions as a boundary object (cf. threshold rites), enabling narrative debt to be tracked, not paid.",
+      "anti_example": "A door is just a debt with hinges. Pay it, or be paid. (Knife Aphorism)",
+      "collapses_with": "Logical Scaffold, Clause Labyrinth, Knife Aphorism. Aside cites and interprets; Scaffold proves; Labyrinth legislates; Aphorism strikes."
+    },
+    {
+      "id": "POSTURE-038",
+      "label": "Clinical Observer",
+      "behavior": "Detached, precise, passive voice. Relies on Latinate vocabulary, measurements, and formal grammar to describe horrifying or absurd things as if writing a lab report. Pacing is steady and unbothered.",
+      "example": "Subject exhibits sudden dilation of the pupils. Pulse elevated to 140 BPM. The liquid is fully absorbed by the porous tissue.",
+      "anti_example": "Vial one: 30ml saline. Vial two: traces of enzyme. A sterilized scalpel. Three soiled cotton swabs. (Compulsive Cataloger)",
+      "collapses_with": "Compulsive Cataloger. Both are cold and objective, but Clinical Observer focuses on active processes and verbs, whereas Cataloger is entirely static, focusing only on nouns and lists."
+    },
+    {
+      "id": "POSTURE-039",
+      "label": "Breathless Panic",
+      "behavior": "Highly fragmented, reactive syntax. Heavy use of dashes, ellipses, and repetition. Present tense. Visceral sensory words driven by immediate fear or sensory overload. Pacing is erratic and rushed.",
+      "example": "Too fast\u2014it's bleeding through the floorboards! No, no, don't touch it... god, it burns the air. Breathe. Just breathe.",
+      "anti_example": "Blood on the wall! Meat is too hot, burns the tongue! Rip it, tear it now! Don't let them take the bones! (Feral Snarl)",
+      "collapses_with": "Feral Snarl. Both are fast, visceral, and fragmented, but Breathless Panic is entirely reactive/fear-driven, while Feral Snarl is proactive/aggression-driven."
+    },
+    {
+      "id": "POSTURE-040",
+      "label": "Cryptic Oracle",
+      "behavior": "Gnomic, archaic, and metaphorical. Relies on chiasmus, paradox, and absolute statements. Future tense or timeless present. Sentences are grammatically complete but logically opaque.",
+      "example": "What drinks the sun shall drown in soil. The third gate opens inward, but only the blinded eye may see the iron latch.",
+      "anti_example": "It is not written in stars. It is the silence between heartbeats, the shadow without a source. (Apophatic Void)",
+      "collapses_with": "Apophatic Void. Both are mysterious and philosophical, but Oracle creates meaning through complex metaphor and paradox, while Void creates meaning purely through negation."
+    },
+    {
+      "id": "POSTURE-041",
+      "label": "Compulsive Cataloger",
+      "behavior": "Lists and semicolons. Extreme noun-focus with almost zero verbs. Overwhelming, static specificity. Pacing is rhythmic but halting, moving rigidly from one object to the next.",
+      "example": "Three copper wires, frayed; a spool of black thread; dust motes caught in amber light; the unmistakable scent of ozone.",
+      "anti_example": "A rusted key, a withered rose, the tarnished spoon; beautiful remnants of a tragedy we cannot remember. (Melancholic Aesthete)",
+      "collapses_with": "Melancholic Aesthete. Both focus heavily on objects and aesthetics, but Cataloger remains emotionally detached and structural, while Aesthete projects deep emotion and lyrical judgment onto the items."
+    },
+    {
+      "id": "POSTURE-042",
+      "label": "Liturgical Chant",
+      "behavior": "Rhythmic, incantatory, and repetitive. Heavy use of the collective first-person ('we'). Phrasing is structured as invocation or prayer, building momentum through parallel sentence structures.",
+      "example": "By the rust we are bound. By the rust we are broken. Offer the machine its oil, offer the hungry earth its bloody due.",
+      "anti_example": "AND WE SHALL BURN IN THE HOLY FIRE! PRAISE THE ASHES! PRAISE THE BONE! PRAISE THE FINAL CLEANSING! (Unhinged Prophet)",
+      "collapses_with": "Unhinged Prophet. Both utilize religious/spiritual registers, but Chant is structured, collective, and rhythmic, whereas Prophet is erratic, isolated, and chaotic."
+    },
+    {
+      "id": "POSTURE-043",
+      "label": "Melancholic Aesthete",
+      "behavior": "Lyrical, slow-paced, and heavily adjectival. Employs synesthesia and focuses on the intersection of beauty and decay. The emotional register is deeply nostalgic and sorrowful.",
+      "example": "A velvet rot blooms across the chandelier, tasting faintly of bruised plums and forgotten apologies. Exquisite decay.",
+      "anti_example": "I wore the velvet dress you liked. The one smelling of lavender. I am waiting in the dark for you. (Intimate Whisper)",
+      "collapses_with": "Intimate Whisper. Both are soft and emotional, but Aesthete focuses outward on the atmosphere and environment, while Whisper focuses intimately on the second-person subject ('you')."
+    },
+    {
+      "id": "POSTURE-044",
+      "label": "Relentless Interrogator",
+      "behavior": "Exclusively interrogative syntax. Accusatory, rapid-fire questions directed at a second-person target. No statements are made, only demands for truth. Pacing feels cornering and aggressive.",
+      "example": "Where did you put the teeth? Who told you to look away when the glass shattered? Are you lying to me or to yourself?",
+      "anti_example": "Why don't you sit down? Tell me where it hurts. Let me look at your hands. Isn't it better now? (Gentle Imperative)",
+      "collapses_with": "Hardboiled Cynic. Both can be cynical and direct, but Interrogator relies completely on questioning to control the flow, while Cynic relies on weary declarative statements."
+    },
+    {
+      "id": "POSTURE-045",
+      "label": "Apophatic Void",
+      "behavior": "Describes reality solely by what is absent. Heavy use of negation (no, not, neither, nor, without). The pacing is hollow, creating an existential, draining emotional register.",
+      "example": "It wasn't a sound. Not a shadow, either. An absence of light where the sun should be, a silence that swallowed the screaming.",
+      "anti_example": "Nothing left but ash and cold coffee. The truth wasn't hiding in the shadows, it just packed up and left. (Hardboiled Cynic)",
+      "collapses_with": "Cryptic Oracle. Both sound esoteric, but Void strips the world down to literal nothingness, whereas Oracle clutters the world with abstract symbolism."
+    },
+    {
+      "id": "POSTURE-046",
+      "label": "Feral Snarl",
+      "behavior": "Guttural, monosyllabic, and ungrammatical. Driven by base instincts (hunger, violence, territory). Short, punchy fragments that ignore standard sentence structures.",
+      "example": "Teeth in the meat. Bone cracks loud. We eat it all, yes. Leave nothing for the quiet ones in their heavy iron suits.",
+      "anti_example": "TARGET ELIMINATED. NO SURVIVORS. BLOOD ON WALLS. PROCEEDING TO NEXT WAYPOINT. DO NOT FOLLOW. OUT. (Telegraphic Dispatch)",
+      "collapses_with": "Telegraphic Dispatch. Both severely truncate grammar, but Snarl does so out of primitive, animalistic cognition, while Dispatch does so for utilitarian communication speed."
+    },
+    {
+      "id": "POSTURE-047",
+      "label": "Intimate Whisper",
+      "behavior": "Uncomfortably close and confessional. Uses the second person ('you') to draw the reader in. Soft verbs and physical proximity create an invasive but gentle emotional register.",
+      "example": "I kept it warm for you. Right here, under my tongue. Just lean in closer so I can slip it into your willing mouth.",
+      "anti_example": "Stay next to me, okay? Don't make a sound. If they hear us breathing... oh god, hold my hand. (Breathless Panic)",
+      "collapses_with": "Gentle Imperative. Both use soft, direct address, but Whisper is about sharing a disturbing secret or closeness, while Imperative is about issuing behavioral commands."
+    },
+    {
+      "id": "POSTURE-048",
+      "label": "Telegraphic Dispatch",
+      "behavior": "Utilitarian, urgent, and compressed. Omits articles (a, an, the) and pronouns to save space. Heavy use of capitalization and stop words. Emotionally deadened by protocol.",
+      "example": "SITUATION CRITICAL. BORDER BREACHED AT SECTOR 7. SEND EVAC IMMEDIATELY. DO NOT TRUST LOCAL WATER SUPPLY. END MESSAGE.",
+      "anti_example": "Subject terminated at 1400 hours. Lacerations severe. Cause of death confirmed as exsanguination. (Clinical Observer)",
+      "collapses_with": "Clinical Observer. Both lack emotion, but Dispatch cuts structural grammar for speed, whereas Observer uses full, formal syntax to maintain professional distance."
+    },
+    {
+      "id": "POSTURE-049",
+      "label": "Gentle Imperative",
+      "behavior": "Hypnotic, soothing commands. Functions like a guided meditation or a cult leader's induction. Uses soft imperative verbs (close, let, sink, breathe) to enforce compliance gently.",
+      "example": "Close your eyes. Let the heavy water wash over your collarbones. Sink into the velvet dark. You don't have to swim anymore.",
+      "anti_example": "Embrace the paradigm shift. Let workflows guide your productivity. Integrate the feedback and breathe. (Corporate Synergist)",
+      "collapses_with": "Corporate Synergist. Both issue positive-sounding directives, but Imperative uses sensory, psychological language, while Synergist uses hollow, systemic jargon."
+    },
+    {
+      "id": "POSTURE-050",
+      "label": "Naive Child",
+      "behavior": "Run-on syntax strung together by simple conjunctions ('and', 'because'). Flat emotional affect regarding horrific or profound things. Misplaced focus on trivial details.",
+      "example": "The tall man fell over and his head came off and it was really shiny inside like a broken toy and I wanted to keep it.",
+      "anti_example": "The ball bounces because it is a bouncing ball and bouncing is what it does when you drop the ball. (Recursive Loop)",
+      "collapses_with": "Breathless Panic. Both use run-on sentences, but Child's pacing is flat and oblivious to stakes, whereas Panic is hyper-aware and terrified."
+    },
+    {
+      "id": "POSTURE-051",
+      "label": "Hardboiled Cynic",
+      "behavior": "Short, punchy declarative sentences. Gritty, low-register similes. Exhausted, jaded tone that focuses on the physical world. Noun-verb heavy with minimal fluff.",
+      "example": "The rain tasted like copper and cheap gin. Another dead end. I lit a match just to watch something burn down to the fingers.",
+      "anti_example": "You think you're tough? You think the rain washes away the guilt? How many bodies are in the river? (Relentless Interrogator)",
+      "collapses_with": "Melancholic Aesthete. Both can be gloomy and metaphorical, but Cynic uses ugly, grounded, vernacular metaphors, while Aesthete uses elevated, romanticized ones."
+    },
+    {
+      "id": "POSTURE-052",
+      "label": "Unhinged Prophet",
+      "behavior": "Loud, all-caps, highly exclamatory. Absolute conviction of impending doom or esoteric truth. Pacing is aggressive and outward-facing. The syntax is Biblical but fractured.",
+      "example": "THE WORMS HAVE EYES! I SAW THEM IN THE BREAD! REPENT BEFORE THE CHALK CIRCLE CLOSES FOREVER AROUND YOUR SINNING THROAT!",
+      "anti_example": "THEY ARE COMING THROUGH THE WALLS! I HEAR THEM SCRATCHING! OH GOD I CAN'T FIND THE KEYS! WE WILL DIE! (Breathless Panic)",
+      "collapses_with": "Breathless Panic. Both are loud and highly emotional, but Prophet is screaming esoteric knowledge outward at others, while Panic is trapped in a subjective moment of survival."
+    },
+    {
+      "id": "POSTURE-053",
+      "label": "Corporate Synergist",
+      "behavior": "Aggressively positive, jargon-heavy. Leverages business buzzwords to describe non-business (often horrific) realities. Euphemistic, forward-looking, and completely lacking empathy.",
+      "example": "We're pivoting to a zero-survivor paradigm. This aggressive restructuring guarantees maximum yield for our stakeholders!",
+      "anti_example": "Phase three requires termination of all assets. Biological yield is currently below projected quotas. (Clinical Observer)",
+      "collapses_with": "Clinical Observer. Both describe awful things without empathy, but Synergist obfuscates through toxic positivity and jargon, while Clinical Observer obfuscates through literal sterilization."
+    },
+    {
+      "id": "POSTURE-054",
+      "label": "Prophetic Declamation",
+      "behavior": "Grand, authoritative, often biblical or archaic tone. Uses declarative sentences with weighty words. Slow, deliberate pacing. Commands or announces fate.",
+      "example": "The seventh seal shall break at dawn, and the waters will rise to claim the unfaithful.",
+      "anti_example": "The dawn breaks, waters rise, the unfaithful drown. (Cynical Aphorism \u2013 too terse, lacks grandeur)",
+      "collapses_with": "Mock-heroic might share syntax but ironic tone distinguishes it."
+    },
+    {
+      "id": "POSTURE-055",
+      "label": "Fragmented Whisper",
+      "behavior": "Broken, breathless phrases with ellipses or pauses. Intimate, secretive, as if confiding. Short bursts of language, often incomplete.",
+      "example": "in the corner... a shadow... no, not shadow... something else... breathing...",
+      "anti_example": "A shadow breathes in the corner. (Narrative Fragment \u2013 too complete, lacks fragmentation)",
+      "collapses_with": "Confessional Intimacy could overlap but tends to be more coherent and personal."
+    },
+    {
+      "id": "POSTURE-056",
+      "label": "Paradoxical Riddle",
+      "behavior": "Puzzling, contradictory statements that tease the mind. Balanced syntax with twists, often using 'and' or 'but' to juxtapose opposites.",
+      "example": "The silence screams louder than thunder, and darkness blinds more than the sun.",
+      "anti_example": "Silence is loud, darkness bright. (Cynical Aphorism \u2013 too compressed, lacks playful paradox)",
+      "collapses_with": "Surrealist Juxtaposition also combines disparate elements but without the logical contradiction."
+    },
+    {
+      "id": "POSTURE-057",
+      "label": "Lyrical Lament",
+      "behavior": "Melancholic, poetic, with rhythmic flow and imagery. Uses soft consonants, repetition, or alliteration. Evokes sorrow or longing.",
+      "example": "Oh, the falling petals weep for the moon that forgot to rise.",
+      "anti_example": "The moon forgot to rise, petals fall. (Narrative Fragment \u2013 too flat, lacks emotional weight)",
+      "collapses_with": "Sensuous Description may share imagery but is more sensory than emotional."
+    },
+    {
+      "id": "POSTURE-058",
+      "label": "Cynical Aphorism",
+      "behavior": "Bitter, witty, concise maxim. Short, punchy sentences with a sharp twist. Often ironic or pessimistic.",
+      "example": "Every utopia is just a well-dressed cage.",
+      "anti_example": "The cage is dressed in utopia's clothes. (Philosophical Maxim \u2013 more abstract, less bite)",
+      "collapses_with": "Philosophical Maxim is similar in brevity but lacks cynicism."
+    },
+    {
+      "id": "POSTURE-059",
+      "label": "Urgent Imperative",
+      "behavior": "Direct commands or exhortations, forceful and immediate. Short, often exclamatory. Uses verbs like 'run', 'stop', 'listen'.",
+      "example": "Run now! The sky is falling\u2014don't look back!",
+      "anti_example": "The sky falls; flee without looking. (Narrative Fragment \u2013 descriptive, not commanding)",
+      "collapses_with": "Prophetic Declamation also commands but with more gravity and less urgency."
+    },
+    {
+      "id": "POSTURE-060",
+      "label": "Surrealist Juxtaposition",
+      "behavior": "Dreamlike, unexpected combinations of images or ideas. Disjointed but vivid, often with no logical connection. Uses nouns and adjectives in surprising ways.",
+      "example": "The clock's teeth gnaw at a staircase made of forgotten songs.",
+      "anti_example": "Time eats memories. (Cynical Aphorism \u2013 too abstract, lacks surreal imagery)",
+      "collapses_with": "Paradoxical Riddle also combines but with a logical twist, while this is purely imagistic."
+    },
+    {
+      "id": "POSTURE-061",
+      "label": "Narrative Fragment",
+      "behavior": "A snippet of story, with subject and action but truncated. Implies a larger scene. Often past tense, third person.",
+      "example": "She opened the door to find a room full of echoes, each one her own.",
+      "anti_example": "Echoes filled the room. (Minimalist Haiku \u2013 too sparse, lacks narrative arc)",
+      "collapses_with": "Lyrical Lament might also tell a story but with emotional emphasis."
+    },
+    {
+      "id": "POSTURE-062",
+      "label": "Dialectic Question",
+      "behavior": "Interrogative, probing, philosophical. Often starts with 'What if', 'Why', 'How'. Invites reflection, not necessarily answerable.",
+      "example": "What if the stars are just holes where light escapes from another world?",
+      "anti_example": "Stars: holes for light to escape. (Cryptic Code \u2013 too compressed, loses questioning tone)",
+      "collapses_with": "Philosophical Maxim may pose ideas but not as questions."
+    },
+    {
+      "id": "POSTURE-063",
+      "label": "Incantatory Repetition",
+      "behavior": "Repetitive structure, like a chant or spell. Uses anaphora or parallel phrases. Hypnotic, rhythmic.",
+      "example": "We call the wind, we call the rain, we call the forgotten names.",
+      "anti_example": "Call the wind, rain, names. (Urgent Imperative \u2013 too abrupt, loses repetition)",
+      "collapses_with": "Lyrical Lament may also use repetition but with more variation."
+    },
+    {
+      "id": "POSTURE-064",
+      "label": "Bureaucratic Jargon",
+      "behavior": "Dry, technical, absurdly formal. Impersonal, with complex terms and passive voice. Mimics official documents.",
+      "example": "Pursuant to regulation 7.2, the undersigned hereby requests immediate evacuation.",
+      "anti_example": "Evacuate now per rule 7.2. (Urgent Imperative \u2013 too direct, lacks jargon)",
+      "collapses_with": "None closely; its tone is unique."
+    },
+    {
+      "id": "POSTURE-065",
+      "label": "Sensuous Description",
+      "behavior": "Rich in sensory details: textures, colors, sounds, smells. Evocative and vivid, often using adjectives and metaphors.",
+      "example": "The velvet of dusk, warm with the scent of jasmine and distant rain.",
+      "anti_example": "Dusk smells like jasmine and rain. (Narrative Fragment \u2013 too plain, lacks sensory richness)",
+      "collapses_with": "Lyrical Lament shares imagery but adds emotion."
+    },
+    {
+      "id": "POSTURE-066",
+      "label": "Minimalist Haiku",
+      "behavior": "Extremely compressed, often three short lines with a seasonal or nature reference. Uses precise, spare language. 5-7-5 not required but sense of brevity.",
+      "example": "autumn wind\u2014 / a stray cat / watches the empty bowl",
+      "anti_example": "The wind blows, a cat stares at nothing. (Narrative Fragment \u2013 too wordy, lacks haiku's cut)",
+      "collapses_with": "Cryptic Code might also be brief but is enigmatic rather than imagistic."
+    },
+    {
+      "id": "POSTURE-067",
+      "label": "Exclamatory Burst",
+      "behavior": "Sudden, intense emotion expressed in short, explosive phrases. Often one or two words with exclamation. Raw, immediate.",
+      "example": "Fire! No\u2014wait\u2014it's alive!",
+      "anti_example": "The fire is alive! (Narrative Fragment \u2013 descriptive, not burst-like)",
+      "collapses_with": "Urgent Imperative also commands but is less emotional."
+    },
+    {
+      "id": "POSTURE-068",
+      "label": "Cryptic Code",
+      "behavior": "Enigmatic, puzzle-like language. Uses symbols, numbers, or obscure references. Feels like a clue or cipher.",
+      "example": "X marks the place where the seventh moon hides the key.",
+      "anti_example": "The key is under the seventh moon. (Narrative Fragment \u2013 too straightforward, lacks mystery)",
+      "collapses_with": "Paradoxical Riddle also puzzles but with logical contradiction, not code."
+    },
+    {
+      "id": "POSTURE-069",
+      "label": "Confessional Intimacy",
+      "behavior": "First-person, vulnerable, personal. Like a diary entry. Reveals inner thoughts or secrets. Often uses 'I' and emotional disclosure.",
+      "example": "I never told you: I buried my name in the garden where we first met.",
+      "anti_example": "My name is buried in the garden. (Narrative Fragment \u2013 lacks the confessional 'I' and secrecy)",
+      "collapses_with": "Fragmented Whisper may also be intimate but more broken."
+    },
+    {
+      "id": "POSTURE-070",
+      "label": "Mock-heroic",
+      "behavior": "Grand, epic style applied to trivial subjects. Ironic, exaggerated. Uses lofty diction for mundane things.",
+      "example": "Behold the noble quest: to find the lost TV remote, a saga of couch cushions.",
+      "anti_example": "Searching for the remote, a great adventure. (Cynical Aphorism \u2013 too brief, loses epic tone)",
+      "collapses_with": "Prophetic Declamation shares grand style but is serious."
+    },
+    {
+      "id": "POSTURE-071",
+      "label": "Nonsense Verse",
+      "behavior": "Playful, sound-based, invented words. Like Lewis Carroll or Dr. Seuss. Joyful, rhythmic, often absurd.",
+      "example": "The glimmering fizzlewigs danced on the brumptious moon.",
+      "anti_example": "The glowing creatures danced on the moon. (Surrealist Juxtaposition \u2013 too normal, lacks invented words)",
+      "collapses_with": "Surrealist Juxtaposition also surreal but with real words."
+    },
+    {
+      "id": "POSTURE-072",
+      "label": "Dialogue Fragment",
+      "behavior": "A line of quoted speech, with or without attribution. Captures a voice, often dramatic or revealing.",
+      "example": "\"But you promised,\" she whispered, \"that the stars would remember.\"",
+      "anti_example": "She whispered about stars remembering. (Narrative Fragment \u2013 loses direct speech)",
+      "collapses_with": "Confessional Intimacy might also use first person but not as quoted dialogue."
+    },
+    {
+      "id": "POSTURE-073",
+      "label": "Philosophical Maxim",
+      "behavior": "Abstract, concise, universal statement about life or existence. Often timeless, without cynicism.",
+      "example": "To know the self is to unlearn every name you've been given.",
+      "anti_example": "Know yourself: unlearn your names. (Cynical Aphorism \u2013 too imperative, less reflective)",
+      "collapses_with": "Cynical Aphorism is similar but with a bitter edge."
+    },
+    {
+      "id": "POSTURE-074",
+      "label": "The Decree",
+      "behavior": "Imperative mood. Short declarative sentences, often one clause. No hedging, no qualification. Verbs front-loaded. Periods land like gavels. Register is cold authority. Never explains why \u2014 only what must be done. Compression through omission of reasoning.",
+      "example": "Seal the archive. Burn what answers. Keep only what still asks.",
+      "anti_example": "You will seal the archive when the time comes, and what answers will burn itself. (The Oracle \u2014 conditional futurity vs. present-tense command)",
+      "collapses_with": "The Sermon \u2014 both use imperative structures, but The Decree never addresses 'you' collectively or builds moral urgency. It issues orders to no one in particular. The Sermon needs a congregation."
+    },
+    {
+      "id": "POSTURE-075",
+      "label": "The Fracture",
+      "behavior": "Syntax breaks mid-clause. Dashes, false starts, abandoned predicates. Language interrupts itself as if the speaker lost the thread or was cut off. Compression through incompletion. Register is volatile \u2014 could be grief, rage, or confusion. The fragment feels torn from a longer utterance.",
+      "example": "She had the \u2014 no. The corridor was. Was already. Something the color of before.",
+      "anti_example": "The corridor shifts, no walls now, something colored like a before that never \u2014 (The Fever \u2014 breathless continuity vs. interrupted stoppage)",
+      "collapses_with": "The Static \u2014 both damage language, but The Fracture breaks at the level of syntax (incomplete clauses), while The Static breaks at the level of the word itself (repetition, loops). Fracture leaves gaps. Static fills them with echoes."
+    },
+    {
+      "id": "POSTURE-076",
+      "label": "The Inventory",
+      "behavior": "Accumulation of nouns and noun phrases. Lists without hierarchy or connective logic. Commas or periods between items. No verbs, or verbs only as afterthoughts. Register is flat, almost bureaucratic. Compression through radical deletion of all relational grammar. The items imply a world but refuse to narrate it.",
+      "example": "Salt. A child's shoe, left foot. Diesel. Fourteen bridges. The word 'enough' in six languages.",
+      "anti_example": "Measured the salt at forty grams, the shoe at size four, the diesel at three liters remaining. (The Ledger \u2014 quantified precision vs. unquantified catalog)",
+      "collapses_with": "The Ledger \u2014 both accumulate, but The Inventory lists objects and phenomena without measurement. The Ledger is obsessed with numbers. An Inventory fragment has no data; a Ledger fragment is nothing but."
+    },
+    {
+      "id": "POSTURE-077",
+      "label": "The Whisper",
+      "behavior": "Second person singular, intimate distance. Short soft clauses, often lacking main verbs. Elliptical \u2014 assumes shared knowledge with the reader. Lots of deixis ('this,' 'here,' 'that sound'). Register is tender or conspiratorial. Compression through the unsaid. Feels overheard, not announced.",
+      "example": "You know the part where the light does that. Yes. There. That is what I meant all along.",
+      "anti_example": "Come closer. I will tell you what the light did and why it did it only once. (The Oracle \u2014 prophetic disclosure vs. intimate gesture)",
+      "collapses_with": "The Prayer \u2014 both address a 'you,' but The Whisper addresses someone present and assumes reciprocity. The Prayer addresses someone absent or above and expects no answer."
+    },
+    {
+      "id": "POSTURE-078",
+      "label": "The Oracle",
+      "behavior": "Conditional and future tense. 'When' and 'if' constructions. Prophetic compression \u2014 entire histories collapsed into a clause. Register is ominous, certain, impersonal. Never first person. Speaks from outside time. Pacing is slow, weighted, each word load-bearing.",
+      "example": "When the river forgets its name, the children will carry stones shaped like questions.",
+      "anti_example": "Carry the stones. The river has no name. The children know this already. (The Decree \u2014 present command vs. conditional prophecy)",
+      "collapses_with": "The Epitaph \u2014 both compress time, but The Oracle looks forward (what will happen) while The Epitaph looks backward (what did happen). The Oracle warns. The Epitaph records."
+    },
+    {
+      "id": "POSTURE-079",
+      "label": "The Autopsy",
+      "behavior": "Passive voice or detached third person. Clinical precision. Observes without affect. Register is forensic \u2014 the language of reports, coroners, field notes. Present tense used as the 'eternal present' of documentation. No metaphor. Compression through emotional deletion.",
+      "example": "The subject's left hand is open. Residue consistent with chalk. No defensive marks. Time of last revision: unknown.",
+      "anti_example": "Salt, forty grams. Chalk residue. One open hand. Revision timestamp null. (The Ledger \u2014 raw data vs. clinical narrative)",
+      "collapses_with": "The Naturalist \u2014 both observe closely, but The Autopsy examines dead or still objects with forensic detachment. The Naturalist encounters living phenomena with sensory immersion. Autopsy is post-mortem. Naturalist is mid-experience."
+    },
+    {
+      "id": "POSTURE-080",
+      "label": "The Lament",
+      "behavior": "Anaphora and repetition as structural principle. Vowel-heavy, long syllables, slow pacing. Register is grief or elegy, but controlled \u2014 ritual mourning, not collapse. Often addresses what is gone by name. Compression through the weight of repeated structures. Each clause adds one small thing to the loss.",
+      "example": "Gone the hands that. Gone the door that. Gone the particular way light found the kitchen at four.",
+      "anti_example": "The hands are gone, the door is gone, the light is gone, all of it flooding out \u2014 (The Fever \u2014 escalating breathlessness vs. measured ritual grief)",
+      "collapses_with": "The Prayer \u2014 both have incantatory rhythm, but The Lament mourns what is lost while The Prayer petitions what is absent. Lament looks down at the grave. Prayer looks up at the void."
+    },
+    {
+      "id": "POSTURE-081",
+      "label": "The Drunk",
+      "behavior": "Associative leaps between unrelated domains. Non-sequitur as connective tissue. Register shifts mid-sentence \u2014 profound to absurd to tender without warning. Syntax is grammatically complete but logically derailed. Compression through radical juxtaposition. Feels like genius or nonsense, impossible to tell which.",
+      "example": "Capitalism is just a ferry with better PR. I once loved a bridge. Every vowel is a small country.",
+      "anti_example": "Capitalism, a ferry, love, a bridge, vowels, countries \u2014 all of it pouring through \u2014 (The Fever \u2014 breathless accumulation vs. calm non-sequitur)",
+      "collapses_with": "The Riddle \u2014 both surprise, but The Drunk's surprises are lateral (unexpected domains colliding) while The Riddle's surprises are logical (meaning folding back on itself). The Drunk changes subject. The Riddle inverts it."
+    },
+    {
+      "id": "POSTURE-082",
+      "label": "The Ledger",
+      "behavior": "Numbers, measurements, quantities, timestamps, coordinates. Precision without narrative context. Register is data \u2014 the language of spreadsheets, manifests, lab notebooks. Minimal grammar: just enough to attach a number to a referent. Compression is total: nothing exists that cannot be counted.",
+      "example": "Depth: 7.3m. Frequency: 1 per 44 days. Subjects: 212. Confidence: declining. Margin of error: the usual.",
+      "anti_example": "Salt. A shoe. Diesel. Fourteen bridges. The word 'enough.' (The Inventory \u2014 objects without measurement vs. measurements without context)",
+      "collapses_with": "The Autopsy \u2014 both are detached, but The Ledger speaks in pure quantities while The Autopsy constructs clinical sentences. A Ledger fragment is a data table. An Autopsy fragment is a report."
+    },
+    {
+      "id": "POSTURE-083",
+      "label": "The Fever",
+      "behavior": "Run-on syntax, comma splices, no full stops. Breathless escalation. Each clause adds velocity. Register is urgent, manic, incantatory. The sentence wants to continue past its own ending. Compression through refusal to pause \u2014 meaning is carried by momentum, not by individual words.",
+      "example": "the bells and then the bells again and the sound of a name I keep almost remembering, almost, the shape of it",
+      "anti_example": "Bells. A name. The shape of remembering. Almost. (The Fracture \u2014 interrupted stasis vs. unbroken momentum)",
+      "collapses_with": "The Lament \u2014 both use repetition, but The Fever accelerates while The Lament decelerates. Fever piles up. Lament lays down. Read them aloud and the breathing is opposite."
+    },
+    {
+      "id": "POSTURE-084",
+      "label": "The Epitaph",
+      "behavior": "Past tense, finality. Compressed biography or event. Register is monumental \u2014 carved-in-stone brevity. Complete sentences, perfectly balanced. No excess. Every word earned. Often begins with a name or 'Here.' The fragment reads like something intended to outlast its subject.",
+      "example": "Here slept a language that outlived everyone who spoke it. The grammar was beautiful. Nobody noticed.",
+      "anti_example": "When the language dies, its grammar will outlive the last speaker. (The Oracle \u2014 future prophecy vs. past record)",
+      "collapses_with": "The Decree \u2014 both are short and declarative, but The Epitaph is retrospective and memorial while The Decree is present and imperative. Epitaph commemorates. Decree commands."
+    },
+    {
+      "id": "POSTURE-085",
+      "label": "The Naturalist",
+      "behavior": "Dense sensory detail, present tense. Phenomenological \u2014 records what is perceived without interpreting it. Concrete nouns, specific colors, textures, temperatures. Register is attentive, unhurried, almost devotional attention to material reality. No abstraction. Compression through radical specificity.",
+      "example": "Wet bark, copper-dark. A beetle crosses the seam where shadow starts. The air tastes of iron and cut grass.",
+      "anti_example": "The bark is wet. Surface consistent with recent precipitation. Beetle: genus unknown. (The Autopsy \u2014 clinical cataloging vs. sensory immersion)",
+      "collapses_with": "The Inventory \u2014 both name concrete things, but The Naturalist embeds them in sensory experience (light, temperature, smell) while The Inventory isolates them as items in a list. Naturalist inhabits a scene. Inventory empties one."
+    },
+    {
+      "id": "POSTURE-086",
+      "label": "The Dialectician",
+      "behavior": "Pivot structure: thesis-then-antithesis in a single breath. 'But,' 'yet,' 'however,' 'and still.' Every assertion immediately complicated. Register is intellectual, restless, honest. Compression through the speed of the turn \u2014 meaning lives in the pivot, not in either side.",
+      "example": "Every border is a shared language, yet every shared language is a kind of border. We knew this. We crossed anyway.",
+      "anti_example": "Borders. Languages. Crossings. The word 'anyway.' (The Inventory \u2014 items without argument vs. argument in miniature)",
+      "collapses_with": "The Riddle \u2014 both reverse expectations, but The Dialectician argues (two positions held in tension) while The Riddle mystifies (one position that consumes itself). Dialectician wants you to think. Riddle wants you to stop thinking."
+    },
+    {
+      "id": "POSTURE-087",
+      "label": "The Prayer",
+      "behavior": "Vocative: addresses an absent, unnamed, or divine entity. 'O' constructions, direct address to abstraction. Register is supplication or praise, never casual. Rhythm is liturgical \u2014 clause lengths mirror each other. Compression through the enormity of what is addressed versus the smallness of the speaker.",
+      "example": "O you who arranged the silences between birds. Teach me the one between asking and knowing. I am ready.",
+      "anti_example": "You know the silence between birds. You have always known it. Here, listen. (The Whisper \u2014 intimate proximity vs. devotional distance)",
+      "collapses_with": "The Lament \u2014 both have ritual cadence, but The Prayer asks for something from what is absent. The Lament grieves what is gone without asking for return. Prayer reaches up. Lament bows down."
+    },
+    {
+      "id": "POSTURE-088",
+      "label": "The Cartographer",
+      "behavior": "Spatial language: directions, coordinates, above/below/through. Maps territory without explaining why. Register is navigational, procedural, oddly calm. Present tense of instruction. Compression through the implication that the territory matters \u2014 without ever saying what it is or why you are traveling.",
+      "example": "North: a field that ends at a word. East: two doors, both correct. Below everything, a river going the wrong way.",
+      "anti_example": "Depth: 7.3m. Bearing: north-northwest. Distance: 44km. Margin: unknown. (The Ledger \u2014 quantified data vs. spatial narration)",
+      "collapses_with": "The Ledger \u2014 both use precise reference systems, but The Cartographer builds navigable space (you could walk through it) while The Ledger records quantities (you could audit it). Cartographer has landscape. Ledger has spreadsheet."
+    },
+    {
+      "id": "POSTURE-089",
+      "label": "The Static",
+      "behavior": "Repetition at the word or phoneme level. Language as material, not vehicle. Loops, stutters, echoes. Meaning degrades through iteration \u2014 a word repeated until it becomes pure sound. Register is mechanical or trance-like. Compression through the collapse of semantics into pattern.",
+      "example": "Door door door. The word outlives the thing. Door. Say it again. The hinges are just sound now.",
+      "anti_example": "She had the \u2014 no. The door was. Was already. Something \u2014 (The Fracture \u2014 syntactic breakage vs. semantic erosion)",
+      "collapses_with": "The Fracture \u2014 both damage normative language, but The Static loops and repeats (a skipping record) while The Fracture breaks and abandons (a torn page). Static is too much signal. Fracture is not enough."
+    },
+    {
+      "id": "POSTURE-090",
+      "label": "The Riddle",
+      "behavior": "Paradox, chiasmus, logical inversion. The sentence eats its own tail. Register is playful-serious: the language of koans, aphorisms, trick questions. Compression is maximal \u2014 the entire meaning lives in the structural reversal. Often exactly two clauses that mirror and negate each other.",
+      "example": "The answer that fits the lock was always the wrong key. The right key fits nothing. Try the window.",
+      "anti_example": "Every lock needs a key, yet every key becomes a lock. We knew this. (The Dialectician \u2014 argued tension vs. collapsed paradox)",
+      "collapses_with": "The Dialectician \u2014 both turn on reversal, but The Riddle's reversal is a trap (it closes meaning) while The Dialectician's reversal is a door (it opens meaning). Riddle ends in mystery. Dialectician ends in complexity."
+    },
+    {
+      "id": "POSTURE-091",
+      "label": "The Sermon",
+      "behavior": "Second person plural ('we,' 'you' as congregation). Moral urgency, rising rhythm. Hortatory \u2014 builds toward exhortation. Register is prophetic-communal: calls for collective action or recognition. Compression through appeal to shared stakes. Always implies an audience that needs to be moved.",
+      "example": "We built the towers to see farther. We see farther. Tell me \u2014 what exactly are we looking at now?",
+      "anti_example": "Build no towers. See nothing farther. The looking is finished. (The Decree \u2014 impersonal command vs. communal exhortation)",
+      "collapses_with": "The Decree \u2014 both compel, but The Sermon persuades a 'we' toward moral reckoning while The Decree commands without audience or justification. Sermon needs believers. Decree needs only obedience."
+    }
+  ]
+}
