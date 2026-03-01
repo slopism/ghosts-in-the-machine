@@ -1,0 +1,1588 @@
+{
+  "threshold": 3,
+  "total_postures": 91,
+  "slot_count": 14,
+  "unplaced_count": 1,
+  "postures": [
+    {
+      "slot_id": "SLOT-01",
+      "posture_ids": [
+        "POSTURE-001",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "size": 8,
+      "agreement_strength": 3.07,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-01"
+      ],
+      "phase1_origins": {
+        "POSTURE-001": "grok",
+        "POSTURE-020": "gpt",
+        "POSTURE-040": "gemini",
+        "POSTURE-042": "gemini",
+        "POSTURE-054": "deepseek",
+        "POSTURE-063": "deepseek",
+        "POSTURE-078": "claude",
+        "POSTURE-091": "claude"
+      },
+      "proposed_label": "Oracular Prophecy",
+      "proposed_behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+      "proposed_example": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed the cut or drown forever.",
+      "proposed_by": "grok",
+      "model_definitions": [
+        {
+          "model": "grok",
+          "label": "Oracular Prophecy",
+          "behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+          "example": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed the cut or drown forever.",
+          "absorbs": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-042",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ],
+          "overlap": 8,
+          "coverage": 1.0
+        },
+        {
+          "model": "claude",
+          "label": "Solemn Oracle",
+          "behavior": "Language speaks from outside time with archaic certainty. Declarative sentences carry prophetic weight through parallel constructions, future tense or timeless present, and solemn register. Syntax is formal, often biblical; pacing is slow and deliberate. Whether whispering fate or commanding through conditional prophecy, every clause lands as inevitability. The voice assumes authority over what will be. Never first person. Impersonal and ominous.",
+          "example": "When the river forgets its name the children will carry stones shaped like questions. The veil thins. Choose or be chosen.",
+          "absorbs": [
+            "POSTURE-001",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-078"
+          ],
+          "overlap": 5,
+          "coverage": 0.62
+        },
+        {
+          "model": "deepseek",
+          "label": "Prophetic Oracle",
+          "behavior": "Language speaks from outside time with archaic certainty. Uses future tense, parallel constructions, and solemn register to deliver oracles, edicts, or sermons. Pacing is slow and deliberate; authority is assumed.",
+          "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed.",
+          "absorbs": [
+            "POSTURE-001",
+            "POSTURE-020",
+            "POSTURE-054",
+            "POSTURE-078",
+            "POSTURE-091"
+          ],
+          "overlap": 5,
+          "coverage": 0.62
+        },
+        {
+          "model": "gpt",
+          "label": "Ritual Incantation",
+          "behavior": "Builds meaning through repetition and parallel clauses. Speaks as invocation or communal exhortation (we/you), letting rhythm do the work.",
+          "example": "We bind the door with salt, we bind it with breath, we bind it with names, until the hinge forgets to open.",
+          "absorbs": [
+            "POSTURE-012",
+            "POSTURE-042",
+            "POSTURE-063",
+            "POSTURE-089",
+            "POSTURE-091"
+          ],
+          "overlap": 3,
+          "coverage": 0.38
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "posture_ids": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-061",
+        "POSTURE-075"
+      ],
+      "size": 6,
+      "agreement_strength": 4.33,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-02",
+        "SINGLETON"
+      ],
+      "phase1_origins": {
+        "POSTURE-002": "grok",
+        "POSTURE-022": "gpt",
+        "POSTURE-039": "gemini",
+        "POSTURE-055": "deepseek",
+        "POSTURE-061": "deepseek",
+        "POSTURE-075": "claude"
+      },
+      "proposed_label": "Fractured Whisper",
+      "proposed_behavior": "Syntax breaks mid-clause. Dashes, ellipses, false starts, abandoned predicates, sensory shards without subjects. Language interrupts itself as if the speaker lost the thread or was cut off. Momentum comes from what is torn away, not what is completed. The fragment implies a larger utterance shattered, overheard, or cut short. Register is haunted, volatile, or disoriented. Incompletion IS the meaning.",
+      "proposed_example": "She had the \u2014 no. The corridor was. Was already. Something the color of before. I think it was Tuesday when the.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Fractured Whisper",
+          "behavior": "Syntax breaks mid-clause. Dashes, ellipses, false starts, abandoned predicates, sensory shards without subjects. Language interrupts itself as if the speaker lost the thread or was cut off. Momentum comes from what is torn away, not what is completed. The fragment implies a larger utterance shattered, overheard, or cut short. Register is haunted, volatile, or disoriented. Incompletion IS the meaning.",
+          "example": "She had the \u2014 no. The corridor was. Was already. Something the color of before. I think it was Tuesday when the.",
+          "absorbs": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-061",
+            "POSTURE-075"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Fragmented Rupture",
+          "behavior": "Speaks in shards. Uses ellipses, false starts, dropped subjects, hard stops, and mid-thought abandonment, implying a larger utterance torn away.",
+          "example": "I saw it, the hand, six, no, more. The corridor was, was already. Stop. Start again. Someone is laughing.",
+          "absorbs": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-061",
+            "POSTURE-075"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Fractured Rupture",
+          "behavior": "Shatters syntax with fragments, ellipses, dashes, interruptions, and incomplete thoughts. Evokes disorientation, panic or haunting through omission and broken pacing.",
+          "example": "Wine... six fingers reaching... exquisite dark... no the door it... already laughing can't... the cut was... too late...",
+          "absorbs": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-075",
+            "POSTURE-089",
+            "POSTURE-061"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Shattered Fracture",
+          "behavior": "Breaks itself open through hesitation and trauma. Abandons predicates, relies heavily on ellipses and dashes, and creates disorientation by highlighting the missing connective tissue.",
+          "example": "The door... no, it was already open when the... fingers, so many of them... reaching through the glass before I could breathe.",
+          "absorbs": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-075",
+            "POSTURE-089"
+          ],
+          "overlap": 5,
+          "coverage": 0.83
+        },
+        {
+          "model": "deepseek",
+          "label": "Lyrical Imagery",
+          "behavior": "Flowing rhythmic syntax rich in sensory metaphor, alliteration, and imagery. Pacing is melodic; register is rapturous, attentive, or story-like. Coherence comes from tone and perception.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085",
+            "POSTURE-072",
+            "POSTURE-061"
+          ],
+          "overlap": 1,
+          "coverage": 0.17
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "posture_ids": [
+        "POSTURE-003",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "size": 6,
+      "agreement_strength": 4.4,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-02"
+      ],
+      "phase1_origins": {
+        "POSTURE-003": "grok",
+        "POSTURE-032": "gpt",
+        "POSTURE-035": "gpt",
+        "POSTURE-048": "gemini",
+        "POSTURE-059": "deepseek",
+        "POSTURE-074": "claude"
+      },
+      "proposed_label": "Directed Force",
+      "proposed_behavior": "Language exerts pressure outward. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm. The structural move is always: language as command that demands a body to act.",
+      "proposed_example": "Seal the north corridor. Report movement past the ridge. Do not answer if they ask your name. Move now.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Directed Force",
+          "behavior": "Language exerts pressure outward. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm. The structural move is always: language as command that demands a body to act.",
+          "example": "Seal the north corridor. Report movement past the ridge. Do not answer if they ask your name. Move now.",
+          "absorbs": [
+            "POSTURE-003",
+            "POSTURE-013",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Urgent Directive",
+          "behavior": "Delivers short forceful imperatives, decrees, and procedural instructions with authoritative urgency or protocol. Assumes compliance; strips ornament for action pressure.",
+          "example": "Seal the door now. Reject new wine. Cut six fingers. Report any shadow. Obey the signal or exquisite corpse claims all.",
+          "absorbs": [
+            "POSTURE-003",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Imperative Command",
+          "behavior": "Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Pacing is urgent or clipped. Register is authoritative, demanding, or cold.",
+          "example": "Lock the north gate. Report any movement. Do not answer if they ask your name. Go now.",
+          "absorbs": [
+            "POSTURE-003",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Hard Imperative",
+          "behavior": "Exerts immediate, forceful compliance. Strips away nuance, explanations, and descriptive fluff to deliver clipped, action-first commands with cold or panicked urgency.",
+          "example": "Lock the heavy door immediately. Do not listen to the whispering liquid. Seal the vents and wait for the tertiary alarm.",
+          "absorbs": [
+            "POSTURE-003",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Hard Decree",
+          "behavior": "Issues clipped imperatives that assume compliance. Verbs lead, reasons vanish, periods land like decisions. Often includes conditional branches without explanation.",
+          "example": "Seal the archive. Take one key. Speak no names. If the light bends, turn back. If it does not, enter.",
+          "absorbs": [
+            "POSTURE-003",
+            "POSTURE-020",
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "overlap": 3,
+          "coverage": 0.5
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "posture_ids": [
+        "POSTURE-004",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "size": 5,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-03"
+      ],
+      "phase1_origins": {
+        "POSTURE-004": "grok",
+        "POSTURE-024": "gpt",
+        "POSTURE-030": "gpt",
+        "POSTURE-065": "deepseek",
+        "POSTURE-085": "claude"
+      },
+      "proposed_label": "Lyrical Cascade",
+      "proposed_behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+      "proposed_example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Lyrical Cascade",
+          "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Lyrical Flow",
+          "behavior": "Carries sense through musical cadence and sensory chaining. Uses metaphor, alliteration, extended images, and baroque clauses with coherent melodic drift.",
+          "example": "Moonlight pools in a cracked cup, tasting of jasmine and rust, and the room exhales its blue, slow and tender.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Lyrical Elegy",
+          "behavior": "Flows with melodic sensory metaphors, alliteration, and rhythmic clauses evoking beauty, rapture or sorrow. Blends vivid imagery with melancholic reflection on loss.",
+          "example": "Oh new wine weeps silver through bruised velvet veins as six fingers trace the exquisite rot of moonlight we lost forevermore.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Lyrical Imagery",
+          "behavior": "Flowing rhythmic syntax rich in sensory metaphor, alliteration, and imagery. Pacing is melodic; register is rapturous, attentive, or story-like. Coherence comes from tone and perception.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085",
+            "POSTURE-072",
+            "POSTURE-061"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "posture_ids": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "size": 7,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-04"
+      ],
+      "phase1_origins": {
+        "POSTURE-005": "grok",
+        "POSTURE-009": "grok",
+        "POSTURE-017": "grok",
+        "POSTURE-026": "gpt",
+        "POSTURE-051": "gemini",
+        "POSTURE-058": "deepseek",
+        "POSTURE-070": "deepseek"
+      },
+      "proposed_label": "Sardonic Deflection",
+      "proposed_behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, mock-epic inflation, or bitter aphorism, the voice refuses earnestness and substitutes detachment, knowingness, or grit. Modern diction throughout.",
+      "proposed_example": "Sure, the whole thing collapsed. Real tragedy. Anyway the committee pivoted to phase two already. Drinks at nine.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Sardonic Deflection",
+          "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, mock-epic inflation, or bitter aphorism, the voice refuses earnestness and substitutes detachment, knowingness, or grit. Modern diction throughout.",
+          "example": "Sure, the whole thing collapsed. Real tragedy. Anyway the committee pivoted to phase two already. Drinks at nine.",
+          "absorbs": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ],
+          "overlap": 7,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Cynical Vernacular",
+          "behavior": "Deflates with modern slang, irony, and hardboiled punch. Uses clipped lines, rhetorical asides, and register mismatch to refuse earnestness.",
+          "example": "Sure, the prophecy is terrifying. Still, the rent is due. Pass the cheap wine and let the apocalypse file a complaint.",
+          "absorbs": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ],
+          "overlap": 7,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Sardonic Wit",
+          "behavior": "Deploys ironic twists, colloquial slang, understatement, and sharp mockery in conversational tone. Deflects earnestness with detached cynicism or playful bite.",
+          "example": "New wine with extra fingers? Exquisite corpse calls it a feature. Bottoms up\u2014pairs great with your impending regret.",
+          "absorbs": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ],
+          "overlap": 7,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Cynical Wit",
+          "behavior": "Ironic, witty, or cynical language. Clipped sentences, rhetorical questions, understatement, and modern diction. Register is detached, mocking, or streetwise.",
+          "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+          "absorbs": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ],
+          "overlap": 7,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "posture_ids": [
+        "POSTURE-006",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083"
+      ],
+      "size": 8,
+      "agreement_strength": 3.89,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-01",
+        "CLUSTER-02"
+      ],
+      "phase1_origins": {
+        "POSTURE-006": "grok",
+        "POSTURE-008": "grok",
+        "POSTURE-013": "grok",
+        "POSTURE-019": "grok",
+        "POSTURE-046": "gemini",
+        "POSTURE-052": "gemini",
+        "POSTURE-067": "deepseek",
+        "POSTURE-083": "claude"
+      },
+      "proposed_label": "Explosive Outburst",
+      "proposed_behavior": "Language erupts with intensity. Run-on clauses, exclamations, caps, guttural fragments, or hyperbolic bombast. Pacing is rapid or violent; register ranges from ecstatic to feral. Meaning is carried by momentum and force.",
+      "proposed_example": "DRINK THE MIGHTY NEW WINE! Six-fingered doom! The flood rises\u2014BURN THE MAPS! NOW OR PERISH!",
+      "proposed_by": "deepseek",
+      "model_definitions": [
+        {
+          "model": "deepseek",
+          "label": "Explosive Outburst",
+          "behavior": "Language erupts with intensity. Run-on clauses, exclamations, caps, guttural fragments, or hyperbolic bombast. Pacing is rapid or violent; register ranges from ecstatic to feral. Meaning is carried by momentum and force.",
+          "example": "DRINK THE MIGHTY NEW WINE! Six-fingered doom! The flood rises\u2014BURN THE MAPS! NOW OR PERISH!",
+          "absorbs": [
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-006",
+            "POSTURE-083",
+            "POSTURE-019",
+            "POSTURE-052",
+            "POSTURE-046",
+            "POSTURE-067"
+          ],
+          "overlap": 8,
+          "coverage": 1.0
+        },
+        {
+          "model": "claude",
+          "label": "Manic Eruption",
+          "behavior": "Language exceeds its own container. Run-on clauses, comma splices, caps, exclamations, guttural monosyllables, or breathless escalation past grammatical control. Whether driven by ecstasy, rage, panic, or feral instinct, the voice refuses to pause. Pacing is erratic or violent. Meaning is carried by momentum and force, not by individual words.",
+          "example": "the bells won't STOP and my hands god my hands are shaking glass everywhere RUN the door is eating the hallway alive",
+          "absorbs": [
+            "POSTURE-006",
+            "POSTURE-008",
+            "POSTURE-019",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067",
+            "POSTURE-083",
+            "POSTURE-089"
+          ],
+          "overlap": 7,
+          "coverage": 0.88
+        },
+        {
+          "model": "grok",
+          "label": "Oracular Prophecy",
+          "behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+          "example": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed the cut or drown forever.",
+          "absorbs": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-042",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ],
+          "overlap": 2,
+          "coverage": 0.25
+        },
+        {
+          "model": "gemini",
+          "label": "Solemn Oracle",
+          "behavior": "Declares absolute inevitabilities from outside time. Elevates diction using archaic phrasing, future or timeless tenses, and weighty parallel structures to project unquestionable, slow-paced authority.",
+          "example": "Behold, the third bell tolls for the flooded kingdom, and the six-fingered chosen shall rise to claim the exquisite ash.",
+          "absorbs": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-042",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ],
+          "overlap": 2,
+          "coverage": 0.25
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "posture_ids": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066",
+        "POSTURE-084"
+      ],
+      "size": 4,
+      "agreement_strength": 4.5,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-05",
+        "SINGLETON"
+      ],
+      "phase1_origins": {
+        "POSTURE-007": "grok",
+        "POSTURE-031": "gpt",
+        "POSTURE-066": "deepseek",
+        "POSTURE-084": "claude"
+      },
+      "proposed_label": "Compressed Stillness",
+      "proposed_behavior": "Language achieves meaning through maximum deletion. Phrases are single words or minimal clauses; silence between units carries as much weight as the words. Image juxtaposition without explanation. Pacing is glacial, contemplative. Register is serene or monumental. Every word earns its place by what it allows to remain unsaid.",
+      "proposed_example": "Salt rim. No wind. The chair faces east. Something was here once, briefly. Even the dust has moved on.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are single words or minimal clauses; silence between units carries as much weight as the words. Image juxtaposition without explanation. Pacing is glacial, contemplative. Register is serene or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. No wind. The chair faces east. Something was here once, briefly. Even the dust has moved on.",
+          "absorbs": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066",
+            "POSTURE-084"
+          ],
+          "overlap": 4,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Minimal Stillness",
+          "behavior": "Deletes to the load-bearing minimum. Uses sparse images, silence, negation, and sometimes epitaph-like finality where each word earns its place.",
+          "example": "Salt rim. Cold glass. No wind. No footsteps. Here is where the story stopped.",
+          "absorbs": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-045",
+            "POSTURE-066",
+            "POSTURE-084"
+          ],
+          "overlap": 4,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Minimal Compression",
+          "behavior": "Strips to essential short phrases, crisp images or single words relying on silence, juxtaposition and heavy implication for stillness or enigma.",
+          "example": "Six fingers. Empty cup. The cut already chosen. Here the name rests unspoken.",
+          "absorbs": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066",
+            "POSTURE-084"
+          ],
+          "overlap": 4,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed phrases or balanced clauses that turn on paradox, negation, or riddle. Meaning resides in structural reversal or absence. Pacing is slow, contemplative; each word is load-bearing.",
+          "example": "The key that fits is wrong. The right key fits nothing. Not-knowing opens more doors.",
+          "absorbs": [
+            "POSTURE-040",
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090",
+            "POSTURE-045",
+            "POSTURE-068",
+            "POSTURE-086"
+          ],
+          "overlap": 3,
+          "coverage": 0.75
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "posture_ids": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-080"
+      ],
+      "size": 5,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-03"
+      ],
+      "phase1_origins": {
+        "POSTURE-010": "grok",
+        "POSTURE-036": "gpt",
+        "POSTURE-043": "gemini",
+        "POSTURE-057": "deepseek",
+        "POSTURE-080": "claude"
+      },
+      "proposed_label": "Lyrical Cascade",
+      "proposed_behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+      "proposed_example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Lyrical Cascade",
+          "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Elegiac Lament",
+          "behavior": "Mourns with controlled gravity. Uses repetition/anaphora, past-tense remembrance, softened cadence, and images that circle what is gone.",
+          "example": "Gone the hands that knew the latch. Gone the light at four. We say your name softly, and it does not return.",
+          "absorbs": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Lyrical Elegy",
+          "behavior": "Flows with melodic sensory metaphors, alliteration, and rhythmic clauses evoking beauty, rapture or sorrow. Blends vivid imagery with melancholic reflection on loss.",
+          "example": "Oh new wine weeps silver through bruised velvet veins as six fingers trace the exquisite rot of moonlight we lost forevermore.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Elegiac Mourning",
+          "behavior": "Drags the pacing into a sorrowful, backward-looking lament. Depends on past tense, anaphora, softened vowels, and ritualistic repetition to circle themes of irreversible loss.",
+          "example": "Gone is the warm light we used to know. Gone the bread we shared. We walk these cold stones, remembering a quieter summer.",
+          "absorbs": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ],
+          "overlap": 5,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "posture_ids": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "size": 3,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-06"
+      ],
+      "phase1_origins": {
+        "POSTURE-011": "grok",
+        "POSTURE-044": "gemini",
+        "POSTURE-062": "deepseek"
+      },
+      "proposed_label": "Probing Paradox",
+      "proposed_behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+      "proposed_example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Probing Paradox",
+          "behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-044",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-062",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "overlap": 3,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Dialectic Turn",
+          "behavior": "Corners the reader with inquiry and reversal. Uses rapid questions, paradox, chiasmus, antithesis, riddles, and thesis-then-complication pivots.",
+          "example": "Why do you knock, if you fear the answer? The door opens only when you stop asking it to, and that is the trap.",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-040",
+            "POSTURE-044",
+            "POSTURE-056",
+            "POSTURE-062",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "overlap": 3,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Relentless Query",
+          "behavior": "Pressures via chains of questions, interrogatives and dialectical probes. Builds accusatory, philosophical or cornering momentum demanding response.",
+          "example": "Why does the new wine remember what you hid? What if six fingers chose first? When does the corpse stop laughing your name?",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ],
+          "overlap": 3,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Relentless Inquiry",
+          "behavior": "Interrogative syntax dominates. Chains of questions probe, accuse, or philosophize. Pacing is driven by inquiry; the voice pressures the reader to answer.",
+          "example": "Who opened it? Why did you listen? What did it promise? And when it spoke your name, did you answer?",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ],
+          "overlap": 3,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "posture_ids": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "size": 6,
+      "agreement_strength": 4.67,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-07"
+      ],
+      "phase1_origins": {
+        "POSTURE-012": "grok",
+        "POSTURE-027": "gpt",
+        "POSTURE-041": "gemini",
+        "POSTURE-076": "claude",
+        "POSTURE-082": "claude",
+        "POSTURE-088": "claude"
+      },
+      "proposed_label": "Accumulative Inventory",
+      "proposed_behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
+      "proposed_example": "One tarnished key. Two moth-eaten flags. A jar of salt, bone ring, ticket stub. Note reading RETURN. Bearing: north-northeast.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Accumulative Inventory",
+          "behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
+          "example": "One tarnished key. Two moth-eaten flags. A jar of salt, bone ring, ticket stub. Note reading RETURN. Bearing: north-northeast.",
+          "absorbs": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Accumulative Catalog",
+          "behavior": "Builds texture through rhythmic lists of nouns, descriptors, and inventories. Minimizes verbs; meaning accrues via accumulation and juxtaposition of items.",
+          "example": "New wine, six fingers, shattered glass, salt ring, bone key, ozone, three lost names, the cut, fourteen echoes, exquisite rot.",
+          "absorbs": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through repetition, accumulation, or catalog. Anaphora, parallel phrases, comma-stacked nouns, or static loops. Pacing is rhythmic and building; register is incantatory, flat, or trance-like.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the name and the name and the name.",
+          "absorbs": [
+            "POSTURE-042",
+            "POSTURE-063",
+            "POSTURE-089",
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Clinical Detachment",
+          "behavior": "Documents reality through impersonal classification. Eliminates emotion and verbs in favor of noun-stacking, passive voice, institutional jargon, measurements, and rigid inventory lists.",
+          "example": "Observation: fluid breached sector four. Specimen exhibits 140 BPM. Inventory: three copper wires, one tarnished key. Seal.",
+          "absorbs": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088",
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Forensic Ledger",
+          "behavior": "Documents without affect. Uses logs, timestamps, measurements, numbered steps, inventories, coordinates, carve-outs, and passive voice.",
+          "example": "LOG 03:07 | Door opened 3 cm. Inventory: 1 key, 2 flags. Pulse 142. Action: reseal, report, await clearance.",
+          "absorbs": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-027",
+            "POSTURE-028",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-041",
+            "POSTURE-048",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-076",
+            "POSTURE-079",
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "overlap": 5,
+          "coverage": 0.83
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "posture_ids": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "size": 9,
+      "agreement_strength": 4.78,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-08"
+      ],
+      "phase1_origins": {
+        "POSTURE-014": "grok",
+        "POSTURE-029": "gpt",
+        "POSTURE-033": "gpt",
+        "POSTURE-047": "gemini",
+        "POSTURE-049": "gemini",
+        "POSTURE-069": "deepseek",
+        "POSTURE-072": "deepseek",
+        "POSTURE-077": "claude",
+        "POSTURE-087": "claude"
+      },
+      "proposed_label": "Intimate Address",
+      "proposed_behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
+      "proposed_example": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Intimate Address",
+          "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
+          "example": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
+          "absorbs": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077",
+            "POSTURE-087"
+          ],
+          "overlap": 9,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Intimate Whisper",
+          "behavior": "Addresses with soft, elliptical second-person or confessional intimacy. Uses seduction, vulnerability or gentle command to create conspiratorial closeness.",
+          "example": "Closer now. New wine warms under my tongue for you. Six fingers know the secrets the door whispered only to us.",
+          "absorbs": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077",
+            "POSTURE-087"
+          ],
+          "overlap": 9,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Intimate Confessional",
+          "behavior": "Closes the physical distance to an uncomfortable degree. Whispers secrets, supplications, or seductive bargains using elliptical second-person syntax and soft, visceral proximity.",
+          "example": "Lean closer. I hid the true name right here under my tongue. Let the dark wash over us\u2014you don\u2019t have to lie to me anymore.",
+          "absorbs": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077",
+            "POSTURE-087"
+          ],
+          "overlap": 9,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Lyrical Imagery",
+          "behavior": "Flowing rhythmic syntax rich in sensory metaphor, alliteration, and imagery. Pacing is melodic; register is rapturous, attentive, or story-like. Coherence comes from tone and perception.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+          "absorbs": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085",
+            "POSTURE-072",
+            "POSTURE-061"
+          ],
+          "overlap": 1,
+          "coverage": 0.11
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "posture_ids": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "size": 6,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-09"
+      ],
+      "phase1_origins": {
+        "POSTURE-015": "grok",
+        "POSTURE-034": "gpt",
+        "POSTURE-050": "gemini",
+        "POSTURE-060": "deepseek",
+        "POSTURE-071": "deepseek",
+        "POSTURE-081": "claude"
+      },
+      "proposed_label": "Absurd Logic",
+      "proposed_behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
+      "proposed_example": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Absurd Logic",
+          "behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
+          "example": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it.",
+          "absorbs": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Surreal Collage",
+          "behavior": "Pairs incompatible images with straight-faced grammar. Dream adjacency replaces causality; nonsense, childlike misfocus, and invented words remain matter-of-fact.",
+          "example": "Tuesday hired a shrimp to audit the moon. The staircase voted yes. I nodded, because my shadow said it was normal.",
+          "absorbs": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Surreal Absurdity",
+          "behavior": "Creates illogical leaps, non-sequiturs, and dreamlike juxtapositions of unrelated elements. Delivers absurdity or surreal collisions with flat or playful detachment.",
+          "example": "New wine unionized with six-fingered corpse, demands slop benefits. Tuesday approved the exquisite tango in your inbox.",
+          "absorbs": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Surreal Absurd",
+          "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, or childlike misapprehension. Grammar may be intact while meaning derails.",
+          "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+          "absorbs": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081",
+            "POSTURE-050"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        },
+        {
+          "model": "gemini",
+          "label": "Absurd Illogic",
+          "behavior": "Abandons causal reality while keeping grammar intact. Smashes unrelated semantic domains together in deadpan, dreamlike juxtapositions that refuse to explain their own bizarre logic.",
+          "example": "The geometry teacher wept as the umbrella elected itself mayor of the moon, mostly because Tuesday tastes like cheap insurance.",
+          "absorbs": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ],
+          "overlap": 6,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "posture_ids": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "size": 9,
+      "agreement_strength": 5.0,
+      "contributing_models": [
+        "claude",
+        "gpt"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-10"
+      ],
+      "phase1_origins": {
+        "POSTURE-016": "grok",
+        "POSTURE-023": "gpt",
+        "POSTURE-025": "gpt",
+        "POSTURE-028": "gpt",
+        "POSTURE-037": "gpt",
+        "POSTURE-038": "gemini",
+        "POSTURE-053": "gemini",
+        "POSTURE-064": "deepseek",
+        "POSTURE-079": "claude"
+      },
+      "proposed_label": "Clinical Detachment",
+      "proposed_behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
+      "proposed_example": "Subject C (ref. 11-4b): pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Clinical Detachment",
+          "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
+          "example": "Subject C (ref. 11-4b): pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold.",
+          "absorbs": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ],
+          "overlap": 9,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Forensic Ledger",
+          "behavior": "Documents without affect. Uses logs, timestamps, measurements, numbered steps, inventories, coordinates, carve-outs, and passive voice.",
+          "example": "LOG 03:07 | Door opened 3 cm. Inventory: 1 key, 2 flags. Pulse 142. Action: reseal, report, await clearance.",
+          "absorbs": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-027",
+            "POSTURE-028",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-041",
+            "POSTURE-048",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-076",
+            "POSTURE-079",
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "overlap": 9,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-14",
+      "posture_ids": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "size": 8,
+      "agreement_strength": 4.75,
+      "contributing_models": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "grok"
+      ],
+      "phase2_clusters": [
+        "CLUSTER-11"
+      ],
+      "phase1_origins": {
+        "POSTURE-018": "grok",
+        "POSTURE-021": "gpt",
+        "POSTURE-045": "gemini",
+        "POSTURE-056": "deepseek",
+        "POSTURE-068": "deepseek",
+        "POSTURE-073": "deepseek",
+        "POSTURE-086": "claude",
+        "POSTURE-090": "claude"
+      },
+      "proposed_label": "Probing Paradox",
+      "proposed_behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+      "proposed_example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+      "proposed_by": "claude",
+      "model_definitions": [
+        {
+          "model": "claude",
+          "label": "Probing Paradox",
+          "behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-044",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-062",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "overlap": 8,
+          "coverage": 1.0
+        },
+        {
+          "model": "grok",
+          "label": "Paradoxical Maxim",
+          "behavior": "Condenses into balanced paradoxical or inverted statements using chiasmus, antithesis. Creates gnomic profundity through structural turns and reflective compression.",
+          "example": "The new wine drinks those who refuse it. Six fingers grasp what the open hand already released in the cut.",
+          "absorbs": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "overlap": 8,
+          "coverage": 1.0
+        },
+        {
+          "model": "deepseek",
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed phrases or balanced clauses that turn on paradox, negation, or riddle. Meaning resides in structural reversal or absence. Pacing is slow, contemplative; each word is load-bearing.",
+          "example": "The key that fits is wrong. The right key fits nothing. Not-knowing opens more doors.",
+          "absorbs": [
+            "POSTURE-040",
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090",
+            "POSTURE-045",
+            "POSTURE-068",
+            "POSTURE-086"
+          ],
+          "overlap": 8,
+          "coverage": 1.0
+        },
+        {
+          "model": "gpt",
+          "label": "Dialectic Turn",
+          "behavior": "Corners the reader with inquiry and reversal. Uses rapid questions, paradox, chiasmus, antithesis, riddles, and thesis-then-complication pivots.",
+          "example": "Why do you knock, if you fear the answer? The door opens only when you stop asking it to, and that is the trap.",
+          "absorbs": [
+            "POSTURE-011",
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-040",
+            "POSTURE-044",
+            "POSTURE-056",
+            "POSTURE-062",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "overlap": 7,
+          "coverage": 0.88
+        }
+      ]
+    }
+  ],
+  "unplaced": [
+    {
+      "posture_id": "POSTURE-089",
+      "best_link_score": 2,
+      "best_link_partner": "POSTURE-002",
+      "model_views": {
+        "claude": {
+          "label": "Manic Eruption",
+          "behavior": "Language exceeds its own container. Run-on clauses, comma splices, caps, exclamations, guttural monosyllables, or breathless escalation past grammatical control. Whether driven by ecstasy, rage, panic, or feral instinct, the voice refuses to pause. Pacing is erratic or violent. Meaning is carried by momentum and force, not by individual words."
+        },
+        "gpt": {
+          "label": "Ritual Incantation",
+          "behavior": "Builds meaning through repetition and parallel clauses. Speaks as invocation or communal exhortation (we/you), letting rhythm do the work."
+        },
+        "grok": {
+          "label": "Fractured Rupture",
+          "behavior": "Shatters syntax with fragments, ellipses, dashes, interruptions, and incomplete thoughts. Evokes disorientation, panic or haunting through omission and broken pacing."
+        },
+        "deepseek": {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through repetition, accumulation, or catalog. Anaphora, parallel phrases, comma-stacked nouns, or static loops. Pacing is rhythmic and building; register is incantatory, flat, or trance-like."
+        },
+        "gemini": {
+          "label": "Shattered Fracture",
+          "behavior": "Breaks itself open through hesitation and trauma. Abandons predicates, relies heavily on ellipses and dashes, and creates disorientation by highlighting the missing connective tissue."
+        }
+      }
+    }
+  ]
+}
