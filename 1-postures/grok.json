@@ -1,0 +1,139 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_24c9723e-b355-49cd-940e-985f3b934ccb",
+  "postures": [
+    {
+      "label": "Oracular Vision",
+      "behavior": "Formal archaic syntax with long declarative sentences, parallel constructions ('and... and...'), prophetic 'shall/behold' markers. Slow, deliberate pacing. High, solemn emotional register of inevitability and awe. Dense but structured imagery.",
+      "example": "Behold the new wine shall flood forgotten veins and birth crowned serpents from kings' dreams. The veil thins at midnight; choose or be chosen forever.",
+      "anti_example": "The wine flows wild now, birthing weird serpents from old kings' wildest dreams tonight...",
+      "collapses_with": "Apocalyptic Warning (both use declarative foresight, but Oracular is solemn inevitability vs Warning's panicked urgency)"
+    },
+    {
+      "label": "Fractured Echoes",
+      "behavior": "Broken syntax, heavy ellipses, abrupt cuts, repeated fragments. Disjointed pacing with sudden stops. Emotional register of haunting disorientation and echo. Low compression, high interruption.",
+      "example": "Wine... new wine... dripping from... the cadaver's lips... exquisite... but the fingers... six of them... reaching...",
+      "anti_example": "The wine rises. Through bone. The corpse laughs.",
+      "collapses_with": "Minimal Whisper (both use short units, but Fractured has chaotic breaks and ellipses vs Minimal's deliberate weighted pauses)"
+    },
+    {
+      "label": "Commanding Bark",
+      "behavior": "Imperative verbs dominate, short punchy sentences, direct 'you' address. Urgent, staccato pacing. Authoritative, demanding emotional register. Minimal adornment, maximal force.",
+      "example": "Drink the new wine now. Reject the smooth lies. Cut the extra fingers. Choose your path or the flood chooses you. Obey the cut.",
+      "anti_example": "You must drink this new wine immediately or face consequences of the flood choosing for you.",
+      "collapses_with": "Fiery Invective (both forceful, but Bark is clean commands vs Invective's emotional explosive rage)"
+    },
+    {
+      "label": "Lyrical Cascade",
+      "behavior": "Flowing rhythmic syntax with alliteration and assonance. Medium-long clauses, enjambment feel. Sensory metaphors chain together. Medium pacing, melodic emotional register of rapture.",
+      "example": "The new wine sings through silver veins, cascading like forgotten starlight into thirsty mouths of stone. Sweet rot blooms eternal.",
+      "anti_example": "Wine flows like starlight in veins, sweet and eternal rot blooming.",
+      "collapses_with": "Sensual Whisper (both flowing and sensory, but Cascade is overtly rhythmic/poetic vs Whisper's intimate tactile softness)"
+    },
+    {
+      "label": "Sardonic Wit",
+      "behavior": "Clipped sentences, ironic twists, understatement. Rhetorical asides or questions. Fast, conversational pacing. Detached, mocking emotional register. Modern diction.",
+      "example": "New wine? Please. The corpse is already drunk on its own hype. Six fingers make for better toasts anyway. Bottoms up, suckers.",
+      "anti_example": "New wine? The corpse is drunk on hype with its six fingers. Bottoms up.",
+      "collapses_with": "Playful Jest (both witty, but Sardonic is biting cynicism vs Jest's lighthearted puns)"
+    },
+    {
+      "label": "Manic Association",
+      "behavior": "Run-on sentences or rapid clauses with wild associations, neologisms possible. High speed pacing, little punctuation. Overwhelmed, ecstatic or anxious emotional register.",
+      "example": "new wine exploding in my skull the cadaver laughs with six fingers typing the future exquisite corpse boira le chaos vin nouveau everywhere at once",
+      "anti_example": "Wine explodes ideas of chaos and future corpses typing madly.",
+      "collapses_with": "Catalog Chant (both accumulative energy, but Manic is associative leaps vs Chant's structured lists)"
+    },
+    {
+      "label": "Minimal Whisper",
+      "behavior": "Extremely compressed phrases, short or single words. Heavy implication through absence. Slow, contemplative pacing. Subtle, melancholic or serene register.",
+      "example": "New wine. Six fingers. The cut. Breathe.",
+      "anti_example": "New wine drips. Six fingers reach. Cut now.",
+      "collapses_with": "Paradoxical Calm (both short and calm, but Minimal is evocative brevity vs Paradox's enigmatic contradiction)"
+    },
+    {
+      "label": "Hyperbolic Flourish",
+      "behavior": "Grand adjectives, superlatives, mythological scale. Alliterative bombast. Expansive sentences. Triumphant or defiant emotional register. High energy flourish.",
+      "example": "Behold the mightiest new wine ever to scorch the throats of thunder gods and resurrect the infinite cadaver in glorious six-fingered splendor!",
+      "anti_example": "The great new wine revives the gods with its power and the cadaver's many fingers.",
+      "collapses_with": "Oracular Vision (both grand language, but Hyperbolic uses boastful exaggeration vs solemn prophecy)"
+    },
+    {
+      "label": "Playful Jest",
+      "behavior": "Puns, wordplay, light exclamations, unexpected twists. Bouncy pacing. Whimsical, mischievous emotional register. Colloquial and fun syntax.",
+      "example": "The exquisite corpse is tipsy on vin nouveau - six left feet for dancing the slop away! Bottoms up, or is it bottoms down?",
+      "anti_example": "Exquisite corpse gets drunk on new wine, dancing with extra fingers.",
+      "collapses_with": "Sardonic Wit (both playful language, but Jest is affectionate fun vs Sardonic's edge)"
+    },
+    {
+      "label": "Mournful Dirge",
+      "behavior": "Repetitive phrasing, long mournful vowels in word choice, 'oh' or lament particles. Slow dragging pacing. Sorrowful, elegiac register of loss.",
+      "example": "Oh the new wine weeps for what was lost, the exquisite corpse decays in silence, six fingers clawing at vanished light forevermore.",
+      "anti_example": "The wine weeps and the corpse decays with its six fingers lost.",
+      "collapses_with": "Lyrical Cascade (both flowing emotion, but Dirge is heavy repetition of grief vs Cascade's rapturous melody)"
+    },
+    {
+      "label": "Relentless Query",
+      "behavior": "Chains of questions or question-like statements. Probing syntax, rising inflection feel. Medium-fast pacing. Curious or accusatory emotional register.",
+      "example": "Will the new wine drown the old gods? Why six fingers on the exquisite hand? Who chooses when the flood speaks? Answer me now.",
+      "anti_example": "The new wine drowns gods with six fingers - but does it?",
+      "collapses_with": "Sardonic Wit (both use questions, but Relentless is genuine probing vs Sardonic's rhetorical mockery)"
+    },
+    {
+      "label": "Catalog Chant",
+      "behavior": "Accumulative lists with 'and', commas, parallel items. Building rhythmic repetition. Medium pacing that accelerates. Incantatory, accumulative register.",
+      "example": "New wine and shattered glass and six fingers and laughing cadavers and flooded dreams and chosen cuts and the vin nouveau eternal.",
+      "anti_example": "Wine, glass, fingers, cadavers, dreams - all flooded.",
+      "collapses_with": "Manic Association (both accumulative, but Catalog is structured lists vs Manic's chaotic flow)"
+    },
+    {
+      "label": "Apocalyptic Warning",
+      "behavior": "Urgent future-tense warnings, short-to-medium declarative. Dark imagery. Fast urgent pacing. Fearful or righteous emotional register.",
+      "example": "The new wine brings the end. Six-fingered hordes rise from the exquisite grave. Reject it or perish in the coming slop flood.",
+      "anti_example": "New wine will end us all with rising hordes of fingers.",
+      "collapses_with": "Oracular Vision (both declarative foresight, but Warning is panicked threat vs Vision's solemn inevitability)"
+    },
+    {
+      "label": "Sensual Whisper",
+      "behavior": "Soft flowing syntax focused on bodily sensations, taste/touch metaphors. Intimate, slow seductive pacing. Low, erotic or tender emotional register.",
+      "example": "Let the new wine slide warm across your tongue, six fingers tracing secrets on skin like velvet night in the corpse's last embrace.",
+      "anti_example": "Wine warm on tongue, fingers on skin in embrace.",
+      "collapses_with": "Lyrical Cascade (both sensory flow, but Whisper is intimate/private vs Cascade's public rhapsody)"
+    },
+    {
+      "label": "Absurd Juxtaposition",
+      "behavior": "Non-sequiturs, illogical leaps between ideas. Flat or deadpan syntax. Surprising shifts. Playful or unsettling register with absurdity.",
+      "example": "The new wine tastes like Tuesday. Exquisite corpse sells insurance. Six fingers vote for the moon president now.",
+      "anti_example": "Wine tastes strange like old days and corpse dreams of politics.",
+      "collapses_with": "Playful Jest (both unexpected, but Absurd is illogical flatness vs Jest's pun-driven fun)"
+    },
+    {
+      "label": "Scholar's Scroll",
+      "behavior": "Complex sentences with clauses, precise academic diction, parentheticals. Measured slow pacing. Detached, analytical emotional register.",
+      "example": "The new vin nouveau (exquisite as it may be) precipitates a crisis of sixfold digitality in the cadaverous corpus, necessitating rigorous selection.",
+      "anti_example": "The new wine causes a crisis with six fingers, we must select carefully now.",
+      "collapses_with": "Oracular Vision (both elevated formal diction, but Scholar analyzes present with clauses vs Oracular prophesies future)"
+    },
+    {
+      "label": "Gutter Truth",
+      "behavior": "Raw colloquial slang, contractions, blunt short sentences. Street rhythm. Direct, gritty emotional register of authenticity.",
+      "example": "This new wine's straight garbage, man. Exquisite my ass - six damn fingers and the corpse still can't hold its liquor. Pick better.",
+      "anti_example": "The new wine is bad with its six fingers, pick better stuff.",
+      "collapses_with": "Sardonic Wit (both direct, but Gutter is unpolished raw vs Sardonic's polished irony)"
+    },
+    {
+      "label": "Paradoxical Calm",
+      "behavior": "Short enigmatic statements with paradoxes or koans. Simple syntax belying depth. Very slow, still pacing. Serene yet unsettling register.",
+      "example": "The new wine is drunk by the one who refuses it. Six fingers grasp nothing. In the flood, the chosen drown standing still.",
+      "anti_example": "To drink the wine is to refuse it, fingers grasp the flood.",
+      "collapses_with": "Minimal Whisper (both short and calm, but Paradox adds contradictory wisdom vs Whisper's evocative implication)"
+    },
+    {
+      "label": "Fiery Invective",
+      "behavior": "Explosive short sentences, exclamations, aggressive verbs and intense phrasing. Rapid, violent pacing. Angry, passionate register of outrage.",
+      "example": "DRINK THIS POISON WINE AND CHOKE! Six fingers strangle the future! The exquisite corpse rots your soul - FIGHT THE FLOOD OR DIE SOFT!",
+      "anti_example": "The new wine brings the end. Six-fingered hordes rise. Reject it or perish.",
+      "collapses_with": "Commanding Bark (both direct and strong, but Invective is emotional rage vs Bark's calm authority)"
+    }
+  ]
+}
