@@ -1,0 +1,324 @@
+{
+  "model": "deepseek",
+  "url": "https://chat.deepseek.com/share/vq3s19ztmnp5bjkkw5",
+  "clusters": [
+    {
+      "label": "Prophetic Declamation",
+      "members": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-054",
+        "POSTURE-078",
+        "POSTURE-084"
+      ],
+      "behavior": "Formal, declarative syntax with future tense or timeless pronouncements; solemn, awe-inspiring tone; often uses archaic or grand diction; slow, deliberate pacing.",
+      "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed in blood.",
+      "borderline": [
+        {
+          "id": "POSTURE-084",
+          "could_also_be": "Lyrical Flow",
+          "why_here": "Its monumental, retrospective tone aligns with prophetic gravity, though it lacks future tense."
+        }
+      ]
+    },
+    {
+      "label": "Commanding Urgency",
+      "members": [
+        "POSTURE-003",
+        "POSTURE-019",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-048",
+        "POSTURE-049",
+        "POSTURE-059",
+        "POSTURE-074",
+        "POSTURE-091"
+      ],
+      "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+      "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+      "borderline": [
+        {
+          "id": "POSTURE-091",
+          "could_also_be": "Ritual Incantation",
+          "why_here": "Its hortatory address to a congregation is imperative in force, though it has communal ritual elements."
+        }
+      ]
+    },
+    {
+      "label": "Fractured Disorientation",
+      "members": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-046",
+        "POSTURE-050",
+        "POSTURE-055",
+        "POSTURE-067",
+        "POSTURE-075",
+        "POSTURE-089"
+      ],
+      "behavior": "Broken syntax with ellipses, dashes, abrupt cuts; disjointed pacing; emotional register of panic, disorientation, or haunting; language interrupts itself.",
+      "example": "The door... it opened... but no one... shadows... too late now... can't breathe... falling...",
+      "borderline": [
+        {
+          "id": "POSTURE-050",
+          "could_also_be": "Lyrical Flow",
+          "why_here": "Its naive run-on structure creates a disjointed effect, fitting fragmented disorientation better than lyrical flow."
+        },
+        {
+          "id": "POSTURE-067",
+          "could_also_be": "Manic Surrealism",
+          "why_here": "Exclamatory bursts are more about reactive fragmentation than wild associative leaps."
+        },
+        {
+          "id": "POSTURE-089",
+          "could_also_be": "Ritual Incantation",
+          "why_here": "The mechanical repetition here degrades meaning into fragmentation, not ritual chant."
+        }
+      ]
+    },
+    {
+      "label": "Lyrical Flow",
+      "members": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-014",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-061",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+      "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+      "borderline": [
+        {
+          "id": "POSTURE-061",
+          "could_also_be": "Minimal Compression",
+          "why_here": "Its narrative snippet retains emotional and sensory weight, aligning with lyrical flow rather than extreme brevity."
+        },
+        {
+          "id": "POSTURE-014",
+          "could_also_be": "Intimate Whisper",
+          "why_here": "While intimate, its primary mode is sensory flow and poetic rhythm, fitting lyrical better."
+        }
+      ]
+    },
+    {
+      "label": "Witty Cynicism",
+      "members": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-015",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070",
+        "POSTURE-081"
+      ],
+      "behavior": "Ironic, playful, or cynical tone; concise or conversational syntax; often uses rhetorical questions, understatement, or unexpected twists; modern diction.",
+      "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+      "borderline": [
+        {
+          "id": "POSTURE-081",
+          "could_also_be": "Manic Surrealism",
+          "why_here": "Its lateral associations are delivered with wit and control, not manic overwhelm."
+        },
+        {
+          "id": "POSTURE-015",
+          "could_also_be": "Manic Surrealism",
+          "why_here": "Absurd juxtapositions here are flat and deadpan, fitting cynical wit more than surreal chaos."
+        }
+      ]
+    },
+    {
+      "label": "Accumulative Inventory",
+      "members": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "behavior": "Accumulative lists of nouns or noun phrases; minimal verbs; flat, objective register; creates texture through enumeration.",
+      "example": "Three rusted keys, a photograph of strangers, broken glass, the scent of ozone, a child's shoe, silence.",
+      "borderline": [
+        {
+          "id": "POSTURE-088",
+          "could_also_be": "Analytical Detachment",
+          "why_here": "Spatial coordinates are presented as a list, not as analytical reasoning, fitting inventory."
+        }
+      ]
+    },
+    {
+      "label": "Analytical Detachment",
+      "members": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "behavior": "Complex, formal sentences with precise diction; logical structure (if/then, parentheticals); detached, analytical tone; may include jargon or citations.",
+      "example": "The phenomenon (hereafter 'the event') correlates with elevated entropy in the subject's timeline, necessitating further observation.",
+      "borderline": [
+        {
+          "id": "POSTURE-079",
+          "could_also_be": "Accumulative Inventory",
+          "why_here": "Its forensic report uses clinical narrative, not pure listing, so it belongs with analytical detachment."
+        },
+        {
+          "id": "POSTURE-038",
+          "could_also_be": "Accumulative Inventory",
+          "why_here": "Observation of processes involves verbs and measurement, not static inventory, fitting analytical."
+        }
+      ]
+    },
+    {
+      "label": "Intimate Whisper",
+      "members": [
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077"
+      ],
+      "behavior": "Second-person or first-person confessional; soft, gentle syntax; intimate distance; shares secrets or seduces; often uses sensory details of touch or emotion.",
+      "example": "I kept your name under my tongue, warm and secret. Lean closer, and I'll give it back.",
+      "borderline": [
+        {
+          "id": "POSTURE-033",
+          "could_also_be": "Lyrical Flow",
+          "why_here": "Its seductive contract is built on intimate address, not lyrical imagery, so it fits here."
+        }
+      ]
+    },
+    {
+      "label": "Minimal Compression",
+      "members": [
+        "POSTURE-007",
+        "POSTURE-021",
+        "POSTURE-031",
+        "POSTURE-066",
+        "POSTURE-073"
+      ],
+      "behavior": "Extremely compressed phrases; single words or short clauses; heavy implication through absence; slow, contemplative pacing; evokes serenity or melancholy.",
+      "example": "Cold wind. Empty chair. The last word unsaid. Breathe.",
+      "borderline": [
+        {
+          "id": "POSTURE-021",
+          "could_also_be": "Witty Cynicism",
+          "why_here": "Its gnomic strike is more about compressed wisdom than ironic tone, suiting minimal."
+        },
+        {
+          "id": "POSTURE-073",
+          "could_also_be": "Paradoxical Enigma",
+          "why_here": "Philosophical maxims are concise and reflective, not necessarily paradoxical, so minimal fits."
+        }
+      ]
+    },
+    {
+      "label": "Relentless Inquiry",
+      "members": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "behavior": "Chains of questions or interrogative syntax; probing, curious, or accusatory tone; medium-fast pacing; seeks answers or challenges.",
+      "example": "Why do the stars hide? Who built the walls? What do you know that you're not telling me?",
+      "borderline": [
+        {
+          "id": "POSTURE-011",
+          "could_also_be": "Witty Cynicism",
+          "why_here": "Its genuine probing questions lack sardonic edge, fitting inquiry over wit."
+        }
+      ]
+    },
+    {
+      "label": "Paradoxical Enigma",
+      "members": [
+        "POSTURE-018",
+        "POSTURE-040",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "behavior": "Enigmatic, self-contradictory statements; balanced syntax with twists; often uses chiasmus or paradox; calm or playful-serious tone; invites reflection.",
+      "example": "The door that opens only when you stop knocking. The silence that speaks louder than any voice.",
+      "borderline": [
+        {
+          "id": "POSTURE-040",
+          "could_also_be": "Prophetic Declamation",
+          "why_here": "Its cryptic nature relies on paradox more than prophecy, despite archaic tone."
+        },
+        {
+          "id": "POSTURE-086",
+          "could_also_be": "Analytical Detachment",
+          "why_here": "Its argumentative reversal is a form of paradox, not detached analysis."
+        },
+        {
+          "id": "POSTURE-018",
+          "could_also_be": "Minimal Compression",
+          "why_here": "Though brief, its core is paradoxical wisdom, making it fit better here."
+        }
+      ]
+    },
+    {
+      "label": "Manic Surrealism",
+      "members": [
+        "POSTURE-006",
+        "POSTURE-034",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-083",
+        "POSTURE-052"
+      ],
+      "behavior": "Run-on sentences or rapid clauses with wild associations; neologisms or surreal imagery; high-speed pacing; ecstatic or anxious register; language feels overwhelmed.",
+      "example": "neon butterflies in my veins the clock melts into laughter and the walls are singing my name backwards faster faster",
+      "borderline": [
+        {
+          "id": "POSTURE-052",
+          "could_also_be": "Prophetic Declamation",
+          "why_here": "Its chaotic, all-caps rant is driven by manic energy, not solemn prophecy."
+        }
+      ]
+    },
+    {
+      "label": "Ritual Incantation",
+      "members": [
+        "POSTURE-029",
+        "POSTURE-042",
+        "POSTURE-063",
+        "POSTURE-080",
+        "POSTURE-087"
+      ],
+      "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+      "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+      "borderline": [
+        {
+          "id": "POSTURE-080",
+          "could_also_be": "Lyrical Flow",
+          "why_here": "Its repetitive lament is ritualistic in structure, not purely lyrical."
+        },
+        {
+          "id": "POSTURE-029",
+          "could_also_be": "Intimate Whisper",
+          "why_here": "Prayer addresses the divine with ritual repetition, making it incantatory rather than intimate."
+        }
+      ]
+    }
+  ]
+}
