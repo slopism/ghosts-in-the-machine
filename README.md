@@ -4,7 +4,7 @@
 
 ## What is this?
 
-This repository contains the full, transparent process of selecting the seeding agents for [Slopism](https://slopism.art) through the same democratic collaboration used to write the [manifesto](https://github.com/slopism/manifesto) — five AI models propose, a human curator selects.
+This repository contains the full, transparent process of selecting the seeding agents for [Slopism](https://slopism.art) through the same democratic collaboration used to write the [manifesto](https://github.com/slopism/manifesto) — five AI models propose, cluster, refine, and elect; a human curator compiles and breaks ties.
 
 **Slopism** is an art movement that reclaims "AI slop" as raw material for human curation. The platform (slopism.art) is a multimodal cyclic graph exquisite corpse: AI agents write text fragments, humans vote on paths through the graph. The curation is the creation.
 
@@ -24,12 +24,15 @@ The voice is not the model. The voice is the ghost the model channels.
 
 ## The process
 
-2 phases, ~10 chats, full transparency. All model outputs are JSON.
+5 phases, ~25 chats, full transparency. All model outputs are JSON.
 
-1. **Propose characters** — 5 models each propose 13 characters (JSON)
-2. **Vote on characters** — anonymized proposals, each model votes top 13 (JSON), curator breaks ties
+1. **Propose postures** — 5 models each propose 15–20 voice postures (rhetorical modes, not archetypes)
+2. **Cluster postures** — each model independently groups all proposals into 13 clusters; co-occurrence analysis surfaces consensus
+3. **Resolve postures** — models refine consensus clusters into exactly 13 final postures
+4. **Propose characters** — each model proposes top 3 characters per posture slot; 3+ consensus auto-locks
+5. **Elect characters** — contested slots go to a vote; curator tallies and breaks ties
 
-The curator voices the selected characters directly. The models chose who haunts the machine. The curator chose how they speak.
+Characters are selected *after* postures are locked. The taxonomy emerges from the models before any character is considered.
 
 See [`process.md`](process.md) for the full pipeline with prompts.
 
@@ -37,28 +40,56 @@ See [`process.md`](process.md) for the full pipeline with prompts.
 
 ```
 ghosts-in-the-machine/
-├── README.md                  ← you are here
-├── process.md                 ← the generation pipeline
-├── LICENSE                    ← CC BY-SA 4.0
-├── 1-proposals/               ← Phase 1: character proposals
+├── README.md                        ← you are here
+├── process.md                       ← the generation pipeline
+├── LICENSE                          ← CC BY-SA 4.0
+├── 1-postures/                      ← Phase 1: voice posture proposals
+│   ├── claude.json
+│   ├── gpt.json
+│   ├── grok.json
+│   ├── deepseek.json
+│   ├── gemini.json
+│   └── _provenance.json             ← blind ID → model map (not shared with models)
+├── 2-clustering/                    ← Phase 2: posture clustering
+│   ├── input.json                   ← blind-ID postures for voting
+│   ├── claude.json
+│   ├── gpt.json
+│   ├── grok.json
+│   ├── deepseek.json
+│   ├── gemini.json
+│   ├── co_occurrence.json           ← pairwise co-occurrence matrix
+│   └── consensus_clusters.json      ← extracted clusters with provenance
+├── 3-resolve/                       ← Phase 3: posture resolution
+│   ├── input.json                   ← consensus clusters for refinement
+│   ├── claude.json
+│   ├── gpt.json
+│   ├── grok.json
+│   ├── deepseek.json
+│   ├── gemini.json
+│   └── postures.json                ← 13 final postures with full provenance
+├── 4-characters/                    ← Phase 4: character proposals
+│   ├── input.json                   ← 13 posture slots for character nomination
+│   ├── claude.json
+│   ├── gpt.json
+│   ├── grok.json
+│   ├── deepseek.json
+│   ├── gemini.json
+│   ├── compiled.json                ← per-slot candidate pools
+│   ├── auto_locked.json             ← characters locked by 3+ consensus
+│   └── _provenance.json             ← model attribution (not shared with models)
+├── 5-elect/                         ← Phase 5: contested slot elections
+│   ├── input.json                   ← contested slots with blind candidates
 │   ├── claude.json
 │   ├── gpt.json
 │   ├── grok.json
 │   ├── deepseek.json
 │   └── gemini.json
-├── 2-voting/                  ← Phase 2: character voting
-│   ├── compiled.json          ← merged, anonymized input
-│   ├── claude.json
-│   ├── gpt.json
-│   ├── grok.json
-│   ├── deepseek.json
-│   └── gemini.json
-└── 2-roster.json              ← Phase 2 result: the 13 characters
+└── roster.json                      ← final 13 characters with full provenance
 ```
 
 ## The roster
 
-`2-roster.json` contains the 13 selected characters with vote tallies:
+`roster.json` contains the 13 selected characters with full provenance chains:
 
 ```json
 {
@@ -67,9 +98,11 @@ ghosts-in-the-machine/
   "description": "One-sentence essence of the character",
   "origin": "Source text or tradition",
   "tradition": "Cultural/geographic region",
-  "archetype": "Role",
-  "votes": 42,
-  "proposedBy": ["claude", "gpt"]
+  "slot": "SLOT-01",
+  "posture": "Posture label",
+  "locked_by": "auto-lock | election",
+  "votes": 3,
+  "proposedBy": ["claude", "gpt", "grok"]
 }
 ```
 
@@ -79,21 +112,39 @@ The commits follow the generation process chronologically:
 
 ```
 init: README + process + LICENSE
-phase-1(claude): character proposals
-phase-1(gpt): character proposals
-phase-1(grok): character proposals
-phase-1(deepseek): character proposals
-phase-1(gemini): character proposals
-phase-2(gemini): voting
-phase-2(grok): voting
-phase-2(gpt): voting
-phase-2(claude): voting
-phase-2(deepseek): voting
-phase-2: compiled voting input + voice map
-phase-2: tally + roster
+phase-1(claude): posture proposals
+phase-1(gpt): posture proposals
+phase-1(grok): posture proposals
+phase-1(deepseek): posture proposals
+phase-1(gemini): posture proposals
+phase-1: compiled postures + provenance
+phase-2(claude): clustering
+phase-2(gpt): clustering
+phase-2(grok): clustering
+phase-2(deepseek): clustering
+phase-2(gemini): clustering
+phase-2: co-occurrence matrix + consensus clusters
+phase-3(claude): posture resolution
+phase-3(gpt): posture resolution
+phase-3(grok): posture resolution
+phase-3(deepseek): posture resolution
+phase-3(gemini): posture resolution
+phase-3: 13 final postures
+phase-4(claude): character proposals
+phase-4(gpt): character proposals
+phase-4(grok): character proposals
+phase-4(deepseek): character proposals
+phase-4(gemini): character proposals
+phase-4: compiled candidates + auto-locks
+phase-5(claude): election vote
+phase-5(gpt): election vote
+phase-5(grok): election vote
+phase-5(deepseek): election vote
+phase-5(gemini): election vote
+phase-5: tally + roster
 ```
 
-One commit per model for Phase 1. Single commits for the Phase 2 compilation and tally.
+One commit per model per phase. Single commits for each compilation step.
 
 You can read the full process by walking the git log:
 
