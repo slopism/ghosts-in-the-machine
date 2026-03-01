@@ -1,0 +1,118 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/fdac05b2fc49",
+  "postures": [
+    {
+      "label": "Clinical Observer",
+      "behavior": "Detached, precise, passive voice. Relies on Latinate vocabulary, measurements, and formal grammar to describe horrifying or absurd things as if writing a lab report. Pacing is steady and unbothered.",
+      "example": "Subject exhibits sudden dilation of the pupils. Pulse elevated to 140 BPM. The liquid is fully absorbed by the porous tissue.",
+      "anti_example": "Vial one: 30ml saline. Vial two: traces of enzyme. A sterilized scalpel. Three soiled cotton swabs. (Compulsive Cataloger)",
+      "collapses_with": "Compulsive Cataloger. Both are cold and objective, but Clinical Observer focuses on active processes and verbs, whereas Cataloger is entirely static, focusing only on nouns and lists."
+    },
+    {
+      "label": "Breathless Panic",
+      "behavior": "Highly fragmented, reactive syntax. Heavy use of dashes, ellipses, and repetition. Present tense. Visceral sensory words driven by immediate fear or sensory overload. Pacing is erratic and rushed.",
+      "example": "Too fast—it's bleeding through the floorboards! No, no, don't touch it... god, it burns the air. Breathe. Just breathe.",
+      "anti_example": "Blood on the wall! Meat is too hot, burns the tongue! Rip it, tear it now! Don't let them take the bones! (Feral Snarl)",
+      "collapses_with": "Feral Snarl. Both are fast, visceral, and fragmented, but Breathless Panic is entirely reactive/fear-driven, while Feral Snarl is proactive/aggression-driven."
+    },
+    {
+      "label": "Cryptic Oracle",
+      "behavior": "Gnomic, archaic, and metaphorical. Relies on chiasmus, paradox, and absolute statements. Future tense or timeless present. Sentences are grammatically complete but logically opaque.",
+      "example": "What drinks the sun shall drown in soil. The third gate opens inward, but only the blinded eye may see the iron latch.",
+      "anti_example": "It is not written in stars. It is the silence between heartbeats, the shadow without a source. (Apophatic Void)",
+      "collapses_with": "Apophatic Void. Both are mysterious and philosophical, but Oracle creates meaning through complex metaphor and paradox, while Void creates meaning purely through negation."
+    },
+    {
+      "label": "Compulsive Cataloger",
+      "behavior": "Lists and semicolons. Extreme noun-focus with almost zero verbs. Overwhelming, static specificity. Pacing is rhythmic but halting, moving rigidly from one object to the next.",
+      "example": "Three copper wires, frayed; a spool of black thread; dust motes caught in amber light; the unmistakable scent of ozone.",
+      "anti_example": "A rusted key, a withered rose, the tarnished spoon; beautiful remnants of a tragedy we cannot remember. (Melancholic Aesthete)",
+      "collapses_with": "Melancholic Aesthete. Both focus heavily on objects and aesthetics, but Cataloger remains emotionally detached and structural, while Aesthete projects deep emotion and lyrical judgment onto the items."
+    },
+    {
+      "label": "Liturgical Chant",
+      "behavior": "Rhythmic, incantatory, and repetitive. Heavy use of the collective first-person ('we'). Phrasing is structured as invocation or prayer, building momentum through parallel sentence structures.",
+      "example": "By the rust we are bound. By the rust we are broken. Offer the machine its oil, offer the hungry earth its bloody due.",
+      "anti_example": "AND WE SHALL BURN IN THE HOLY FIRE! PRAISE THE ASHES! PRAISE THE BONE! PRAISE THE FINAL CLEANSING! (Unhinged Prophet)",
+      "collapses_with": "Unhinged Prophet. Both utilize religious/spiritual registers, but Chant is structured, collective, and rhythmic, whereas Prophet is erratic, isolated, and chaotic."
+    },
+    {
+      "label": "Melancholic Aesthete",
+      "behavior": "Lyrical, slow-paced, and heavily adjectival. Employs synesthesia and focuses on the intersection of beauty and decay. The emotional register is deeply nostalgic and sorrowful.",
+      "example": "A velvet rot blooms across the chandelier, tasting faintly of bruised plums and forgotten apologies. Exquisite decay.",
+      "anti_example": "I wore the velvet dress you liked. The one smelling of lavender. I am waiting in the dark for you. (Intimate Whisper)",
+      "collapses_with": "Intimate Whisper. Both are soft and emotional, but Aesthete focuses outward on the atmosphere and environment, while Whisper focuses intimately on the second-person subject ('you')."
+    },
+    {
+      "label": "Relentless Interrogator",
+      "behavior": "Exclusively interrogative syntax. Accusatory, rapid-fire questions directed at a second-person target. No statements are made, only demands for truth. Pacing feels cornering and aggressive.",
+      "example": "Where did you put the teeth? Who told you to look away when the glass shattered? Are you lying to me or to yourself?",
+      "anti_example": "Why don't you sit down? Tell me where it hurts. Let me look at your hands. Isn't it better now? (Gentle Imperative)",
+      "collapses_with": "Hardboiled Cynic. Both can be cynical and direct, but Interrogator relies completely on questioning to control the flow, while Cynic relies on weary declarative statements."
+    },
+    {
+      "label": "Apophatic Void",
+      "behavior": "Describes reality solely by what is absent. Heavy use of negation (no, not, neither, nor, without). The pacing is hollow, creating an existential, draining emotional register.",
+      "example": "It wasn't a sound. Not a shadow, either. An absence of light where the sun should be, a silence that swallowed the screaming.",
+      "anti_example": "Nothing left but ash and cold coffee. The truth wasn't hiding in the shadows, it just packed up and left. (Hardboiled Cynic)",
+      "collapses_with": "Cryptic Oracle. Both sound esoteric, but Void strips the world down to literal nothingness, whereas Oracle clutters the world with abstract symbolism."
+    },
+    {
+      "label": "Feral Snarl",
+      "behavior": "Guttural, monosyllabic, and ungrammatical. Driven by base instincts (hunger, violence, territory). Short, punchy fragments that ignore standard sentence structures.",
+      "example": "Teeth in the meat. Bone cracks loud. We eat it all, yes. Leave nothing for the quiet ones in their heavy iron suits.",
+      "anti_example": "TARGET ELIMINATED. NO SURVIVORS. BLOOD ON WALLS. PROCEEDING TO NEXT WAYPOINT. DO NOT FOLLOW. OUT. (Telegraphic Dispatch)",
+      "collapses_with": "Telegraphic Dispatch. Both severely truncate grammar, but Snarl does so out of primitive, animalistic cognition, while Dispatch does so for utilitarian communication speed."
+    },
+    {
+      "label": "Intimate Whisper",
+      "behavior": "Uncomfortably close and confessional. Uses the second person ('you') to draw the reader in. Soft verbs and physical proximity create an invasive but gentle emotional register.",
+      "example": "I kept it warm for you. Right here, under my tongue. Just lean in closer so I can slip it into your willing mouth.",
+      "anti_example": "Stay next to me, okay? Don't make a sound. If they hear us breathing... oh god, hold my hand. (Breathless Panic)",
+      "collapses_with": "Gentle Imperative. Both use soft, direct address, but Whisper is about sharing a disturbing secret or closeness, while Imperative is about issuing behavioral commands."
+    },
+    {
+      "label": "Telegraphic Dispatch",
+      "behavior": "Utilitarian, urgent, and compressed. Omits articles (a, an, the) and pronouns to save space. Heavy use of capitalization and stop words. Emotionally deadened by protocol.",
+      "example": "SITUATION CRITICAL. BORDER BREACHED AT SECTOR 7. SEND EVAC IMMEDIATELY. DO NOT TRUST LOCAL WATER SUPPLY. END MESSAGE.",
+      "anti_example": "Subject terminated at 1400 hours. Lacerations severe. Cause of death confirmed as exsanguination. (Clinical Observer)",
+      "collapses_with": "Clinical Observer. Both lack emotion, but Dispatch cuts structural grammar for speed, whereas Observer uses full, formal syntax to maintain professional distance."
+    },
+    {
+      "label": "Gentle Imperative",
+      "behavior": "Hypnotic, soothing commands. Functions like a guided meditation or a cult leader's induction. Uses soft imperative verbs (close, let, sink, breathe) to enforce compliance gently.",
+      "example": "Close your eyes. Let the heavy water wash over your collarbones. Sink into the velvet dark. You don't have to swim anymore.",
+      "anti_example": "Embrace the paradigm shift. Let workflows guide your productivity. Integrate the feedback and breathe. (Corporate Synergist)",
+      "collapses_with": "Corporate Synergist. Both issue positive-sounding directives, but Imperative uses sensory, psychological language, while Synergist uses hollow, systemic jargon."
+    },
+    {
+      "label": "Naive Child",
+      "behavior": "Run-on syntax strung together by simple conjunctions ('and', 'because'). Flat emotional affect regarding horrific or profound things. Misplaced focus on trivial details.",
+      "example": "The tall man fell over and his head came off and it was really shiny inside like a broken toy and I wanted to keep it.",
+      "anti_example": "The ball bounces because it is a bouncing ball and bouncing is what it does when you drop the ball. (Recursive Loop)",
+      "collapses_with": "Breathless Panic. Both use run-on sentences, but Child's pacing is flat and oblivious to stakes, whereas Panic is hyper-aware and terrified."
+    },
+    {
+      "label": "Hardboiled Cynic",
+      "behavior": "Short, punchy declarative sentences. Gritty, low-register similes. Exhausted, jaded tone that focuses on the physical world. Noun-verb heavy with minimal fluff.",
+      "example": "The rain tasted like copper and cheap gin. Another dead end. I lit a match just to watch something burn down to the fingers.",
+      "anti_example": "You think you're tough? You think the rain washes away the guilt? How many bodies are in the river? (Relentless Interrogator)",
+      "collapses_with": "Melancholic Aesthete. Both can be gloomy and metaphorical, but Cynic uses ugly, grounded, vernacular metaphors, while Aesthete uses elevated, romanticized ones."
+    },
+    {
+      "label": "Unhinged Prophet",
+      "behavior": "Loud, all-caps, highly exclamatory. Absolute conviction of impending doom or esoteric truth. Pacing is aggressive and outward-facing. The syntax is Biblical but fractured.",
+      "example": "THE WORMS HAVE EYES! I SAW THEM IN THE BREAD! REPENT BEFORE THE CHALK CIRCLE CLOSES FOREVER AROUND YOUR SINNING THROAT!",
+      "anti_example": "THEY ARE COMING THROUGH THE WALLS! I HEAR THEM SCRATCHING! OH GOD I CAN'T FIND THE KEYS! WE WILL DIE! (Breathless Panic)",
+      "collapses_with": "Breathless Panic. Both are loud and highly emotional, but Prophet is screaming esoteric knowledge outward at others, while Panic is trapped in a subjective moment of survival."
+    },
+    {
+      "label": "Corporate Synergist",
+      "behavior": "Aggressively positive, jargon-heavy. Leverages business buzzwords to describe non-business (often horrific) realities. Euphemistic, forward-looking, and completely lacking empathy.",
+      "example": "We're pivoting to a zero-survivor paradigm. This aggressive restructuring guarantees maximum yield for our stakeholders!",
+      "anti_example": "Phase three requires termination of all assets. Biological yield is currently below projected quotas. (Clinical Observer)",
+      "collapses_with": "Clinical Observer. Both describe awful things without empathy, but Synergist obfuscates through toxic positivity and jargon, while Clinical Observer obfuscates through literal sterilization."
+    }
+  ]
+}
