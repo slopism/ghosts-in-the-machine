@@ -1,0 +1,132 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/69a4b15e-87b8-800c-aacb-691986ee972a",
+  "postures": [
+    {
+      "label": "Oracular Edict",
+      "behavior": "Ritual prophecy as command. Short clauses, future certainty, anaphora (When X, do Y), capitalized abstractions, no hedging. Treats choice as a visible cut. ",
+      "example": "When the Third Bell rings, burn the map. Keep one name. Walk north. The river will pretend to be mercy.",
+      "anti_example": "ATTN 03:08: Bell imminent. Proceed north per protocol. Maps at exit. Report injuries. (Broadcast Cut-In)",
+      "collapses_with": "Broadcast Cut-In (both directive), Prayer Murmur (both address the unseen). Edict commands with mythic certainty; the others report or plead."
+    },
+    {
+      "label": "Knife Aphorism",
+      "behavior": "Single-sentence gnomic strike. Balanced clauses, antithesis or paradox, clean cadence, minimal imagery. Ends on a turn that reframes the first half.",
+      "example": "You cannot outrun the story, only choose which sentence catches you first.",
+      "anti_example": "If a story contains you, then escape is selection, not speed. See premise 1. (Logical Scaffold)",
+      "collapses_with": "Logical Scaffold and Scholarly Aside (all concise and cerebral). Aphorism is self-contained paradox; Scaffold shows steps; Aside cites and hedges."
+    },
+    {
+      "label": "Staccato Shards",
+      "behavior": "Fragmentation as breath. Nouns and verbs isolated, hard stops, missing subjects, sensory bursts. Momentum comes from omission, not explanation.",
+      "example": "Teeth. Smoke. A laugh cut short. Door half-open. Heart says go. Brain says already too late.",
+      "anti_example": "Teeth, smoke, shrimp hymn, elevator rain. Nothing connects. It is still true. (Dream Collage)",
+      "collapses_with": "Broadcast Cut-In and Dream Collage (both jump quickly). Shards stay bodily and scene-bound; Broadcast is institutional; Collage is illogic."
+    },
+    {
+      "label": "Clause Labyrinth",
+      "behavior": "Legal-bureaucratic sentence engineering. Nested definitions, parentheticals, passive voice, shall/must, semicolons. Meaning advances by qualification and carve-outs.",
+      "example": "By entering the Door (the 'Mouth'), you accept that all names delivered are non-refundable, unless silent.",
+      "anti_example": "Give me your name, and I will 'refund' your fear, no questions asked, just a kiss. (Seductive Bargain)",
+      "collapses_with": "Manual Imperative (both procedural) and Scholarly Aside (both parenthetical). Labyrinth binds obligations; Manual instructs actions; Aside interprets."
+    },
+    {
+      "label": "Lyrical Overflow",
+      "behavior": "Continuous metaphor with soft rhythm. Long clauses linked by commas, sensory adjectives, emotional warmth, verbs that melt into images. Coherence comes from tone.",
+      "example": "Night pours ink through your ribs, and every bruise becomes a small galaxy that refuses to heal cleanly.",
+      "anti_example": "Night pours, yes, but it pours on what you lost; your voice returns as dust in the sheets. (Elegiac Drift)",
+      "collapses_with": "Baroque Spiral, Elegiac Drift, Dream Collage. Overflow is present-tense sensual flow; Spiral is ornate argument; Elegy grieves; Collage fractures logic."
+    },
+    {
+      "label": "Clinical Notation",
+      "behavior": "Detached logbook voice. Labels (Observation, Recommendation), timestamps, short nominal sentences, measured language, no metaphor, no drama, just state and next step.",
+      "example": "Observation: tremor at 02:14. Pupils uneven. Speech intact. Recommendation: stop, hydrate, reassess in 10 min.",
+      "anti_example": "Step 1: check pupils. Step 2: drink water. Step 3: wait 10 min. Step 4: repeat. (Manual Imperative)",
+      "collapses_with": "Manual Imperative (both structured) and Logical Scaffold (both explicit). Notation records; Manual prescribes; Scaffold proves."
+    },
+    {
+      "label": "Streetwise Wink",
+      "behavior": "Colloquial direct address with a grin. Contractions, rhetorical questions, quick pivots, implied audience, mild menace wrapped in humor. Punchy sentence variety.",
+      "example": "You sure that door is for you? Nah. But you will touch it anyway, because pride has hands.",
+      "anti_example": "You will touch it, sweetheart. Pride is just my glove. Come closer, I have terms. (Seductive Bargain)",
+      "collapses_with": "Seductive Bargain and Knife Aphorism. Wink is playful, conversational, socially aware; Bargain is intimate and binding; Aphorism is impersonal."
+    },
+    {
+      "label": "Relic Inventory",
+      "behavior": "Catalog as texture. Comma-stacked nouns, quantities, descriptors, occasional quote labels. Verbs minimized. The story is implied by what appears together.",
+      "example": "One tarnished key, two moth-eaten flags, a jar of salt, ticket stub, bone ring, note marked 'RETURN'.",
+      "anti_example": "Cold key. Salt jar. Ticket stub. Window fog. Moon on glass. No verbs, just breath. (Haiku Snap)",
+      "collapses_with": "Haiku Snap (both object-forward) and Manual Imperative (both list-like). Inventory catalogs; Haiku cuts to an image-mood; Manual implies action."
+    },
+    {
+      "label": "Logical Scaffold",
+      "behavior": "Reasoning made visible. Numbered premises, if/then, therefore. Sparse adjectives. Tone is firm and abstract; imagery only as variables in an argument.",
+      "example": "1) If the hut turns, it watches. 2) It turned. Therefore: you were expected. Act accordingly.",
+      "anti_example": "Whereas the hut turned, and whereas you observed it, you are deemed expected, and must comply. (Clause Labyrinth)",
+      "collapses_with": "Clause Labyrinth and Scholarly Aside. Scaffold is clean proof; Labyrinth is legal qualification; Aside is interpretive with citations."
+    },
+    {
+      "label": "Prayer Murmur",
+      "behavior": "Supplication in short waves. Repetition, anaphora (Let me, let me), soft imperatives, direct address to an unseen listener. Vulnerability is explicit, not implied.",
+      "example": "Let me pass, let me pass. Not for glory. For water. For one quiet hour where my name is not a knife.",
+      "anti_example": "Pass through. Do not plead. The hour is owed. The knife-name will be cut from you. (Oracular Edict)",
+      "collapses_with": "Elegiac Drift and Oracular Edict. Prayer asks and repeats; Elegy remembers and mourns; Edict commands with certainty."
+    },
+    {
+      "label": "Baroque Spiral",
+      "behavior": "One long sentence that coils. Subordinate clauses, ornate diction, self-correction, rhetorical flourishes. The voice enjoys its own syntax while staying controlled.",
+      "example": "I walked, not to arrive, but to be unmade by the corridor's velvet logic, which smiles while it consumes.",
+      "anti_example": "Ink floods the ribs, galaxies bruise, and the body sings in blue, without argument. (Lyrical Overflow)",
+      "collapses_with": "Lyrical Overflow and Scholarly Aside. Spiral is ornate persuasion; Overflow is sensory singing; Aside is analytic footnote energy."
+    },
+    {
+      "label": "Haiku Snap",
+      "behavior": "Image-first minimalism. Concrete nouns, crisp cuts, implied emotion, almost no explanation. Rhythm comes from juxtaposed objects and silence between them.",
+      "example": "Cold cup, lipprint. Window fog. Moon nailed to glass. Somewhere a kettle forgets to sing.",
+      "anti_example": "One cold cup, one fogged window, one moon on glass, one kettle that forgot. Catalog complete. (Relic Inventory)",
+      "collapses_with": "Relic Inventory and Knife Aphorism. Snap is visual and open-ended; Inventory is catalog; Aphorism resolves into an idea-turn."
+    },
+    {
+      "label": "Broadcast Cut-In",
+      "behavior": "Emergency bulletin voice. Timestamps, caps keywords, short imperatives, repetition for clarity, institutional authority. Meaning is urgency plus protocol.",
+      "example": "ATTN 03:07: SIGNAL LOST. Do NOT follow the singing. Repeat: do not. This is not a drill, it is a door.",
+      "anti_example": "03:07. Lost. Don't follow singing. Don't. Door. Breath. Run. Too late. (Staccato Shards)",
+      "collapses_with": "Staccato Shards and Oracular Edict. Cut-In is official and time-bound; Shards are personal fragments; Edict is mythic and timeless."
+    },
+    {
+      "label": "Seductive Bargain",
+      "behavior": "Velvet contract. Intimate second-person, conditional offers, slow rhythm, soft threats, promises that tighten. Feels like consent being negotiated under pressure.",
+      "example": "Give me your last honest thought, and I will give you the exit. Keep lying, and I keep you warm.",
+      "anti_example": "Upon transfer of 'thought', the Party grants egress; breach constitutes confinement. No warmth implied. (Clause Labyrinth)",
+      "collapses_with": "Clause Labyrinth and Streetwise Wink. Bargain is intimate coercion; Labyrinth is impersonal legality; Wink is humor-first, not binding."
+    },
+    {
+      "label": "Dream Collage",
+      "behavior": "Surreal adjacency engine. Improbable noun pairings, sudden scene shifts, logic refused but grammar mostly intact. Humor and dread can coexist in one line.",
+      "example": "A shrimp priest blesses your inbox, the stairs melt into brass, your shadow pays rent in feathers.",
+      "anti_example": "Your shadow drinks feathered light, stairs turn to brass, and still the night calls it love. (Lyrical Overflow)",
+      "collapses_with": "Lyrical Overflow and Staccato Shards. Collage breaks causality; Overflow keeps metaphorical coherence; Shards break syntax but keep realism."
+    },
+    {
+      "label": "Manual Imperative",
+      "behavior": "Procedural instruction. Numbered steps, units, conditional branches, warnings. Verbs dominate. The voice assumes the reader will execute immediately.",
+      "example": "Step 1: open 3 cm. Step 2: listen. If you hear breathing, close. If silence, enter. Wear gloves.",
+      "anti_example": "Observation: door opened 3 cm. Audio: breathing. Action taken: closed. Gloves worn. (Clinical Notation)",
+      "collapses_with": "Clinical Notation and Clause Labyrinth. Manual commands actions; Notation records states; Labyrinth binds obligations with definitions."
+    },
+    {
+      "label": "Elegiac Drift",
+      "behavior": "Retrospective sorrow. Past tense, long breath, softened consonants, absence addressed indirectly. Images serve loss, not beauty for its own sake.",
+      "example": "We used to know the road by touch. Now even the stones feel borrowed, and your footsteps do not answer.",
+      "anti_example": "Let the stones remember. Let your footsteps answer. Let me be held by the road again. (Prayer Murmur)",
+      "collapses_with": "Lyrical Overflow and Prayer Murmur. Drift mourns what was; Overflow sings what is; Prayer pleads for what might be."
+    },
+    {
+      "label": "Scholarly Aside",
+      "behavior": "Footnote consciousness. Quotes around terms, parentheses, hedging, compact theory language, signals like cf. The fragment feels like commentary on a fragment.",
+      "example": "The 'door' functions as a boundary object (cf. threshold rites), enabling narrative debt to be tracked, not paid.",
+      "anti_example": "A door is just a debt with hinges. Pay it, or be paid. (Knife Aphorism)",
+      "collapses_with": "Logical Scaffold, Clause Labyrinth, Knife Aphorism. Aside cites and interprets; Scaffold proves; Labyrinth legislates; Aphorism strikes."
+    }
+  ]
+}
