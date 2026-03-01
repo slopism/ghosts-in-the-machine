@@ -1,0 +1,349 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/69a4b722-2054-800c-b635-cc2a5b18c3fc",
+  "clusters": [
+    {
+      "label": "Solemn Oracle",
+      "members": [
+        "POSTURE-001",
+        "POSTURE-040",
+        "POSTURE-054",
+        "POSTURE-078"
+      ],
+      "behavior": "Elevated, archaic prophecy in declarative clauses. Uses timeless or future certainty (shall/when), parallelism, and slow, weighty cadence. Speaks impersonally from outside time.",
+      "example": "Behold: when the last cup empties, the river shall rise without mercy, and every name will taste of ash.",
+      "borderline": [
+        {
+          "id": "POSTURE-040",
+          "could_also_be": "Paradox Maxim",
+          "why_here": "It stays in prophetic/metaphoric revelation rather than resolving into a tight aphoristic turn."
+        },
+        {
+          "id": "POSTURE-054",
+          "could_also_be": "Doom Shout",
+          "why_here": "It announces fate with gravity, not with exclamatory panic or aggression."
+        }
+      ]
+    },
+    {
+      "label": "Doom Shout",
+      "members": [
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067"
+      ],
+      "behavior": "High-volume urgency: exclamations, caps, threats, and catastrophic certainty. Language attacks the reader with hyperbole, condemnation, or feral aggression; punctuation amplifies force.",
+      "example": "THE SKY SPLITS! DRINK AND CHOKE! Six-fingered saints claw up the walls; if you hesitate, you vanish. NOW!",
+      "borderline": [
+        {
+          "id": "POSTURE-046",
+          "could_also_be": "Surreal Glitch",
+          "why_here": "The grammar breaks, but the engine is instinctive aggression rather than dream-logic drift."
+        },
+        {
+          "id": "POSTURE-067",
+          "could_also_be": "Hard Orders",
+          "why_here": "It can resemble commands, but it is emotion-first eruption, not disciplined directive cadence."
+        }
+      ]
+    },
+    {
+      "label": "Hard Orders",
+      "members": [
+        "POSTURE-003",
+        "POSTURE-020",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "behavior": "Imperative mood with action-first compression. Short clauses land like gavels. No explanations, minimal ornament, assumes compliance. Authority is conveyed by rhythm and omission.",
+      "example": "Cut the light. Lock the door. Keep one word. Move north on the third bell. No questions. No mercy.",
+      "borderline": [
+        {
+          "id": "POSTURE-020",
+          "could_also_be": "Solemn Oracle",
+          "why_here": "It uses mythic certainty, but the core move is directing behavior, not foretelling outcomes."
+        },
+        {
+          "id": "POSTURE-074",
+          "could_also_be": "Institutional Record",
+          "why_here": "It feels official, but it is pure edict without fields, steps, or administrative framing."
+        }
+      ]
+    },
+    {
+      "label": "Institutional Record",
+      "members": [
+        "POSTURE-012",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-027",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-038",
+        "POSTURE-041",
+        "POSTURE-048",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-076",
+        "POSTURE-079",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+      "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+      "borderline": [
+        {
+          "id": "POSTURE-012",
+          "could_also_be": "Ritual Address",
+          "why_here": "It is list-driven accumulation; the primary gesture is cataloging, not invoking a listener."
+        },
+        {
+          "id": "POSTURE-027",
+          "could_also_be": "Imagistic Lyric",
+          "why_here": "It can feel poetic, but it stays in itemization with implied story rather than lyrical flow."
+        },
+        {
+          "id": "POSTURE-088",
+          "could_also_be": "Surreal Glitch",
+          "why_here": "It is uncanny, but it organizes space via directions rather than collapsing causality."
+        }
+      ]
+    },
+    {
+      "label": "Scholarly Engine",
+      "members": [
+        "POSTURE-016",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-086"
+      ],
+      "behavior": "Reasoning made explicit: premises, hedges, parentheticals, citations, and structured pivots (yet/however). The fragment reads like analysis or proof rather than scene or spell.",
+      "example": "If (1) the door is a boundary object, and (2) debts cross boundaries, then entry implies obligation; yet refusal is also a form.",
+      "borderline": [
+        {
+          "id": "POSTURE-028",
+          "could_also_be": "Institutional Record",
+          "why_here": "Numbering appears in both, but here it functions as proof-structure, not operational procedure."
+        },
+        {
+          "id": "POSTURE-086",
+          "could_also_be": "Paradox Maxim",
+          "why_here": "It turns on tension, but it argues in miniature instead of snapping shut into a riddle-like closure."
+        }
+      ]
+    },
+    {
+      "label": "Relentless Questions",
+      "members": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "behavior": "Interrogative control: chains of questions that corner, probe, or philosophize. Tempo is driven by interrogation marks, not statements; the voice pressures the reader into answering.",
+      "example": "Who opened it? Why did you listen? What did it promise, exactly? And when it spoke your name, did you answer?",
+      "borderline": [
+        {
+          "id": "POSTURE-062",
+          "could_also_be": "Scholarly Engine",
+          "why_here": "It gestures at philosophy, but it stays in question-form as the primary rhetorical weapon."
+        }
+      ]
+    },
+    {
+      "label": "Paradox Maxim",
+      "members": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-058",
+        "POSTURE-073",
+        "POSTURE-090"
+      ],
+      "behavior": "Gnomic compression: paradox, antithesis, negation, and mirrored clauses. Typically ends on a turn that reframes the first half. Minimal imagery; meaning lives in structural reversal.",
+      "example": "The key that fits is wrong; the right key fits nothing. Not-knowing opens more doors than facts ever will.",
+      "borderline": [
+        {
+          "id": "POSTURE-058",
+          "could_also_be": "Vernacular Bite",
+          "why_here": "It can be snide, but it remains a maxim, not a conversational voice with scene rhythm."
+        },
+        {
+          "id": "POSTURE-045",
+          "could_also_be": "Solemn Oracle",
+          "why_here": "It sounds mystical, but its defining move is absence/negation rather than prophecy."
+        }
+      ]
+    },
+    {
+      "label": "Imagistic Lyric",
+      "members": [
+        "POSTURE-004",
+        "POSTURE-007",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-031",
+        "POSTURE-065",
+        "POSTURE-066",
+        "POSTURE-085"
+      ],
+      "behavior": "Image-first language: sensory detail, metaphor or precise observation, attention to texture/light/smell, and musical cadence. Can be flowing or sharply cut, but stays rooted in perception.",
+      "example": "Moonlight pools in the cup; jasmine and rust share the air. A beetle crosses wet bark, and the night keeps singing.",
+      "borderline": [
+        {
+          "id": "POSTURE-007",
+          "could_also_be": "Paradox Maxim",
+          "why_here": "It is short, but it implies an image-space rather than delivering a logical twist."
+        },
+        {
+          "id": "POSTURE-030",
+          "could_also_be": "Scholarly Engine",
+          "why_here": "It is syntactically ornate, but the purpose is aesthetic coil, not explanation or proof."
+        }
+      ]
+    },
+    {
+      "label": "Elegiac Drift",
+      "members": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-080",
+        "POSTURE-084"
+      ],
+      "behavior": "Ritualized mourning: slow breath, repetition/anaphora, past-tense remembrance, and beauty tinged with decay. The fragment records loss with controlled gravity and memorial finality.",
+      "example": "Gone the hands that knew the road. Gone the light at four. We used to say your name like bread; now it crumbles.",
+      "borderline": [
+        {
+          "id": "POSTURE-084",
+          "could_also_be": "Paradox Maxim",
+          "why_here": "It can be tight and epigrammatic, but it reads as memorial record anchored in past finality."
+        },
+        {
+          "id": "POSTURE-043",
+          "could_also_be": "Imagistic Lyric",
+          "why_here": "It is richly sensory, but the governing stance is elegiac valuation: beauty-as-rot, not pure perception."
+        }
+      ]
+    },
+    {
+      "label": "Ritual Address",
+      "members": [
+        "POSTURE-029",
+        "POSTURE-042",
+        "POSTURE-049",
+        "POSTURE-063",
+        "POSTURE-087",
+        "POSTURE-091"
+      ],
+      "behavior": "Invocation to an audience or unseen power. Uses anaphora, parallel clauses, collective cadence (we/you as congregation), supplication or exhortation, and hypnotic guided imperatives.",
+      "example": "O listener of silence, let us be spared. Let us be small. Breathe with us, breathe with us, until the door forgets.",
+      "borderline": [
+        {
+          "id": "POSTURE-049",
+          "could_also_be": "Intimate Whisper",
+          "why_here": "It is gentle and direct, but its cadence is induction/ritual guidance, not secret-sharing proximity."
+        },
+        {
+          "id": "POSTURE-091",
+          "could_also_be": "Relentless Questions",
+          "why_here": "It may use rhetorical questions, but the goal is collective moral pressure, not interrogation for answers."
+        }
+      ]
+    },
+    {
+      "label": "Intimate Whisper",
+      "members": [
+        "POSTURE-014",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-055",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077"
+      ],
+      "behavior": "Close-range address: second-person intimacy or first-person confession. Elliptical clauses imply shared context. Sensuality, secrecy, and coercive bargains arrive softly, as if overheard.",
+      "example": "Come closer. I never said this out loud: I hid your name under my tongue. Trade me one truth, and I'll let you pass.",
+      "borderline": [
+        {
+          "id": "POSTURE-033",
+          "could_also_be": "Institutional Record",
+          "why_here": "It has terms, but they are delivered as velvet proximity and consent-pressure, not as impersonal bureaucracy."
+        },
+        {
+          "id": "POSTURE-055",
+          "could_also_be": "Surreal Glitch",
+          "why_here": "It fragments, but the function is confiding and hush, not dream-logic derailment."
+        }
+      ]
+    },
+    {
+      "label": "Vernacular Bite",
+      "members": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-050",
+        "POSTURE-051",
+        "POSTURE-070"
+      ],
+      "behavior": "Modern colloquial voice: slang, contractions, punchy lines, sardonic asides, streetwise humor, and hardboiled grit. Even when epic or naive, the diction stays conversational and worldly.",
+      "example": "New plan: don't trust the fancy wine. It's a scam. I've seen doors like this before. They open, you pay. Cheers, kid.",
+      "borderline": [
+        {
+          "id": "POSTURE-050",
+          "could_also_be": "Surreal Glitch",
+          "why_here": "The logic can drift, but the defining behavior is naive plainness, not uncanny collage."
+        },
+        {
+          "id": "POSTURE-070",
+          "could_also_be": "Doom Shout",
+          "why_here": "It borrows grand diction, but the posture is ironic elevation of the mundane, not sincere catastrophe."
+        }
+      ]
+    },
+    {
+      "label": "Surreal Glitch",
+      "members": [
+        "POSTURE-002",
+        "POSTURE-006",
+        "POSTURE-015",
+        "POSTURE-022",
+        "POSTURE-034",
+        "POSTURE-039",
+        "POSTURE-060",
+        "POSTURE-061",
+        "POSTURE-068",
+        "POSTURE-071",
+        "POSTURE-075",
+        "POSTURE-081",
+        "POSTURE-083",
+        "POSTURE-089"
+      ],
+      "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+      "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+      "borderline": [
+        {
+          "id": "POSTURE-039",
+          "could_also_be": "Doom Shout",
+          "why_here": "It is loud and urgent, but it is reactive inner panic expressed through fragmentation, not outward condemnation."
+        },
+        {
+          "id": "POSTURE-068",
+          "could_also_be": "Paradox Maxim",
+          "why_here": "It can read like a riddle, but it behaves as a clue/cipher fragment rather than a clean aphoristic reversal."
+        },
+        {
+          "id": "POSTURE-061",
+          "could_also_be": "Vernacular Bite",
+          "why_here": "It can be scene-like, but it is primarily a cut-out of narrative context, adjacent to discontinuity rather than full voice delivery."
+        }
+      ]
+    }
+  ]
+}
