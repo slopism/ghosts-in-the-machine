@@ -1,0 +1,409 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/7f1c6018-182f-495c-8c42-ff67bc768eaf",
+  "clusters": [
+    {
+      "label": "Prophetic Declaration",
+      "members": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-054",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "behavior": "Language speaks from outside time with archaic certainty. Declarative sentences carry prophetic weight through parallel constructions, future tense or timeless present, and solemn register. Syntax is formal, often biblical; pacing is slow and deliberate. Whether whispering fate or thundering exhortation, every clause lands as inevitability. Grandeur is structural, not decorative — the voice assumes authority over what will be.",
+      "example": "The towers shall bend when the last name is spoken, and you who gathered here will know the sound as your own.",
+      "borderline": [
+        {
+          "id": "POSTURE-008",
+          "could_also_be": "Lyrical Overflow",
+          "why_here": "Flourish uses mythological scale and bombast, but its core move is amplification to prophetic grandeur, not sensory melody"
+        },
+        {
+          "id": "POSTURE-091",
+          "could_also_be": "Commanding Directive",
+          "why_here": "Sermon exhorts and builds toward action, but its mode is communal prophecy — it moves through rising moral vision, not clean imperative"
+        },
+        {
+          "id": "POSTURE-040",
+          "could_also_be": "Paradoxical Turn",
+          "why_here": "Cryptic Oracle uses paradox, but paradox here serves prophetic opacity, not intellectual reversal — the voice declares, never debates"
+        }
+      ]
+    },
+    {
+      "label": "Fragmented Rupture",
+      "members": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-055",
+        "POSTURE-061",
+        "POSTURE-072",
+        "POSTURE-075"
+      ],
+      "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance — shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+      "example": "She turned — the door — I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+      "borderline": [
+        {
+          "id": "POSTURE-055",
+          "could_also_be": "Intimate Address",
+          "why_here": "Fragmented Whisper confides and is intimate, but its defining move is breakage — the syntax shatters, which is structural, not just soft"
+        },
+        {
+          "id": "POSTURE-061",
+          "could_also_be": "Compressed Stillness",
+          "why_here": "Narrative Fragment is brief and implies more, but it reads as a torn excerpt from a scene, not a deliberately compressed unit"
+        },
+        {
+          "id": "POSTURE-072",
+          "could_also_be": "Intimate Address",
+          "why_here": "Dialogue Fragment captures a voice, but its mode is the truncated utterance — a piece ripped from context, not closeness"
+        }
+      ]
+    },
+    {
+      "label": "Commanding Directive",
+      "members": [
+        "POSTURE-003",
+        "POSTURE-011",
+        "POSTURE-013",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-044",
+        "POSTURE-048",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+      "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+      "borderline": [
+        {
+          "id": "POSTURE-013",
+          "could_also_be": "Prophetic Declaration",
+          "why_here": "Apocalyptic Warning uses future tense like prophecy, but its urgency demands response — it warns to provoke action, not to declare fate"
+        },
+        {
+          "id": "POSTURE-011",
+          "could_also_be": "Paradoxical Turn",
+          "why_here": "Relentless Query probes philosophically at times, but its chain-of-questions syntax corners rather than contemplates — interrogation as force"
+        },
+        {
+          "id": "POSTURE-044",
+          "could_also_be": "Manic Eruption",
+          "why_here": "Relentless Interrogator is rapid-fire and aggressive, but its mode is the demand for truth — accusatory questioning, not loss of control"
+        },
+        {
+          "id": "POSTURE-035",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "Manual Imperative is procedural like clinical modes, but its verbs command execution — it instructs rather than observes"
+        }
+      ]
+    },
+    {
+      "label": "Lyrical Overflow",
+      "members": [
+        "POSTURE-004",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and rhythmic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail (color, texture, temperature) carry the reader forward. Register is rapturous, attentive, or ornately controlled. Whether cascading through images or coiling in baroque syntax, coherence comes from melodic continuity and the body's engagement with the material world.",
+      "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+      "borderline": [
+        {
+          "id": "POSTURE-085",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "The Naturalist avoids metaphor and abstraction, but its radical sensory specificity is devotional attention — lyrical in precision, not in ornament"
+        },
+        {
+          "id": "POSTURE-030",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "Baroque Spiral's nested clauses are intellectual, but the voice revels in its own ornamentation — syntax as aesthetic pleasure, not analysis"
+        }
+      ]
+    },
+    {
+      "label": "Cynical Deflection",
+      "members": [
+        "POSTURE-005",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-053",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, often conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, corporate euphemism, or mock-epic inflation, the structural move is always deflection — the voice refuses earnestness and substitutes detachment, knowingness, or grit.",
+      "example": "Sure, the whole thing collapsed. Real shame. Anyway the committee already pivoted to phase two. Drinks at nine.",
+      "borderline": [
+        {
+          "id": "POSTURE-053",
+          "could_also_be": "Absurd Illogic",
+          "why_here": "Corporate Synergist is absurd in effect, but its engine is euphemistic mismatch — jargon deployed where it doesn't belong, which is ironic displacement"
+        },
+        {
+          "id": "POSTURE-070",
+          "could_also_be": "Absurd Illogic",
+          "why_here": "Mock-heroic inflates the trivial, bordering absurdity, but the comic engine is deliberate register mismatch — irony, not illogic"
+        },
+        {
+          "id": "POSTURE-017",
+          "could_also_be": "Manic Eruption",
+          "why_here": "Gutter Truth is raw and punchy, but it deflects through bluntness and slang rather than losing syntactic control"
+        }
+      ]
+    },
+    {
+      "label": "Manic Eruption",
+      "members": [
+        "POSTURE-006",
+        "POSTURE-019",
+        "POSTURE-039",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083"
+      ],
+      "behavior": "Language exceeds its own container. Run-on clauses, comma splices, exclamations, capitalization, or guttural monosyllables — syntax accelerates or explodes past grammatical control. Whether driven by ecstasy, rage, panic, or primal instinct, the voice cannot or will not pause. Pacing is erratic, breathless, or violent. Register peaks at maximum intensity. Meaning is carried by momentum and force rather than by individual words or structures.",
+      "example": "GLASS EVERYWHERE and the dog won't stop barking, my hands, god my hands are shaking, run run run keep going don't",
+      "borderline": [
+        {
+          "id": "POSTURE-052",
+          "could_also_be": "Prophetic Declaration",
+          "why_here": "Unhinged Prophet uses biblical syntax, but its mode is explosive — all-caps conviction that shatters composure, not solemn certainty"
+        },
+        {
+          "id": "POSTURE-039",
+          "could_also_be": "Fragmented Rupture",
+          "why_here": "Breathless Panic fragments syntax, but its engine is escalating fear — the breakage serves velocity, not contemplative incompletion"
+        },
+        {
+          "id": "POSTURE-046",
+          "could_also_be": "Commanding Directive",
+          "why_here": "Feral Snarl is forceful, but its monosyllabic ungrammaticality signals lost control — instinct erupting past language, not authority wielding it"
+        }
+      ]
+    },
+    {
+      "label": "Compressed Stillness",
+      "members": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-045",
+        "POSTURE-066",
+        "POSTURE-084"
+      ],
+      "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+      "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+      "borderline": [
+        {
+          "id": "POSTURE-045",
+          "could_also_be": "Elegiac Grief",
+          "why_here": "Apophatic Void's negations create existential weight like elegy, but its mode is compression through absence — not mourning but hollowing"
+        },
+        {
+          "id": "POSTURE-084",
+          "could_also_be": "Elegiac Grief",
+          "why_here": "The Epitaph carries finality and loss, but its defining move is lapidary compression — every word carved, not wept"
+        }
+      ]
+    },
+    {
+      "label": "Accumulative Ritual",
+      "members": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-042",
+        "POSTURE-063",
+        "POSTURE-076",
+        "POSTURE-089"
+      ],
+      "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+      "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+      "borderline": [
+        {
+          "id": "POSTURE-042",
+          "could_also_be": "Intimate Address",
+          "why_here": "Liturgical Chant uses collective 'we' and prayer structure, but its engine is accumulative parallel rhythm — incantation, not supplication"
+        },
+        {
+          "id": "POSTURE-089",
+          "could_also_be": "Fragmented Rupture",
+          "why_here": "The Static loops and stutters like broken syntax, but its repetition is deliberate — language as material dissolving meaning, not syntax failing"
+        },
+        {
+          "id": "POSTURE-027",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "Relic Inventory's flat catalog could read as documentation, but verbs are deleted to let objects imply a world — accumulation, not analysis"
+        }
+      ]
+    },
+    {
+      "label": "Clinical Detachment",
+      "members": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-064",
+        "POSTURE-079",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, or logical connectives replace metaphor and feeling. Whether writing lab reports, legal contracts, footnotes, spatial coordinates, or formal proofs, the voice maintains detached precision. Pacing is steady and measured. Register is analytical, forensic, institutional, or navigational. Meaning advances through qualification, notation, and the omission of affect.",
+      "example": "Specimen C (ref. 11-4b) shows lateral displacement of 3.2mm; cf. prior notes on ambient humidity. Revise threshold.",
+      "borderline": [
+        {
+          "id": "POSTURE-088",
+          "could_also_be": "Commanding Directive",
+          "why_here": "The Cartographer gives navigational directions, but its mode is mapping — it records spatial relations with procedural calm, not imperative force"
+        },
+        {
+          "id": "POSTURE-023",
+          "could_also_be": "Accumulative Ritual",
+          "why_here": "Clause Labyrinth nests and qualifies like an inventory of obligations, but its engine is legal precision — binding, not listing"
+        },
+        {
+          "id": "POSTURE-028",
+          "could_also_be": "Paradoxical Turn",
+          "why_here": "Logical Scaffold uses reasoning and if/then pivots, but it shows its work — visible premises, not aphoristic reversal"
+        }
+      ]
+    },
+    {
+      "label": "Elegiac Grief",
+      "members": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-080"
+      ],
+      "behavior": "Language mourns. Pacing is slow, often dragging; vowels are long, consonants softened. Repetition and anaphora structure the grief rather than let it collapse. Past tense or retrospective address dominates. Images serve loss — beauty is always shadowed by what is gone. Whether dirge, drift, lament, or aestheticized decay, the voice makes sorrow rhythmic and controlled. Register is elegiac, nostalgic, or ritually sorrowful.",
+      "example": "You were the summer we kept returning to, the voice behind the door, the slow gold light we cannot find again.",
+      "borderline": [
+        {
+          "id": "POSTURE-043",
+          "could_also_be": "Lyrical Overflow",
+          "why_here": "Melancholic Aesthete uses synesthesia and lush adjectives, but beauty serves decay — the emotional engine is nostalgia and sorrow, not sensory rapture"
+        },
+        {
+          "id": "POSTURE-057",
+          "could_also_be": "Lyrical Overflow",
+          "why_here": "Lyrical Lament flows with rhythm and alliteration, but its melodic energy bends entirely toward longing — not overflow, but ache"
+        }
+      ]
+    },
+    {
+      "label": "Paradoxical Turn",
+      "members": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-056",
+        "POSTURE-062",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "behavior": "Language turns on itself. Balanced clauses set up a reversal, contradiction, or pivot that reframes everything before it. Paradox, chiasmus, antithesis, dialectical 'but/yet,' or cryptic inversion carry the meaning. Sentences are often short, clean, and structurally mirrored. Whether gnomic aphorism, philosophical maxim, riddle, or dialectical complication, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+      "example": "What you keep by holding tighter is exactly what escapes. What you release returns, but never as itself.",
+      "borderline": [
+        {
+          "id": "POSTURE-062",
+          "could_also_be": "Commanding Directive",
+          "why_here": "Dialectic Question probes, but its mode is philosophical invitation — 'what if' opens reflection, not interrogation"
+        },
+        {
+          "id": "POSTURE-068",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "Cryptic Code uses symbols and obscure references, but its puzzle structure functions as riddle — hidden meaning, not documentation"
+        },
+        {
+          "id": "POSTURE-073",
+          "could_also_be": "Compressed Stillness",
+          "why_here": "Philosophical Maxim is brief and abstract, but its core is the universal claim that reframes — a turn of thought, not silence"
+        },
+        {
+          "id": "POSTURE-086",
+          "could_also_be": "Clinical Detachment",
+          "why_here": "The Dialectician reasons visibly, but its engine is the immediate pivot — every assertion complicated, meaning living in the turn"
+        }
+      ]
+    },
+    {
+      "label": "Intimate Address",
+      "members": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener — the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or gently commanding, the structural move is radical proximity. Register is tender, conspiratorial, vulnerable, or devotional. The unsaid carries as much as the spoken.",
+      "example": "You already know what I came to say. Close your hands. Let the rest go quiet. I will stay until the light shifts.",
+      "borderline": [
+        {
+          "id": "POSTURE-049",
+          "could_also_be": "Commanding Directive",
+          "why_here": "Gentle Imperative uses commands, but its soft verbs and hypnotic rhythm enforce closeness — compliance through intimacy, not authority"
+        },
+        {
+          "id": "POSTURE-033",
+          "could_also_be": "Cynical Deflection",
+          "why_here": "Seductive Bargain has manipulative edge, but its mode is intimate negotiation — velvet pressure, not ironic distance"
+        },
+        {
+          "id": "POSTURE-087",
+          "could_also_be": "Accumulative Ritual",
+          "why_here": "The Prayer uses liturgical rhythm, but it addresses a singular unseen entity — supplication, not accumulative chant"
+        },
+        {
+          "id": "POSTURE-014",
+          "could_also_be": "Lyrical Overflow",
+          "why_here": "Sensual Whisper flows with bodily metaphors, but its sensory richness serves intimacy — closeness of skin, not cascading melody"
+        }
+      ]
+    },
+    {
+      "label": "Absurd Illogic",
+      "members": [
+        "POSTURE-009",
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension — the voice pairs things that should not be paired. Grammar may be intact while meaning derails. Whether playful, dreamlike, whimsical, or unsettling, the structural move is radical adjacency without rational connection. Register shifts unpredictably. The reader cannot anticipate what comes next because the voice has abandoned causality as an organizing principle.",
+      "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+      "borderline": [
+        {
+          "id": "POSTURE-009",
+          "could_also_be": "Cynical Deflection",
+          "why_here": "Playful Jest uses wit and wordplay, but its puns and whimsy spring from nonsensical delight — mischief, not mockery"
+        },
+        {
+          "id": "POSTURE-050",
+          "could_also_be": "Fragmented Rupture",
+          "why_here": "Naive Child's run-on simplicity could read as broken syntax, but its mode is flat misapprehension — logic intact, focus misplaced"
+        },
+        {
+          "id": "POSTURE-081",
+          "could_also_be": "Manic Eruption",
+          "why_here": "The Drunk leaps associatively like manic modes, but its register shifts are logically derailed, not velocity-driven — genius or nonsense"
+        }
+      ]
+    }
+  ]
+}
