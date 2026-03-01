@@ -1,6 +1,6 @@
 {
   "description": "Final posture slots from Phase 3 resolution. Each slot contains postures that 3+ models grouped together in their final resolved postures. label and behavior come from the model with highest slot coverage. See 3-resolve/postures.json for all model definitions and full provenance.",
-  "slot_count": 15,
+  "slot_count": 13,
   "slots": [
     {
       "slot_id": "SLOT-01",
@@ -53,9 +53,14 @@
       "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
       "posture_ids": [
         "POSTURE-004",
+        "POSTURE-010",
         "POSTURE-024",
         "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
         "POSTURE-065",
+        "POSTURE-080",
         "POSTURE-085"
       ]
     },
@@ -87,7 +92,8 @@
         "POSTURE-046",
         "POSTURE-052",
         "POSTURE-067",
-        "POSTURE-083"
+        "POSTURE-083",
+        "POSTURE-089"
       ]
     },
     {
@@ -104,22 +110,9 @@
     },
     {
       "slot_id": "SLOT-08",
-      "label": "Lyrical Cascade",
-      "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
-      "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one slow finger at a time.",
-      "posture_ids": [
-        "POSTURE-010",
-        "POSTURE-036",
-        "POSTURE-043",
-        "POSTURE-057",
-        "POSTURE-080"
-      ]
-    },
-    {
-      "slot_id": "SLOT-09",
-      "label": "Probing Paradox",
-      "behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
-      "example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+      "label": "Relentless Inquiry",
+      "behavior": "Interrogative syntax dominates. Chains of questions probe, corner, or philosophize without resolution. Pacing is driven by question marks, not statements; the voice pressures the reader into answering. Register ranges from accusatory to genuinely searching. The structural move is always outward: opening space rather than closing it.",
+      "example": "Who opened it? Why did you listen? What did it promise, exactly? And when it spoke your name, did you answer?",
       "posture_ids": [
         "POSTURE-011",
         "POSTURE-044",
@@ -127,7 +120,7 @@
       ]
     },
     {
-      "slot_id": "SLOT-10",
+      "slot_id": "SLOT-09",
       "label": "Accumulative Inventory",
       "behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
       "example": "One tarnished key. Two moth-eaten flags. A jar of salt, bone ring, ticket stub. Note reading RETURN. Bearing: north-northeast.",
@@ -141,7 +134,7 @@
       ]
     },
     {
-      "slot_id": "SLOT-11",
+      "slot_id": "SLOT-10",
       "label": "Intimate Address",
       "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
       "example": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
@@ -158,7 +151,7 @@
       ]
     },
     {
-      "slot_id": "SLOT-12",
+      "slot_id": "SLOT-11",
       "label": "Absurd Logic",
       "behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
       "example": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it.",
@@ -172,7 +165,7 @@
       ]
     },
     {
-      "slot_id": "SLOT-13",
+      "slot_id": "SLOT-12",
       "label": "Clinical Detachment",
       "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
       "example": "Subject C (ref. 11-4b): pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold.",
@@ -189,10 +182,10 @@
       ]
     },
     {
-      "slot_id": "SLOT-14",
+      "slot_id": "SLOT-13",
       "label": "Probing Paradox",
-      "behavior": "Language turns on itself or pressures the reader to answer. Balanced clauses set up reversals, contradictions, or pivots that reframe everything before. Interrogatives, paradox, chiasmus, antithesis, dialectical complications, and cryptic inversions carry the meaning. Whether posing unanswerable questions, offering koans, or complicating every assertion, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
-      "example": "What you keep by holding tighter is exactly what escapes. Who opens the door you locked? Try the window.",
+      "behavior": "Language turns on itself. Balanced clauses set up reversals, contradictions, or pivots that reframe what came before. Paradox, chiasmus, antithesis, and cryptic inversions carry the meaning. The structural move is always inward: a closed loop that opens into something unexpected. Register is intellectual, serene, or playfully serious.",
+      "example": "The key that fits is wrong. The right key fits nothing. Not-knowing opens more doors than facts ever will.",
       "posture_ids": [
         "POSTURE-018",
         "POSTURE-021",
@@ -203,16 +196,6 @@
         "POSTURE-086",
         "POSTURE-090"
       ]
-    },
-    {
-      "slot_id": "SLOT-15",
-      "label": "Manic Eruption",
-      "behavior": "Language exceeds its own container. Run-on clauses, comma splices, caps, exclamations, guttural monosyllables, or breathless escalation past grammatical control. Whether driven by ecstasy, rage, panic, or feral instinct, the voice refuses to pause. Pacing is erratic or violent. Meaning is carried by momentum and force, not by individual words.",
-      "example": null,
-      "posture_ids": [
-        "POSTURE-089"
-      ],
-      "note": "Unplaced \u2014 max co-occurrence 2 (below threshold 3). Closest: POSTURE-002."
     }
   ]
 }
