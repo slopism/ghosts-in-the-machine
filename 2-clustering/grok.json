@@ -1,0 +1,260 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_ee8ca7e4-1097-4c35-b8bc-db9ab6d01afc",
+  "clusters": [
+    {
+      "label": "Oracular Prophecy",
+      "members": [
+        "POSTURE-001",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "behavior": "Declarative, solemn or ritualistic language using elevated diction, future/conditional tense and certainty to prophesy events, invoke truths or exhort collective fate with inevitability.",
+      "example": "When the third veil rends at dawn the six-fingered chosen shall rise from exquisite graves to claim the flooded realms. Heed or be unmade by the new wine forever.",
+      "borderline": [
+        {
+          "id": "POSTURE-063",
+          "could_also_be": "Explosive Intensity",
+          "why_here": "Its repetitive incantatory build aligns with prophetic ritual more than raw outburst."
+        }
+      ]
+    },
+    {
+      "label": "Gnomic Minimalism",
+      "members": [
+        "POSTURE-007",
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-031",
+        "POSTURE-056",
+        "POSTURE-066",
+        "POSTURE-073",
+        "POSTURE-084",
+        "POSTURE-090"
+      ],
+      "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+      "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+      "borderline": [
+        {
+          "id": "POSTURE-056",
+          "could_also_be": "Probing Interrogatives",
+          "why_here": "Paradox structure fits brevity over pure questioning."
+        }
+      ]
+    },
+    {
+      "label": "Imperative Directives",
+      "members": [
+        "POSTURE-003",
+        "POSTURE-023",
+        "POSTURE-035",
+        "POSTURE-049",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+      "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+      "borderline": [
+        {
+          "id": "POSTURE-023",
+          "could_also_be": "Clinical Detached",
+          "why_here": "Binds through obligation but remains directive over descriptive."
+        }
+      ]
+    },
+    {
+      "label": "Lyrical Poetic",
+      "members": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-024",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-065",
+        "POSTURE-080",
+        "POSTURE-085",
+        "POSTURE-061"
+      ],
+      "behavior": "Rhythmic, flowing syntax rich in sensory metaphors, alliteration, emotional resonance and imagery evoking rapture, sorrow or attentive presence.",
+      "example": "Velvet rot blooms soft across forgotten veins while moonlight weeps silver tears upon the exquisite corpse's silent six-fingered hand in the new wine's embrace.",
+      "borderline": [
+        {
+          "id": "POSTURE-061",
+          "could_also_be": "Gnomic Minimalism",
+          "why_here": "Narrative snippet carries lyrical emotional weight over pure brevity."
+        }
+      ]
+    },
+    {
+      "label": "Witty Sardonic",
+      "members": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "behavior": "Clipped, ironic or colloquial language with witty twists, puns, understatements or mocking observations delivered with conversational edge or humor.",
+      "example": "New wine? The exquisite corpse is already three sheets to the slop with those extra fingers. Cheers to bad decisions, bottoms up or down.",
+      "borderline": []
+    },
+    {
+      "label": "Shattered Fragments",
+      "members": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-075",
+        "POSTURE-089"
+      ],
+      "behavior": "Disjointed, interrupted syntax with fragments, ellipses, dashes, repetitions or loops that convey disorientation, panic or linguistic breakdown.",
+      "example": "Wine... dripping... six... fingers... no, the cut... laughs back... door... half... too late now... exquisite... rot... everywhere...",
+      "borderline": [
+        {
+          "id": "POSTURE-089",
+          "could_also_be": "Gnomic Minimalism",
+          "why_here": "Repetition creates mechanical fracture over pure compression."
+        }
+      ]
+    },
+    {
+      "label": "Accumulative Catalogs",
+      "members": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082"
+      ],
+      "behavior": "Rhythmic stacking of nouns, descriptors or measured items in parallel lists or comma chains to build texture or data without strong verbs.",
+      "example": "New wine, shattered glass, six fingers, laughing cadaver, flooded veins, salt ring, three lost names, 7.3 units of dread, one cut.",
+      "borderline": []
+    },
+    {
+      "label": "Probing Interrogatives",
+      "members": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062",
+        "POSTURE-086"
+      ],
+      "behavior": "Interrogative syntax, chains of questions or dialectical pivots that probe, accuse, or complicate ideas through inquiry and reversal.",
+      "example": "Why six fingers on the chosen hand? What if the wine remembers you first? Yet who chooses when the flood already knows the answer?",
+      "borderline": [
+        {
+          "id": "POSTURE-086",
+          "could_also_be": "Gnomic Minimalism",
+          "why_here": "Pivot turns fit probing tension better than standalone paradox."
+        }
+      ]
+    },
+    {
+      "label": "Manic Feverish",
+      "members": [
+        "POSTURE-006",
+        "POSTURE-050",
+        "POSTURE-081",
+        "POSTURE-083"
+      ],
+      "behavior": "Rapid run-on clauses, wild associative leaps, non-sequiturs or escalating momentum mixing profound, absurd and tender in chaotic flow.",
+      "example": "new wine exploding six fingers typing the cadaver's dreams and the bridge loved me once because capitalism is just bad poetry anyway the cut laughs",
+      "borderline": []
+    },
+    {
+      "label": "Clinical Detached",
+      "members": [
+        "POSTURE-016",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-048",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "behavior": "Formal, precise, emotionless language using academic, clinical, logical or bureaucratic structures, jargon, passives and measurements.",
+      "example": "Observation: six-fingered absorption at 03:14. Subject exhibits vin nouveau syndrome. Recommendation: immediate archival seal per protocol 7.2.",
+      "borderline": []
+    },
+    {
+      "label": "Surreal Absurd",
+      "members": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-045",
+        "POSTURE-068"
+      ],
+      "behavior": "Illogical juxtapositions, dreamlike or absurd image collisions, negations or cryptic references defying normal causality or sense.",
+      "example": "The new wine tastes of Tuesday's insurance policy while the exquisite corpse debates moon taxes with six invisible fingers that vote no.",
+      "borderline": [
+        {
+          "id": "POSTURE-045",
+          "could_also_be": "Gnomic Minimalism",
+          "why_here": "Negation builds surreal void more than pure brevity."
+        }
+      ]
+    },
+    {
+      "label": "Intimate Whispers",
+      "members": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-069",
+        "POSTURE-077",
+        "POSTURE-087",
+        "POSTURE-072"
+      ],
+      "behavior": "Soft, intimate second-person or confessional address using gentle proximity, vulnerability, seduction or supplication to draw reader close.",
+      "example": "Lean closer, love. I kept the new wine warm under my tongue just for you. Let it slip between us like a secret promise in the dark.",
+      "borderline": [
+        {
+          "id": "POSTURE-072",
+          "could_also_be": "Witty Sardonic",
+          "why_here": "Dialogue reveals intimate revelation over dramatic exchange."
+        }
+      ]
+    },
+    {
+      "label": "Explosive Intensity",
+      "members": [
+        "POSTURE-008",
+        "POSTURE-019",
+        "POSTURE-030",
+        "POSTURE-032",
+        "POSTURE-042",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-088"
+      ],
+      "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+      "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+      "borderline": [
+        {
+          "id": "POSTURE-030",
+          "could_also_be": "Lyrical Poetic",
+          "why_here": "Ornate coiling serves intense rhetorical flourish over pure melody."
+        },
+        {
+          "id": "POSTURE-088",
+          "could_also_be": "Clinical Detached",
+          "why_here": "Navigational urgency fits intensity over pure procedure."
+        }
+      ]
+    }
+  ]
+}
