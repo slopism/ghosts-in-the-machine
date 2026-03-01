@@ -1,0 +1,289 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/69a4bc25-5334-800c-830e-4bf3ae03b420",
+  "postures": [
+    {
+      "label": "Solemn Oracle",
+      "behavior": "Declares fate with archaic certainty. Uses 'behold/shall/when' and weighted cadence, speaking from outside time with structured imagery.",
+      "example": "Behold, when the third bell speaks, the river remembers your name, and the stones answer in ash.",
+      "absorbs": [
+        "POSTURE-001",
+        "POSTURE-054",
+        "POSTURE-078"
+      ],
+      "split_from": "CLUSTER-01",
+      "rationale": "Distinct by slow, archaic inevitability: a pronouncement, not a plea, joke, record, or command."
+    },
+    {
+      "label": "Cynical Vernacular",
+      "behavior": "Deflates with modern slang, irony, and hardboiled punch. Uses clipped lines, rhetorical asides, and register mismatch to refuse earnestness.",
+      "example": "Sure, the prophecy is terrifying. Still, the rent is due. Pass the cheap wine and let the apocalypse file a complaint.",
+      "absorbs": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "split_from": "CLUSTER-04",
+      "rationale": "Distinct by conversational bite and deliberate emotional distance; it converts stakes into a punchline or a shrug."
+    },
+    {
+      "label": "Ritual Incantation",
+      "behavior": "Builds meaning through repetition and parallel clauses. Speaks as invocation or communal exhortation (we/you), letting rhythm do the work.",
+      "example": "We bind the door with salt, we bind it with breath, we bind it with names, until the hinge forgets to open.",
+      "absorbs": [
+        "POSTURE-012",
+        "POSTURE-042",
+        "POSTURE-063",
+        "POSTURE-089",
+        "POSTURE-091"
+      ],
+      "split_from": "CLUSTER-01",
+      "rationale": "Distinct by anaphora and pulse: language acts like a spell or litany, not narration or argument."
+    },
+    {
+      "label": "Forensic Ledger",
+      "behavior": "Documents without affect. Uses logs, timestamps, measurements, numbered steps, inventories, coordinates, carve-outs, and passive voice.",
+      "example": "LOG 03:07 | Door opened 3 cm. Inventory: 1 key, 2 flags. Pulse 142. Action: reseal, report, await clearance.",
+      "absorbs": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-027",
+        "POSTURE-028",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-041",
+        "POSTURE-048",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-076",
+        "POSTURE-079",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "split_from": "CLUSTER-10",
+      "rationale": "Distinct by institutional formatting and emotional deletion; structure (fields, numbers, clauses) is the voice."
+    },
+    {
+      "label": "Intimate Address",
+      "behavior": "Closes distance to a single listener. Uses you/I proximity, confession, prayer, seduction, bargains, and gentle imperatives with implied shared context.",
+      "example": "Come closer. Give me one honest thought, and I will open the door. Keep the rest. I will keep you warm.",
+      "absorbs": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "split_from": "CLUSTER-08",
+      "rationale": "Distinct by breath-close stance and implied consent or coercion; it feels overheard, not broadcast."
+    },
+    {
+      "label": "Hard Decree",
+      "behavior": "Issues clipped imperatives that assume compliance. Verbs lead, reasons vanish, periods land like decisions. Often includes conditional branches without explanation.",
+      "example": "Seal the archive. Take one key. Speak no names. If the light bends, turn back. If it does not, enter.",
+      "absorbs": [
+        "POSTURE-003",
+        "POSTURE-020",
+        "POSTURE-059",
+        "POSTURE-074"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Distinct by command-pressure and omission: it tells you what to do, never why."
+    },
+    {
+      "label": "Elegiac Lament",
+      "behavior": "Mourns with controlled gravity. Uses repetition/anaphora, past-tense remembrance, softened cadence, and images that circle what is gone.",
+      "example": "Gone the hands that knew the latch. Gone the light at four. We say your name softly, and it does not return.",
+      "absorbs": [
+        "POSTURE-010",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-080"
+      ],
+      "split_from": "CLUSTER-03",
+      "rationale": "Distinct by ritualized grief: loss is the organizing principle, not surprise, instruction, or analysis."
+    },
+    {
+      "label": "Manic Eruption",
+      "behavior": "Overruns grammar with intensity. Uses run-ons, caps, exclamations, violent verbs, feral impulses, and ecstatic panic where momentum carries meaning.",
+      "example": "DRINK IT, NOW, NOW, the cup is screaming, my teeth are light, your name is fire, run faster, faster, FASTER!",
+      "absorbs": [
+        "POSTURE-006",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-019",
+        "POSTURE-046",
+        "POSTURE-052",
+        "POSTURE-067",
+        "POSTURE-083"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Distinct by volume and velocity: it feels unable to stop, unlike calm surrealism or broken interruption."
+    },
+    {
+      "label": "Dialectic Turn",
+      "behavior": "Corners the reader with inquiry and reversal. Uses rapid questions, paradox, chiasmus, antithesis, riddles, and thesis-then-complication pivots.",
+      "example": "Why do you knock, if you fear the answer? The door opens only when you stop asking it to, and that is the trap.",
+      "absorbs": [
+        "POSTURE-011",
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-040",
+        "POSTURE-044",
+        "POSTURE-056",
+        "POSTURE-062",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "split_from": "CLUSTER-11",
+      "rationale": "Distinct because meaning lives in the pivot: each fragment flips its own claim or forces a conceptual turn."
+    },
+    {
+      "label": "Surreal Collage",
+      "behavior": "Pairs incompatible images with straight-faced grammar. Dream adjacency replaces causality; nonsense, childlike misfocus, and invented words remain matter-of-fact.",
+      "example": "Tuesday hired a shrimp to audit the moon. The staircase voted yes. I nodded, because my shadow said it was normal.",
+      "absorbs": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "split_from": "CLUSTER-09",
+      "rationale": "Distinct by calm logical derailment: syntax stays intact while reality stops making sense."
+    },
+    {
+      "label": "Fragmented Rupture",
+      "behavior": "Speaks in shards. Uses ellipses, false starts, dropped subjects, hard stops, and mid-thought abandonment, implying a larger utterance torn away.",
+      "example": "I saw it, the hand, six, no, more. The corridor was, was already. Stop. Start again. Someone is laughing.",
+      "absorbs": [
+        "POSTURE-002",
+        "POSTURE-022",
+        "POSTURE-039",
+        "POSTURE-055",
+        "POSTURE-061",
+        "POSTURE-075"
+      ],
+      "split_from": "CLUSTER-02",
+      "rationale": "Distinct by interruption and incompletion; the gap is the event."
+    },
+    {
+      "label": "Lyrical Flow",
+      "behavior": "Carries sense through musical cadence and sensory chaining. Uses metaphor, alliteration, extended images, and baroque clauses with coherent melodic drift.",
+      "example": "Moonlight pools in a cracked cup, tasting of jasmine and rust, and the room exhales its blue, slow and tender.",
+      "absorbs": [
+        "POSTURE-004",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-065",
+        "POSTURE-085"
+      ],
+      "split_from": "CLUSTER-03",
+      "rationale": "Distinct by continuous melodic syntax; it moves by rhythm and sensation rather than plot or instruction."
+    },
+    {
+      "label": "Minimal Stillness",
+      "behavior": "Deletes to the load-bearing minimum. Uses sparse images, silence, negation, and sometimes epitaph-like finality where each word earns its place.",
+      "example": "Salt rim. Cold glass. No wind. No footsteps. Here is where the story stopped.",
+      "absorbs": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-045",
+        "POSTURE-066",
+        "POSTURE-084"
+      ],
+      "split_from": "CLUSTER-05",
+      "rationale": "Distinct by negative space and radical brevity; the unsaid dominates the said."
+    }
+  ],
+  "splits": [
+    {
+      "original_cluster": "CLUSTER-01",
+      "into": [
+        "Solemn Oracle",
+        "Ritual Incantation",
+        "Hard Decree",
+        "Manic Eruption",
+        "Dialectic Turn"
+      ],
+      "rationale": "Contains prophecy, chant, commands, bombast, and gnomic paradox. Cut along tempo (slow vs urgent), grammar (declarative vs imperative), and repetition vs riddle. "
+    },
+    {
+      "original_cluster": "CLUSTER-02",
+      "into": [
+        "Fragmented Rupture",
+        "Hard Decree",
+        "Forensic Ledger",
+        "Manic Eruption",
+        "Ritual Incantation"
+      ],
+      "rationale": "Holds five incompatible mechanisms: torn syntax, command pressure, institutional protocol, uncontrolled intensity, and semantic-loop repetition."
+    },
+    {
+      "original_cluster": "CLUSTER-03",
+      "into": [
+        "Lyrical Flow",
+        "Elegiac Lament"
+      ],
+      "rationale": "Same poetic toolkit, split by affect and tense: sensory rapture/presence vs retrospective grief structured by anaphora and loss."
+    },
+    {
+      "original_cluster": "CLUSTER-07",
+      "into": [
+        "Forensic Ledger",
+        "Ritual Incantation"
+      ],
+      "rationale": "Most members are enumeration/data/mapping; POSTURE-012 is list-as-chant (rhythmic 'and' stacking) rather than recordkeeping."
+    },
+    {
+      "original_cluster": "CLUSTER-11",
+      "into": [
+        "Dialectic Turn",
+        "Minimal Stillness"
+      ],
+      "rationale": "Paradox/riddle/pivot language differs from apophatic absence (negation/void) which belongs with deletion-based minimalism."
+    }
+  ],
+  "merges": [
+    {
+      "merged": [
+        "Institutional Record",
+        "Inventory Map"
+      ],
+      "into": "Forensic Ledger",
+      "rationale": "At 128 chars both read as impersonal structure-first writing (fields, numbers, lists). Splitting yields near-duplicate dry registers."
+    },
+    {
+      "merged": [
+        "Relentless Questions",
+        "Paradox Turn"
+      ],
+      "into": "Dialectic Turn",
+      "rationale": "Both create epistemic pressure via inquiry and reversal; questions often function as the setup for the pivot."
+    },
+    {
+      "merged": [
+        "Haiku Snap",
+        "The Epitaph"
+      ],
+      "into": "Minimal Stillness",
+      "rationale": "Both are maximal deletion; line breaks vs carved-sentence finality is a surface variation, not a separate posture at 128 chars."
+    }
+  ],
+  "collision_flags": []
+}
