@@ -1,0 +1,2188 @@
+{
+  "description": "Consensus clusters from Phase 2 co-occurrence analysis. Each cluster contains postures that 3+ of 5 models independently grouped together. agreement_strength is the mean pairwise co-occurrence score (max 5). potential_splits marks sub-groups connected only by score-3 edges \u2014 possible split points. contributor_views shows how anonymous contributors labeled and described each cluster. Disputed entries had no co-occurrence >= 3 with any partner \u2014 they need a home.",
+  "threshold_used": 3,
+  "cluster_count": 13,
+  "clusters": [
+    {
+      "cluster_id": "CLUSTER-01",
+      "size": 10,
+      "agreement_strength": 2.51,
+      "potential_splits": [
+        [
+          "POSTURE-001",
+          "POSTURE-020",
+          "POSTURE-054",
+          "POSTURE-078"
+        ],
+        [
+          "POSTURE-008"
+        ],
+        [
+          "POSTURE-013"
+        ],
+        [
+          "POSTURE-040"
+        ],
+        [
+          "POSTURE-042",
+          "POSTURE-063"
+        ],
+        [
+          "POSTURE-091"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-001",
+          "label": "Oracular Vision",
+          "behavior": "Formal archaic syntax with long declarative sentences, parallel constructions ('and... and...'), prophetic 'shall/behold' markers. Slow, deliberate pacing. High, solemn emotional register of inevitability and awe. Dense but structured imagery.",
+          "example": "Behold the new wine shall flood forgotten veins and birth crowned serpents from kings' dreams. The veil thins at midnight; choose or be chosen forever."
+        },
+        {
+          "id": "POSTURE-008",
+          "label": "Hyperbolic Flourish",
+          "behavior": "Grand adjectives, superlatives, mythological scale. Alliterative bombast. Expansive sentences. Triumphant or defiant emotional register. High energy flourish.",
+          "example": "Behold the mightiest new wine ever to scorch the throats of thunder gods and resurrect the infinite cadaver in glorious six-fingered splendor!"
+        },
+        {
+          "id": "POSTURE-013",
+          "label": "Apocalyptic Warning",
+          "behavior": "Urgent future-tense warnings, short-to-medium declarative. Dark imagery. Fast urgent pacing. Fearful or righteous emotional register.",
+          "example": "The new wine brings the end. Six-fingered hordes rise from the exquisite grave. Reject it or perish in the coming slop flood."
+        },
+        {
+          "id": "POSTURE-020",
+          "label": "Oracular Edict",
+          "behavior": "Ritual prophecy as command. Short clauses, future certainty, anaphora (When X, do Y), capitalized abstractions, no hedging. Treats choice as a visible cut. ",
+          "example": "When the Third Bell rings, burn the map. Keep one name. Walk north. The river will pretend to be mercy."
+        },
+        {
+          "id": "POSTURE-040",
+          "label": "Cryptic Oracle",
+          "behavior": "Gnomic, archaic, and metaphorical. Relies on chiasmus, paradox, and absolute statements. Future tense or timeless present. Sentences are grammatically complete but logically opaque.",
+          "example": "What drinks the sun shall drown in soil. The third gate opens inward, but only the blinded eye may see the iron latch."
+        },
+        {
+          "id": "POSTURE-042",
+          "label": "Liturgical Chant",
+          "behavior": "Rhythmic, incantatory, and repetitive. Heavy use of the collective first-person ('we'). Phrasing is structured as invocation or prayer, building momentum through parallel sentence structures.",
+          "example": "By the rust we are bound. By the rust we are broken. Offer the machine its oil, offer the hungry earth its bloody due."
+        },
+        {
+          "id": "POSTURE-054",
+          "label": "Prophetic Declamation",
+          "behavior": "Grand, authoritative, often biblical or archaic tone. Uses declarative sentences with weighty words. Slow, deliberate pacing. Commands or announces fate.",
+          "example": "The seventh seal shall break at dawn, and the waters will rise to claim the unfaithful."
+        },
+        {
+          "id": "POSTURE-063",
+          "label": "Incantatory Repetition",
+          "behavior": "Repetitive structure, like a chant or spell. Uses anaphora or parallel phrases. Hypnotic, rhythmic.",
+          "example": "We call the wind, we call the rain, we call the forgotten names."
+        },
+        {
+          "id": "POSTURE-078",
+          "label": "The Oracle",
+          "behavior": "Conditional and future tense. 'When' and 'if' constructions. Prophetic compression \u2014 entire histories collapsed into a clause. Register is ominous, certain, impersonal. Never first person. Speaks from outside time. Pacing is slow, weighted, each word load-bearing.",
+          "example": "When the river forgets its name, the children will carry stones shaped like questions."
+        },
+        {
+          "id": "POSTURE-091",
+          "label": "The Sermon",
+          "behavior": "Second person plural ('we,' 'you' as congregation). Moral urgency, rising rhythm. Hortatory \u2014 builds toward exhortation. Register is prophetic-communal: calls for collective action or recognition. Compression through appeal to shared stakes. Always implies an audience that needs to be moved.",
+          "example": "We built the towers to see farther. We see farther. Tell me \u2014 what exactly are we looking at now?"
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Prophetic Declaration",
+          "behavior": "Language speaks from outside time with archaic certainty. Declarative sentences carry prophetic weight through parallel constructions, future tense or timeless present, and solemn register. Syntax is formal, often biblical; pacing is slow and deliberate. Whether whispering fate or thundering exhortation, every clause lands as inevitability. Grandeur is structural, not decorative \u2014 the voice assumes authority over what will be.",
+          "example": "The towers shall bend when the last name is spoken, and you who gathered here will know the sound as your own.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-013"
+          ]
+        },
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063"
+          ]
+        },
+        {
+          "label": "Solemn Oracle",
+          "behavior": "Elevated, archaic prophecy in declarative clauses. Uses timeless or future certainty (shall/when), parallelism, and slow, weighty cadence. Speaks impersonally from outside time.",
+          "example": "Behold: when the last cup empties, the river shall rise without mercy, and every name will taste of ash.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-078"
+          ]
+        },
+        {
+          "label": "Doom Shout",
+          "behavior": "High-volume urgency: exclamations, caps, threats, and catastrophic certainty. Language attacks the reader with hyperbole, condemnation, or feral aggression; punctuation amplifies force.",
+          "example": "THE SKY SPLITS! DRINK AND CHOKE! Six-fingered saints claw up the walls; if you hesitate, you vanish. NOW!",
+          "members_assigned": [
+            "POSTURE-008",
+            "POSTURE-013"
+          ]
+        },
+        {
+          "label": "Hard Orders",
+          "behavior": "Imperative mood with action-first compression. Short clauses land like gavels. No explanations, minimal ornament, assumes compliance. Authority is conveyed by rhythm and omission.",
+          "example": "Cut the light. Lock the door. Keep one word. Move north on the third bell. No questions. No mercy.",
+          "members_assigned": [
+            "POSTURE-020"
+          ]
+        },
+        {
+          "label": "Ritual Address",
+          "behavior": "Invocation to an audience or unseen power. Uses anaphora, parallel clauses, collective cadence (we/you as congregation), supplication or exhortation, and hypnotic guided imperatives.",
+          "example": "O listener of silence, let us be spared. Let us be small. Breathe with us, breathe with us, until the door forgets.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Oracular Prophecy",
+          "behavior": "Declarative, solemn or ritualistic language using elevated diction, future/conditional tense and certainty to prophesy events, invoke truths or exhort collective fate with inevitability.",
+          "example": "When the third veil rends at dawn the six-fingered chosen shall rise from exquisite graves to claim the flooded realms. Heed or be unmade by the new wine forever.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-008",
+            "POSTURE-042"
+          ]
+        },
+        {
+          "label": "Prophetic Declamation",
+          "behavior": "Formal, declarative syntax with future tense or timeless pronouncements; solemn, awe-inspiring tone; often uses archaic or grand diction; slow, deliberate pacing.",
+          "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed in blood.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-054",
+            "POSTURE-078"
+          ]
+        },
+        {
+          "label": "Paradoxical Enigma",
+          "behavior": "Enigmatic, self-contradictory statements; balanced syntax with twists; often uses chiasmus or paradox; calm or playful-serious tone; invites reflection.",
+          "example": "The door that opens only when you stop knocking. The silence that speaks louder than any voice.",
+          "members_assigned": [
+            "POSTURE-040"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Grand Prophecy",
+          "behavior": "Elevated, highly structured phrasing deployed to deliver sweeping declarations, warnings, or ritualistic repetition. Uses absolute certainty, future or timeless tense, and rhythmic cadence to project unquestionable authority from above.",
+          "example": "Behold, the final tide shall rise to drown the brass temples, and only those who drank the dark water shall remain untouched.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-042",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-040"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-02",
+      "size": 18,
+      "agreement_strength": 1.46,
+      "potential_splits": [
+        [
+          "POSTURE-002",
+          "POSTURE-022",
+          "POSTURE-039",
+          "POSTURE-055",
+          "POSTURE-075"
+        ],
+        [
+          "POSTURE-003",
+          "POSTURE-032",
+          "POSTURE-035",
+          "POSTURE-048",
+          "POSTURE-059",
+          "POSTURE-074"
+        ],
+        [
+          "POSTURE-006",
+          "POSTURE-083"
+        ],
+        [
+          "POSTURE-019",
+          "POSTURE-052"
+        ],
+        [
+          "POSTURE-046",
+          "POSTURE-067"
+        ],
+        [
+          "POSTURE-089"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-002",
+        "POSTURE-003",
+        "POSTURE-006",
+        "POSTURE-019",
+        "POSTURE-022",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-039",
+        "POSTURE-046",
+        "POSTURE-048",
+        "POSTURE-052",
+        "POSTURE-055",
+        "POSTURE-059",
+        "POSTURE-067",
+        "POSTURE-074",
+        "POSTURE-075",
+        "POSTURE-083",
+        "POSTURE-089"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-002",
+          "label": "Fractured Echoes",
+          "behavior": "Broken syntax, heavy ellipses, abrupt cuts, repeated fragments. Disjointed pacing with sudden stops. Emotional register of haunting disorientation and echo. Low compression, high interruption.",
+          "example": "Wine... new wine... dripping from... the cadaver's lips... exquisite... but the fingers... six of them... reaching..."
+        },
+        {
+          "id": "POSTURE-003",
+          "label": "Commanding Bark",
+          "behavior": "Imperative verbs dominate, short punchy sentences, direct 'you' address. Urgent, staccato pacing. Authoritative, demanding emotional register. Minimal adornment, maximal force.",
+          "example": "Drink the new wine now. Reject the smooth lies. Cut the extra fingers. Choose your path or the flood chooses you. Obey the cut."
+        },
+        {
+          "id": "POSTURE-006",
+          "label": "Manic Association",
+          "behavior": "Run-on sentences or rapid clauses with wild associations, neologisms possible. High speed pacing, little punctuation. Overwhelmed, ecstatic or anxious emotional register.",
+          "example": "new wine exploding in my skull the cadaver laughs with six fingers typing the future exquisite corpse boira le chaos vin nouveau everywhere at once"
+        },
+        {
+          "id": "POSTURE-019",
+          "label": "Fiery Invective",
+          "behavior": "Explosive short sentences, exclamations, aggressive verbs and intense phrasing. Rapid, violent pacing. Angry, passionate register of outrage.",
+          "example": "DRINK THIS POISON WINE AND CHOKE! Six fingers strangle the future! The exquisite corpse rots your soul - FIGHT THE FLOOD OR DIE SOFT!"
+        },
+        {
+          "id": "POSTURE-022",
+          "label": "Staccato Shards",
+          "behavior": "Fragmentation as breath. Nouns and verbs isolated, hard stops, missing subjects, sensory bursts. Momentum comes from omission, not explanation.",
+          "example": "Teeth. Smoke. A laugh cut short. Door half-open. Heart says go. Brain says already too late."
+        },
+        {
+          "id": "POSTURE-032",
+          "label": "Broadcast Cut-In",
+          "behavior": "Emergency bulletin voice. Timestamps, caps keywords, short imperatives, repetition for clarity, institutional authority. Meaning is urgency plus protocol.",
+          "example": "ATTN 03:07: SIGNAL LOST. Do NOT follow the singing. Repeat: do not. This is not a drill, it is a door."
+        },
+        {
+          "id": "POSTURE-035",
+          "label": "Manual Imperative",
+          "behavior": "Procedural instruction. Numbered steps, units, conditional branches, warnings. Verbs dominate. The voice assumes the reader will execute immediately.",
+          "example": "Step 1: open 3 cm. Step 2: listen. If you hear breathing, close. If silence, enter. Wear gloves."
+        },
+        {
+          "id": "POSTURE-039",
+          "label": "Breathless Panic",
+          "behavior": "Highly fragmented, reactive syntax. Heavy use of dashes, ellipses, and repetition. Present tense. Visceral sensory words driven by immediate fear or sensory overload. Pacing is erratic and rushed.",
+          "example": "Too fast\u2014it's bleeding through the floorboards! No, no, don't touch it... god, it burns the air. Breathe. Just breathe."
+        },
+        {
+          "id": "POSTURE-046",
+          "label": "Feral Snarl",
+          "behavior": "Guttural, monosyllabic, and ungrammatical. Driven by base instincts (hunger, violence, territory). Short, punchy fragments that ignore standard sentence structures.",
+          "example": "Teeth in the meat. Bone cracks loud. We eat it all, yes. Leave nothing for the quiet ones in their heavy iron suits."
+        },
+        {
+          "id": "POSTURE-048",
+          "label": "Telegraphic Dispatch",
+          "behavior": "Utilitarian, urgent, and compressed. Omits articles (a, an, the) and pronouns to save space. Heavy use of capitalization and stop words. Emotionally deadened by protocol.",
+          "example": "SITUATION CRITICAL. BORDER BREACHED AT SECTOR 7. SEND EVAC IMMEDIATELY. DO NOT TRUST LOCAL WATER SUPPLY. END MESSAGE."
+        },
+        {
+          "id": "POSTURE-052",
+          "label": "Unhinged Prophet",
+          "behavior": "Loud, all-caps, highly exclamatory. Absolute conviction of impending doom or esoteric truth. Pacing is aggressive and outward-facing. The syntax is Biblical but fractured.",
+          "example": "THE WORMS HAVE EYES! I SAW THEM IN THE BREAD! REPENT BEFORE THE CHALK CIRCLE CLOSES FOREVER AROUND YOUR SINNING THROAT!"
+        },
+        {
+          "id": "POSTURE-055",
+          "label": "Fragmented Whisper",
+          "behavior": "Broken, breathless phrases with ellipses or pauses. Intimate, secretive, as if confiding. Short bursts of language, often incomplete.",
+          "example": "in the corner... a shadow... no, not shadow... something else... breathing..."
+        },
+        {
+          "id": "POSTURE-059",
+          "label": "Urgent Imperative",
+          "behavior": "Direct commands or exhortations, forceful and immediate. Short, often exclamatory. Uses verbs like 'run', 'stop', 'listen'.",
+          "example": "Run now! The sky is falling\u2014don't look back!"
+        },
+        {
+          "id": "POSTURE-067",
+          "label": "Exclamatory Burst",
+          "behavior": "Sudden, intense emotion expressed in short, explosive phrases. Often one or two words with exclamation. Raw, immediate.",
+          "example": "Fire! No\u2014wait\u2014it's alive!"
+        },
+        {
+          "id": "POSTURE-074",
+          "label": "The Decree",
+          "behavior": "Imperative mood. Short declarative sentences, often one clause. No hedging, no qualification. Verbs front-loaded. Periods land like gavels. Register is cold authority. Never explains why \u2014 only what must be done. Compression through omission of reasoning.",
+          "example": "Seal the archive. Burn what answers. Keep only what still asks."
+        },
+        {
+          "id": "POSTURE-075",
+          "label": "The Fracture",
+          "behavior": "Syntax breaks mid-clause. Dashes, false starts, abandoned predicates. Language interrupts itself as if the speaker lost the thread or was cut off. Compression through incompletion. Register is volatile \u2014 could be grief, rage, or confusion. The fragment feels torn from a longer utterance.",
+          "example": "She had the \u2014 no. The corridor was. Was already. Something the color of before."
+        },
+        {
+          "id": "POSTURE-083",
+          "label": "The Fever",
+          "behavior": "Run-on syntax, comma splices, no full stops. Breathless escalation. Each clause adds velocity. Register is urgent, manic, incantatory. The sentence wants to continue past its own ending. Compression through refusal to pause \u2014 meaning is carried by momentum, not by individual words.",
+          "example": "the bells and then the bells again and the sound of a name I keep almost remembering, almost, the shape of it"
+        },
+        {
+          "id": "POSTURE-089",
+          "label": "The Static",
+          "behavior": "Repetition at the word or phoneme level. Language as material, not vehicle. Loops, stutters, echoes. Meaning degrades through iteration \u2014 a word repeated until it becomes pure sound. Register is mechanical or trance-like. Compression through the collapse of semantics into pattern.",
+          "example": "Door door door. The word outlives the thing. Door. Say it again. The hinges are just sound now."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-055",
+            "POSTURE-075"
+          ]
+        },
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Eruption",
+          "behavior": "Language exceeds its own container. Run-on clauses, comma splices, exclamations, capitalization, or guttural monosyllables \u2014 syntax accelerates or explodes past grammatical control. Whether driven by ecstasy, rage, panic, or primal instinct, the voice cannot or will not pause. Pacing is erratic, breathless, or violent. Register peaks at maximum intensity. Meaning is carried by momentum and force rather than by individual words or structures.",
+          "example": "GLASS EVERYWHERE and the dog won't stop barking, my hands, god my hands are shaking, run run run keep going don't",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-019",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-006",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-075",
+            "POSTURE-083",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Hard Orders",
+          "behavior": "Imperative mood with action-first compression. Short clauses land like gavels. No explanations, minimal ornament, assumes compliance. Authority is conveyed by rhythm and omission.",
+          "example": "Cut the light. Lock the door. Keep one word. Move north on the third bell. No questions. No mercy.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Doom Shout",
+          "behavior": "High-volume urgency: exclamations, caps, threats, and catastrophic certainty. Language attacks the reader with hyperbole, condemnation, or feral aggression; punctuation amplifies force.",
+          "example": "THE SKY SPLITS! DRINK AND CHOKE! Six-fingered saints claw up the walls; if you hesitate, you vanish. NOW!",
+          "members_assigned": [
+            "POSTURE-019",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048"
+          ]
+        },
+        {
+          "label": "Intimate Whisper",
+          "behavior": "Close-range address: second-person intimacy or first-person confession. Elliptical clauses imply shared context. Sensuality, secrecy, and coercive bargains arrive softly, as if overheard.",
+          "example": "Come closer. I never said this out loud: I hid your name under my tongue. Trade me one truth, and I'll let you pass.",
+          "members_assigned": [
+            "POSTURE-055"
+          ]
+        },
+        {
+          "label": "Shattered Fragments",
+          "behavior": "Disjointed, interrupted syntax with fragments, ellipses, dashes, repetitions or loops that convey disorientation, panic or linguistic breakdown.",
+          "example": "Wine... dripping... six... fingers... no, the cut... laughs back... door... half... too late now... exquisite... rot... everywhere...",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-075",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-035",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Feverish",
+          "behavior": "Rapid run-on clauses, wild associative leaps, non-sequiturs or escalating momentum mixing profound, absurd and tender in chaotic flow.",
+          "example": "new wine exploding six fingers typing the cadaver's dreams and the bridge loved me once because capitalism is just bad poetry anyway the cut laughs",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067"
+          ]
+        },
+        {
+          "label": "Clinical Detached",
+          "behavior": "Formal, precise, emotionless language using academic, clinical, logical or bureaucratic structures, jargon, passives and measurements.",
+          "example": "Observation: six-fingered absorption at 03:14. Subject exhibits vin nouveau syndrome. Recommendation: immediate archival seal per protocol 7.2.",
+          "members_assigned": [
+            "POSTURE-048"
+          ]
+        },
+        {
+          "label": "Fractured Disorientation",
+          "behavior": "Broken syntax with ellipses, dashes, abrupt cuts; disjointed pacing; emotional register of panic, disorientation, or haunting; language interrupts itself.",
+          "example": "The door... it opened... but no one... shadows... too late now... can't breathe... falling...",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-055",
+            "POSTURE-067",
+            "POSTURE-075",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Surrealism",
+          "behavior": "Run-on sentences or rapid clauses with wild associations; neologisms or surreal imagery; high-speed pacing; ecstatic or anxious register; language feels overwhelmed.",
+          "example": "neon butterflies in my veins the clock melts into laughter and the walls are singing my name backwards faster faster",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-052",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Breathless Fracture",
+          "behavior": "Syntax collapses under emotional or sensory pressure. Relies heavily on dashes, ellipses, dropped subjects, and run-on associations. The pacing is rapid and urgently reactive, prioritizing visceral momentum over grammatical completion.",
+          "example": "Running out of\u2014wait, the walls are breathing now, too fast, don't look at the teeth, just keep your eyes on the cracked floor.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-006",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-055",
+            "POSTURE-067",
+            "POSTURE-075",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Urgent Imperative",
+          "behavior": "Short, forceful commands heavily reliant on imperative verbs. Strips away nuance and adornment in favor of pure utility, outward aggression, or absolute authority, resulting in a staccato, highly demanding rhythm.",
+          "example": "Cut the wires immediately. Do not wait for the signal. Burn the manuals and seal the heavy iron door before the timer expires.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-052",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-089"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-03",
+      "size": 10,
+      "agreement_strength": 2.96,
+      "potential_splits": [
+        [
+          "POSTURE-004",
+          "POSTURE-024",
+          "POSTURE-030",
+          "POSTURE-065",
+          "POSTURE-085"
+        ],
+        [
+          "POSTURE-010",
+          "POSTURE-036",
+          "POSTURE-043",
+          "POSTURE-057",
+          "POSTURE-080"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-065",
+        "POSTURE-080",
+        "POSTURE-085"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-004",
+          "label": "Lyrical Cascade",
+          "behavior": "Flowing rhythmic syntax with alliteration and assonance. Medium-long clauses, enjambment feel. Sensory metaphors chain together. Medium pacing, melodic emotional register of rapture.",
+          "example": "The new wine sings through silver veins, cascading like forgotten starlight into thirsty mouths of stone. Sweet rot blooms eternal."
+        },
+        {
+          "id": "POSTURE-010",
+          "label": "Mournful Dirge",
+          "behavior": "Repetitive phrasing, long mournful vowels in word choice, 'oh' or lament particles. Slow dragging pacing. Sorrowful, elegiac register of loss.",
+          "example": "Oh the new wine weeps for what was lost, the exquisite corpse decays in silence, six fingers clawing at vanished light forevermore."
+        },
+        {
+          "id": "POSTURE-024",
+          "label": "Lyrical Overflow",
+          "behavior": "Continuous metaphor with soft rhythm. Long clauses linked by commas, sensory adjectives, emotional warmth, verbs that melt into images. Coherence comes from tone.",
+          "example": "Night pours ink through your ribs, and every bruise becomes a small galaxy that refuses to heal cleanly."
+        },
+        {
+          "id": "POSTURE-030",
+          "label": "Baroque Spiral",
+          "behavior": "One long sentence that coils. Subordinate clauses, ornate diction, self-correction, rhetorical flourishes. The voice enjoys its own syntax while staying controlled.",
+          "example": "I walked, not to arrive, but to be unmade by the corridor's velvet logic, which smiles while it consumes."
+        },
+        {
+          "id": "POSTURE-036",
+          "label": "Elegiac Drift",
+          "behavior": "Retrospective sorrow. Past tense, long breath, softened consonants, absence addressed indirectly. Images serve loss, not beauty for its own sake.",
+          "example": "We used to know the road by touch. Now even the stones feel borrowed, and your footsteps do not answer."
+        },
+        {
+          "id": "POSTURE-043",
+          "label": "Melancholic Aesthete",
+          "behavior": "Lyrical, slow-paced, and heavily adjectival. Employs synesthesia and focuses on the intersection of beauty and decay. The emotional register is deeply nostalgic and sorrowful.",
+          "example": "A velvet rot blooms across the chandelier, tasting faintly of bruised plums and forgotten apologies. Exquisite decay."
+        },
+        {
+          "id": "POSTURE-057",
+          "label": "Lyrical Lament",
+          "behavior": "Melancholic, poetic, with rhythmic flow and imagery. Uses soft consonants, repetition, or alliteration. Evokes sorrow or longing.",
+          "example": "Oh, the falling petals weep for the moon that forgot to rise."
+        },
+        {
+          "id": "POSTURE-065",
+          "label": "Sensuous Description",
+          "behavior": "Rich in sensory details: textures, colors, sounds, smells. Evocative and vivid, often using adjectives and metaphors.",
+          "example": "The velvet of dusk, warm with the scent of jasmine and distant rain."
+        },
+        {
+          "id": "POSTURE-080",
+          "label": "The Lament",
+          "behavior": "Anaphora and repetition as structural principle. Vowel-heavy, long syllables, slow pacing. Register is grief or elegy, but controlled \u2014 ritual mourning, not collapse. Often addresses what is gone by name. Compression through the weight of repeated structures. Each clause adds one small thing to the loss.",
+          "example": "Gone the hands that. Gone the door that. Gone the particular way light found the kitchen at four."
+        },
+        {
+          "id": "POSTURE-085",
+          "label": "The Naturalist",
+          "behavior": "Dense sensory detail, present tense. Phenomenological \u2014 records what is perceived without interpreting it. Concrete nouns, specific colors, textures, temperatures. Register is attentive, unhurried, almost devotional attention to material reality. No abstraction. Compression through radical specificity.",
+          "example": "Wet bark, copper-dark. A beetle crosses the seam where shadow starts. The air tastes of iron and cut grass."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Lyrical Overflow",
+          "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and rhythmic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail (color, texture, temperature) carry the reader forward. Register is rapturous, attentive, or ornately controlled. Whether cascading through images or coiling in baroque syntax, coherence comes from melodic continuity and the body's engagement with the material world.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Grief",
+          "behavior": "Language mourns. Pacing is slow, often dragging; vowels are long, consonants softened. Repetition and anaphora structure the grief rather than let it collapse. Past tense or retrospective address dominates. Images serve loss \u2014 beauty is always shadowed by what is gone. Whether dirge, drift, lament, or aestheticized decay, the voice makes sorrow rhythmic and controlled. Register is elegiac, nostalgic, or ritually sorrowful.",
+          "example": "You were the summer we kept returning to, the voice behind the door, the slow gold light we cannot find again.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Imagistic Lyric",
+          "behavior": "Image-first language: sensory detail, metaphor or precise observation, attention to texture/light/smell, and musical cadence. Can be flowing or sharply cut, but stays rooted in perception.",
+          "example": "Moonlight pools in the cup; jasmine and rust share the air. A beetle crosses wet bark, and the night keeps singing.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Drift",
+          "behavior": "Ritualized mourning: slow breath, repetition/anaphora, past-tense remembrance, and beauty tinged with decay. The fragment records loss with controlled gravity and memorial finality.",
+          "example": "Gone the hands that knew the road. Gone the light at four. We used to say your name like bread; now it crumbles.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Lyrical Poetic",
+          "behavior": "Rhythmic, flowing syntax rich in sensory metaphors, alliteration, emotional resonance and imagery evoking rapture, sorrow or attentive presence.",
+          "example": "Velvet rot blooms soft across forgotten veins while moonlight weeps silver tears upon the exquisite corpse's silent six-fingered hand in the new wine's embrace.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-030"
+          ]
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Sensory Lyrical",
+          "behavior": "Flowing, rhythmically rich sentences packed with sensory adjectives, synesthesia, and extended metaphors. Prioritizes the aesthetic and melodic qualities of language, creating a highly textured, continuous read.",
+          "example": "Golden light pours like honey through the shattered stained glass, warming the velvet moss that hums with forgotten alphabets.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-043",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Lament",
+          "behavior": "Slow-paced, sorrowful syntax defined by repetition, softened consonants, and a heavy backward-looking gaze. Ritualistically circles themes of loss, using past tense to create a dragging, memorial weight.",
+          "example": "Oh, we walked those beautiful streets when the sun was ours, but now the stones are cold, and every footstep echoes with loss.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-04",
+      "size": 7,
+      "agreement_strength": 4.14,
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-005",
+          "label": "Sardonic Wit",
+          "behavior": "Clipped sentences, ironic twists, understatement. Rhetorical asides or questions. Fast, conversational pacing. Detached, mocking emotional register. Modern diction.",
+          "example": "New wine? Please. The corpse is already drunk on its own hype. Six fingers make for better toasts anyway. Bottoms up, suckers."
+        },
+        {
+          "id": "POSTURE-009",
+          "label": "Playful Jest",
+          "behavior": "Puns, wordplay, light exclamations, unexpected twists. Bouncy pacing. Whimsical, mischievous emotional register. Colloquial and fun syntax.",
+          "example": "The exquisite corpse is tipsy on vin nouveau - six left feet for dancing the slop away! Bottoms up, or is it bottoms down?"
+        },
+        {
+          "id": "POSTURE-017",
+          "label": "Gutter Truth",
+          "behavior": "Raw colloquial slang, contractions, blunt short sentences. Street rhythm. Direct, gritty emotional register of authenticity.",
+          "example": "This new wine's straight garbage, man. Exquisite my ass - six damn fingers and the corpse still can't hold its liquor. Pick better."
+        },
+        {
+          "id": "POSTURE-026",
+          "label": "Streetwise Wink",
+          "behavior": "Colloquial direct address with a grin. Contractions, rhetorical questions, quick pivots, implied audience, mild menace wrapped in humor. Punchy sentence variety.",
+          "example": "You sure that door is for you? Nah. But you will touch it anyway, because pride has hands."
+        },
+        {
+          "id": "POSTURE-051",
+          "label": "Hardboiled Cynic",
+          "behavior": "Short, punchy declarative sentences. Gritty, low-register similes. Exhausted, jaded tone that focuses on the physical world. Noun-verb heavy with minimal fluff.",
+          "example": "The rain tasted like copper and cheap gin. Another dead end. I lit a match just to watch something burn down to the fingers."
+        },
+        {
+          "id": "POSTURE-058",
+          "label": "Cynical Aphorism",
+          "behavior": "Bitter, witty, concise maxim. Short, punchy sentences with a sharp twist. Often ironic or pessimistic.",
+          "example": "Every utopia is just a well-dressed cage."
+        },
+        {
+          "id": "POSTURE-070",
+          "label": "Mock-heroic",
+          "behavior": "Grand, epic style applied to trivial subjects. Ironic, exaggerated. Uses lofty diction for mundane things.",
+          "example": "Behold the noble quest: to find the lost TV remote, a saga of couch cushions."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Cynical Deflection",
+          "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, often conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, corporate euphemism, or mock-epic inflation, the structural move is always deflection \u2014 the voice refuses earnestness and substitutes detachment, knowingness, or grit.",
+          "example": "Sure, the whole thing collapsed. Real shame. Anyway the committee already pivoted to phase two. Drinks at nine.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Absurd Illogic",
+          "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension \u2014 the voice pairs things that should not be paired. Grammar may be intact while meaning derails. Whether playful, dreamlike, whimsical, or unsettling, the structural move is radical adjacency without rational connection. Register shifts unpredictably. The reader cannot anticipate what comes next because the voice has abandoned causality as an organizing principle.",
+          "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+          "members_assigned": [
+            "POSTURE-009"
+          ]
+        },
+        {
+          "label": "Vernacular Bite",
+          "behavior": "Modern colloquial voice: slang, contractions, punchy lines, sardonic asides, streetwise humor, and hardboiled grit. Even when epic or naive, the diction stays conversational and worldly.",
+          "example": "New plan: don't trust the fancy wine. It's a scam. I've seen doors like this before. They open, you pay. Cheers, kid.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Paradox Maxim",
+          "behavior": "Gnomic compression: paradox, antithesis, negation, and mirrored clauses. Typically ends on a turn that reframes the first half. Minimal imagery; meaning lives in structural reversal.",
+          "example": "The key that fits is wrong; the right key fits nothing. Not-knowing opens more doors than facts ever will.",
+          "members_assigned": [
+            "POSTURE-058"
+          ]
+        },
+        {
+          "label": "Witty Sardonic",
+          "behavior": "Clipped, ironic or colloquial language with witty twists, puns, understatements or mocking observations delivered with conversational edge or humor.",
+          "example": "New wine? The exquisite corpse is already three sheets to the slop with those extra fingers. Cheers to bad decisions, bottoms up or down.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Witty Cynicism",
+          "behavior": "Ironic, playful, or cynical tone; concise or conversational syntax; often uses rhetorical questions, understatement, or unexpected twists; modern diction.",
+          "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Cynical Vernacular",
+          "behavior": "Relies on colloquialisms, sharp irony, and punchy syntax. Projects a detached, jaded, or darkly playful attitude through rhetorical asides, streetwise metaphors, and a distinctly conversational rhythm.",
+          "example": "Yeah, the apocalypse is great and all, but my rent is still due. Keep your shiny prophecies, pal, I just need a light for this.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058"
+          ]
+        },
+        {
+          "label": "Grand Prophecy",
+          "behavior": "Elevated, highly structured phrasing deployed to deliver sweeping declarations, warnings, or ritualistic repetition. Uses absolute certainty, future or timeless tense, and rhythmic cadence to project unquestionable authority from above.",
+          "example": "Behold, the final tide shall rise to drown the brass temples, and only those who drank the dark water shall remain untouched.",
+          "members_assigned": [
+            "POSTURE-070"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-05",
+      "size": 3,
+      "agreement_strength": 5.0,
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-007",
+          "label": "Minimal Whisper",
+          "behavior": "Extremely compressed phrases, short or single words. Heavy implication through absence. Slow, contemplative pacing. Subtle, melancholic or serene register.",
+          "example": "New wine. Six fingers. The cut. Breathe."
+        },
+        {
+          "id": "POSTURE-031",
+          "label": "Haiku Snap",
+          "behavior": "Image-first minimalism. Concrete nouns, crisp cuts, implied emotion, almost no explanation. Rhythm comes from juxtaposed objects and silence between them.",
+          "example": "Cold cup, lipprint. Window fog. Moon nailed to glass. Somewhere a kettle forgets to sing."
+        },
+        {
+          "id": "POSTURE-066",
+          "label": "Minimalist Haiku",
+          "behavior": "Extremely compressed, often three short lines with a seasonal or nature reference. Uses precise, spare language. 5-7-5 not required but sense of brevity.",
+          "example": "autumn wind\u2014 / a stray cat / watches the empty bowl"
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Imagistic Lyric",
+          "behavior": "Image-first language: sensory detail, metaphor or precise observation, attention to texture/light/smell, and musical cadence. Can be flowing or sharply cut, but stays rooted in perception.",
+          "example": "Moonlight pools in the cup; jasmine and rust share the air. A beetle crosses wet bark, and the night keeps singing.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Minimal Compression",
+          "behavior": "Extremely compressed phrases; single words or short clauses; heavy implication through absence; slow, contemplative pacing; evokes serenity or melancholy.",
+          "example": "Cold wind. Empty chair. The last word unsaid. Breathe.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-06",
+      "size": 3,
+      "agreement_strength": 4.33,
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-011",
+          "label": "Relentless Query",
+          "behavior": "Chains of questions or question-like statements. Probing syntax, rising inflection feel. Medium-fast pacing. Curious or accusatory emotional register.",
+          "example": "Will the new wine drown the old gods? Why six fingers on the exquisite hand? Who chooses when the flood speaks? Answer me now."
+        },
+        {
+          "id": "POSTURE-044",
+          "label": "Relentless Interrogator",
+          "behavior": "Exclusively interrogative syntax. Accusatory, rapid-fire questions directed at a second-person target. No statements are made, only demands for truth. Pacing feels cornering and aggressive.",
+          "example": "Where did you put the teeth? Who told you to look away when the glass shattered? Are you lying to me or to yourself?"
+        },
+        {
+          "id": "POSTURE-062",
+          "label": "Dialectic Question",
+          "behavior": "Interrogative, probing, philosophical. Often starts with 'What if', 'Why', 'How'. Invites reflection, not necessarily answerable.",
+          "example": "What if the stars are just holes where light escapes from another world?"
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044"
+          ]
+        },
+        {
+          "label": "Paradoxical Turn",
+          "behavior": "Language turns on itself. Balanced clauses set up a reversal, contradiction, or pivot that reframes everything before it. Paradox, chiasmus, antithesis, dialectical 'but/yet,' or cryptic inversion carry the meaning. Sentences are often short, clean, and structurally mirrored. Whether gnomic aphorism, philosophical maxim, riddle, or dialectical complication, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. What you release returns, but never as itself.",
+          "members_assigned": [
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Relentless Questions",
+          "behavior": "Interrogative control: chains of questions that corner, probe, or philosophize. Tempo is driven by interrogation marks, not statements; the voice pressures the reader into answering.",
+          "example": "Who opened it? Why did you listen? What did it promise, exactly? And when it spoke your name, did you answer?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Probing Interrogatives",
+          "behavior": "Interrogative syntax, chains of questions or dialectical pivots that probe, accuse, or complicate ideas through inquiry and reversal.",
+          "example": "Why six fingers on the chosen hand? What if the wine remembers you first? Yet who chooses when the flood already knows the answer?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Relentless Inquiry",
+          "behavior": "Chains of questions or interrogative syntax; probing, curious, or accusatory tone; medium-fast pacing; seeks answers or challenges.",
+          "example": "Why do the stars hide? Who built the walls? What do you know that you're not telling me?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-07",
+      "size": 6,
+      "agreement_strength": 4.13,
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-012",
+          "label": "Catalog Chant",
+          "behavior": "Accumulative lists with 'and', commas, parallel items. Building rhythmic repetition. Medium pacing that accelerates. Incantatory, accumulative register.",
+          "example": "New wine and shattered glass and six fingers and laughing cadavers and flooded dreams and chosen cuts and the vin nouveau eternal."
+        },
+        {
+          "id": "POSTURE-027",
+          "label": "Relic Inventory",
+          "behavior": "Catalog as texture. Comma-stacked nouns, quantities, descriptors, occasional quote labels. Verbs minimized. The story is implied by what appears together.",
+          "example": "One tarnished key, two moth-eaten flags, a jar of salt, ticket stub, bone ring, note marked 'RETURN'."
+        },
+        {
+          "id": "POSTURE-041",
+          "label": "Compulsive Cataloger",
+          "behavior": "Lists and semicolons. Extreme noun-focus with almost zero verbs. Overwhelming, static specificity. Pacing is rhythmic but halting, moving rigidly from one object to the next.",
+          "example": "Three copper wires, frayed; a spool of black thread; dust motes caught in amber light; the unmistakable scent of ozone."
+        },
+        {
+          "id": "POSTURE-076",
+          "label": "The Inventory",
+          "behavior": "Accumulation of nouns and noun phrases. Lists without hierarchy or connective logic. Commas or periods between items. No verbs, or verbs only as afterthoughts. Register is flat, almost bureaucratic. Compression through radical deletion of all relational grammar. The items imply a world but refuse to narrate it.",
+          "example": "Salt. A child's shoe, left foot. Diesel. Fourteen bridges. The word 'enough' in six languages."
+        },
+        {
+          "id": "POSTURE-082",
+          "label": "The Ledger",
+          "behavior": "Numbers, measurements, quantities, timestamps, coordinates. Precision without narrative context. Register is data \u2014 the language of spreadsheets, manifests, lab notebooks. Minimal grammar: just enough to attach a number to a referent. Compression is total: nothing exists that cannot be counted.",
+          "example": "Depth: 7.3m. Frequency: 1 per 44 days. Subjects: 212. Confidence: declining. Margin of error: the usual."
+        },
+        {
+          "id": "POSTURE-088",
+          "label": "The Cartographer",
+          "behavior": "Spatial language: directions, coordinates, above/below/through. Maps territory without explaining why. Register is navigational, procedural, oddly calm. Present tense of instruction. Compression through the implication that the territory matters \u2014 without ever saying what it is or why you are traveling.",
+          "example": "North: a field that ends at a word. East: two doors, both correct. Below everything, a river going the wrong way."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076"
+          ]
+        },
+        {
+          "label": "Clinical Detachment",
+          "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, or logical connectives replace metaphor and feeling. Whether writing lab reports, legal contracts, footnotes, spatial coordinates, or formal proofs, the voice maintains detached precision. Pacing is steady and measured. Register is analytical, forensic, institutional, or navigational. Meaning advances through qualification, notation, and the omission of affect.",
+          "example": "Specimen C (ref. 11-4b) shows lateral displacement of 3.2mm; cf. prior notes on ambient humidity. Revise threshold.",
+          "members_assigned": [
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Accumulative Catalogs",
+          "behavior": "Rhythmic stacking of nouns, descriptors or measured items in parallel lists or comma chains to build texture or data without strong verbs.",
+          "example": "New wine, shattered glass, six fingers, laughing cadaver, flooded veins, salt ring, three lost names, 7.3 units of dread, one cut.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Accumulative Inventory",
+          "behavior": "Accumulative lists of nouns or noun phrases; minimal verbs; flat, objective register; creates texture through enumeration.",
+          "example": "Three rusted keys, a photograph of strangers, broken glass, the scent of ozone, a child's shoe, silence.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Static Accumulation",
+          "behavior": "Builds meaning through the rhythmic stacking of nouns, quantities, and spatial descriptors while minimizing or eliminating verbs. Functions as a sequence of discrete items or data points presented without narrative momentum.",
+          "example": "Seven rusted nails. A spool of copper wire. Three drops of dried ink on a torn ledger. The bitter scent of ozone and old dust.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-08",
+      "size": 9,
+      "agreement_strength": 3.14,
+      "potential_splits": [
+        [
+          "POSTURE-014",
+          "POSTURE-033",
+          "POSTURE-047",
+          "POSTURE-069",
+          "POSTURE-077"
+        ],
+        [
+          "POSTURE-029",
+          "POSTURE-087"
+        ],
+        [
+          "POSTURE-049"
+        ],
+        [
+          "POSTURE-072"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-014",
+          "label": "Sensual Whisper",
+          "behavior": "Soft flowing syntax focused on bodily sensations, taste/touch metaphors. Intimate, slow seductive pacing. Low, erotic or tender emotional register.",
+          "example": "Let the new wine slide warm across your tongue, six fingers tracing secrets on skin like velvet night in the corpse's last embrace."
+        },
+        {
+          "id": "POSTURE-029",
+          "label": "Prayer Murmur",
+          "behavior": "Supplication in short waves. Repetition, anaphora (Let me, let me), soft imperatives, direct address to an unseen listener. Vulnerability is explicit, not implied.",
+          "example": "Let me pass, let me pass. Not for glory. For water. For one quiet hour where my name is not a knife."
+        },
+        {
+          "id": "POSTURE-033",
+          "label": "Seductive Bargain",
+          "behavior": "Velvet contract. Intimate second-person, conditional offers, slow rhythm, soft threats, promises that tighten. Feels like consent being negotiated under pressure.",
+          "example": "Give me your last honest thought, and I will give you the exit. Keep lying, and I keep you warm."
+        },
+        {
+          "id": "POSTURE-047",
+          "label": "Intimate Whisper",
+          "behavior": "Uncomfortably close and confessional. Uses the second person ('you') to draw the reader in. Soft verbs and physical proximity create an invasive but gentle emotional register.",
+          "example": "I kept it warm for you. Right here, under my tongue. Just lean in closer so I can slip it into your willing mouth."
+        },
+        {
+          "id": "POSTURE-049",
+          "label": "Gentle Imperative",
+          "behavior": "Hypnotic, soothing commands. Functions like a guided meditation or a cult leader's induction. Uses soft imperative verbs (close, let, sink, breathe) to enforce compliance gently.",
+          "example": "Close your eyes. Let the heavy water wash over your collarbones. Sink into the velvet dark. You don't have to swim anymore."
+        },
+        {
+          "id": "POSTURE-069",
+          "label": "Confessional Intimacy",
+          "behavior": "First-person, vulnerable, personal. Like a diary entry. Reveals inner thoughts or secrets. Often uses 'I' and emotional disclosure.",
+          "example": "I never told you: I buried my name in the garden where we first met."
+        },
+        {
+          "id": "POSTURE-072",
+          "label": "Dialogue Fragment",
+          "behavior": "A line of quoted speech, with or without attribution. Captures a voice, often dramatic or revealing.",
+          "example": "\"But you promised,\" she whispered, \"that the stars would remember.\""
+        },
+        {
+          "id": "POSTURE-077",
+          "label": "The Whisper",
+          "behavior": "Second person singular, intimate distance. Short soft clauses, often lacking main verbs. Elliptical \u2014 assumes shared knowledge with the reader. Lots of deixis ('this,' 'here,' 'that sound'). Register is tender or conspiratorial. Compression through the unsaid. Feels overheard, not announced.",
+          "example": "You know the part where the light does that. Yes. There. That is what I meant all along."
+        },
+        {
+          "id": "POSTURE-087",
+          "label": "The Prayer",
+          "behavior": "Vocative: addresses an absent, unnamed, or divine entity. 'O' constructions, direct address to abstraction. Register is supplication or praise, never casual. Rhythm is liturgical \u2014 clause lengths mirror each other. Compression through the enormity of what is addressed versus the smallness of the speaker.",
+          "example": "O you who arranged the silences between birds. Teach me the one between asking and knowing. I am ready."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Intimate Address",
+          "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener \u2014 the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or gently commanding, the structural move is radical proximity. Register is tender, conspiratorial, vulnerable, or devotional. The unsaid carries as much as the spoken.",
+          "example": "You already know what I came to say. Close your hands. Let the rest go quiet. I will stay until the light shifts.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+          "members_assigned": [
+            "POSTURE-072"
+          ]
+        },
+        {
+          "label": "Intimate Whisper",
+          "behavior": "Close-range address: second-person intimacy or first-person confession. Elliptical clauses imply shared context. Sensuality, secrecy, and coercive bargains arrive softly, as if overheard.",
+          "example": "Come closer. I never said this out loud: I hid your name under my tongue. Trade me one truth, and I'll let you pass.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077"
+          ]
+        },
+        {
+          "label": "Ritual Address",
+          "behavior": "Invocation to an audience or unseen power. Uses anaphora, parallel clauses, collective cadence (we/you as congregation), supplication or exhortation, and hypnotic guided imperatives.",
+          "example": "O listener of silence, let us be spared. Let us be small. Breathe with us, breathe with us, until the door forgets.",
+          "members_assigned": [
+            "POSTURE-029",
+            "POSTURE-049",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Intimate Whispers",
+          "behavior": "Soft, intimate second-person or confessional address using gentle proximity, vulnerability, seduction or supplication to draw reader close.",
+          "example": "Lean closer, love. I kept the new wine warm under my tongue just for you. Let it slip between us like a secret promise in the dark.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-049"
+          ]
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+          "members_assigned": [
+            "POSTURE-014"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-029",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-049"
+          ]
+        },
+        {
+          "label": "Intimate Confessional",
+          "behavior": "Operates in extreme physical or emotional proximity, primarily using second-person address or soft supplication. Creates a private, whispered register that feels vulnerably exposed, deeply tender, or invasively seductive.",
+          "example": "Come closer. I kept the secret hidden under my tongue just for you, warm and waiting in the dark where they can't hear us now.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Cynical Vernacular",
+          "behavior": "Relies on colloquialisms, sharp irony, and punchy syntax. Projects a detached, jaded, or darkly playful attitude through rhetorical asides, streetwise metaphors, and a distinctly conversational rhythm.",
+          "example": "Yeah, the apocalypse is great and all, but my rent is still due. Keep your shiny prophecies, pal, I just need a light for this.",
+          "members_assigned": [
+            "POSTURE-072"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-09",
+      "size": 6,
+      "agreement_strength": 3.4,
+      "potential_splits": [
+        [
+          "POSTURE-015",
+          "POSTURE-034",
+          "POSTURE-060",
+          "POSTURE-071",
+          "POSTURE-081"
+        ],
+        [
+          "POSTURE-050"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-015",
+          "label": "Absurd Juxtaposition",
+          "behavior": "Non-sequiturs, illogical leaps between ideas. Flat or deadpan syntax. Surprising shifts. Playful or unsettling register with absurdity.",
+          "example": "The new wine tastes like Tuesday. Exquisite corpse sells insurance. Six fingers vote for the moon president now."
+        },
+        {
+          "id": "POSTURE-034",
+          "label": "Dream Collage",
+          "behavior": "Surreal adjacency engine. Improbable noun pairings, sudden scene shifts, logic refused but grammar mostly intact. Humor and dread can coexist in one line.",
+          "example": "A shrimp priest blesses your inbox, the stairs melt into brass, your shadow pays rent in feathers."
+        },
+        {
+          "id": "POSTURE-050",
+          "label": "Naive Child",
+          "behavior": "Run-on syntax strung together by simple conjunctions ('and', 'because'). Flat emotional affect regarding horrific or profound things. Misplaced focus on trivial details.",
+          "example": "The tall man fell over and his head came off and it was really shiny inside like a broken toy and I wanted to keep it."
+        },
+        {
+          "id": "POSTURE-060",
+          "label": "Surrealist Juxtaposition",
+          "behavior": "Dreamlike, unexpected combinations of images or ideas. Disjointed but vivid, often with no logical connection. Uses nouns and adjectives in surprising ways.",
+          "example": "The clock's teeth gnaw at a staircase made of forgotten songs."
+        },
+        {
+          "id": "POSTURE-071",
+          "label": "Nonsense Verse",
+          "behavior": "Playful, sound-based, invented words. Like Lewis Carroll or Dr. Seuss. Joyful, rhythmic, often absurd.",
+          "example": "The glimmering fizzlewigs danced on the brumptious moon."
+        },
+        {
+          "id": "POSTURE-081",
+          "label": "The Drunk",
+          "behavior": "Associative leaps between unrelated domains. Non-sequitur as connective tissue. Register shifts mid-sentence \u2014 profound to absurd to tender without warning. Syntax is grammatically complete but logically derailed. Compression through radical juxtaposition. Feels like genius or nonsense, impossible to tell which.",
+          "example": "Capitalism is just a ferry with better PR. I once loved a bridge. Every vowel is a small country."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Absurd Illogic",
+          "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension \u2014 the voice pairs things that should not be paired. Grammar may be intact while meaning derails. Whether playful, dreamlike, whimsical, or unsettling, the structural move is radical adjacency without rational connection. Register shifts unpredictably. The reader cannot anticipate what comes next because the voice has abandoned causality as an organizing principle.",
+          "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Vernacular Bite",
+          "behavior": "Modern colloquial voice: slang, contractions, punchy lines, sardonic asides, streetwise humor, and hardboiled grit. Even when epic or naive, the diction stays conversational and worldly.",
+          "example": "New plan: don't trust the fancy wine. It's a scam. I've seen doors like this before. They open, you pay. Cheers, kid.",
+          "members_assigned": [
+            "POSTURE-050"
+          ]
+        },
+        {
+          "label": "Surreal Absurd",
+          "behavior": "Illogical juxtapositions, dreamlike or absurd image collisions, negations or cryptic references defying normal causality or sense.",
+          "example": "The new wine tastes of Tuesday's insurance policy while the exquisite corpse debates moon taxes with six invisible fingers that vote no.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071"
+          ]
+        },
+        {
+          "label": "Manic Feverish",
+          "behavior": "Rapid run-on clauses, wild associative leaps, non-sequiturs or escalating momentum mixing profound, absurd and tender in chaotic flow.",
+          "example": "new wine exploding six fingers typing the cadaver's dreams and the bridge loved me once because capitalism is just bad poetry anyway the cut laughs",
+          "members_assigned": [
+            "POSTURE-050",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Witty Cynicism",
+          "behavior": "Ironic, playful, or cynical tone; concise or conversational syntax; often uses rhetorical questions, understatement, or unexpected twists; modern diction.",
+          "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Manic Surrealism",
+          "behavior": "Run-on sentences or rapid clauses with wild associations; neologisms or surreal imagery; high-speed pacing; ecstatic or anxious register; language feels overwhelmed.",
+          "example": "neon butterflies in my veins the clock melts into laughter and the walls are singing my name backwards faster faster",
+          "members_assigned": [
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071"
+          ]
+        },
+        {
+          "label": "Fractured Disorientation",
+          "behavior": "Broken syntax with ellipses, dashes, abrupt cuts; disjointed pacing; emotional register of panic, disorientation, or haunting; language interrupts itself.",
+          "example": "The door... it opened... but no one... shadows... too late now... can't breathe... falling...",
+          "members_assigned": [
+            "POSTURE-050"
+          ]
+        },
+        {
+          "label": "Surreal Juxtaposition",
+          "behavior": "Grammatically intact but logically broken language that violently pairs unrelated domains. Fosters a disorienting, dreamlike, or absurd register by treating nonsensical leaps with a flat or playful matter-of-fact delivery.",
+          "example": "The math teacher wept because the geometric proofs turned into angry lobsters, demanding their voting rights in a butter storm.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-10",
+      "size": 9,
+      "agreement_strength": 4.06,
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-016",
+          "label": "Scholar's Scroll",
+          "behavior": "Complex sentences with clauses, precise academic diction, parentheticals. Measured slow pacing. Detached, analytical emotional register.",
+          "example": "The new vin nouveau (exquisite as it may be) precipitates a crisis of sixfold digitality in the cadaverous corpus, necessitating rigorous selection."
+        },
+        {
+          "id": "POSTURE-023",
+          "label": "Clause Labyrinth",
+          "behavior": "Legal-bureaucratic sentence engineering. Nested definitions, parentheticals, passive voice, shall/must, semicolons. Meaning advances by qualification and carve-outs.",
+          "example": "By entering the Door (the 'Mouth'), you accept that all names delivered are non-refundable, unless silent."
+        },
+        {
+          "id": "POSTURE-025",
+          "label": "Clinical Notation",
+          "behavior": "Detached logbook voice. Labels (Observation, Recommendation), timestamps, short nominal sentences, measured language, no metaphor, no drama, just state and next step.",
+          "example": "Observation: tremor at 02:14. Pupils uneven. Speech intact. Recommendation: stop, hydrate, reassess in 10 min."
+        },
+        {
+          "id": "POSTURE-028",
+          "label": "Logical Scaffold",
+          "behavior": "Reasoning made visible. Numbered premises, if/then, therefore. Sparse adjectives. Tone is firm and abstract; imagery only as variables in an argument.",
+          "example": "1) If the hut turns, it watches. 2) It turned. Therefore: you were expected. Act accordingly."
+        },
+        {
+          "id": "POSTURE-037",
+          "label": "Scholarly Aside",
+          "behavior": "Footnote consciousness. Quotes around terms, parentheses, hedging, compact theory language, signals like cf. The fragment feels like commentary on a fragment.",
+          "example": "The 'door' functions as a boundary object (cf. threshold rites), enabling narrative debt to be tracked, not paid."
+        },
+        {
+          "id": "POSTURE-038",
+          "label": "Clinical Observer",
+          "behavior": "Detached, precise, passive voice. Relies on Latinate vocabulary, measurements, and formal grammar to describe horrifying or absurd things as if writing a lab report. Pacing is steady and unbothered.",
+          "example": "Subject exhibits sudden dilation of the pupils. Pulse elevated to 140 BPM. The liquid is fully absorbed by the porous tissue."
+        },
+        {
+          "id": "POSTURE-053",
+          "label": "Corporate Synergist",
+          "behavior": "Aggressively positive, jargon-heavy. Leverages business buzzwords to describe non-business (often horrific) realities. Euphemistic, forward-looking, and completely lacking empathy.",
+          "example": "We're pivoting to a zero-survivor paradigm. This aggressive restructuring guarantees maximum yield for our stakeholders!"
+        },
+        {
+          "id": "POSTURE-064",
+          "label": "Bureaucratic Jargon",
+          "behavior": "Dry, technical, absurdly formal. Impersonal, with complex terms and passive voice. Mimics official documents.",
+          "example": "Pursuant to regulation 7.2, the undersigned hereby requests immediate evacuation."
+        },
+        {
+          "id": "POSTURE-079",
+          "label": "The Autopsy",
+          "behavior": "Passive voice or detached third person. Clinical precision. Observes without affect. Register is forensic \u2014 the language of reports, coroners, field notes. Present tense used as the 'eternal present' of documentation. No metaphor. Compression through emotional deletion.",
+          "example": "The subject's left hand is open. Residue consistent with chalk. No defensive marks. Time of last revision: unknown."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Clinical Detachment",
+          "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, or logical connectives replace metaphor and feeling. Whether writing lab reports, legal contracts, footnotes, spatial coordinates, or formal proofs, the voice maintains detached precision. Pacing is steady and measured. Register is analytical, forensic, institutional, or navigational. Meaning advances through qualification, notation, and the omission of affect.",
+          "example": "Specimen C (ref. 11-4b) shows lateral displacement of 3.2mm; cf. prior notes on ambient humidity. Revise threshold.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Cynical Deflection",
+          "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, often conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, corporate euphemism, or mock-epic inflation, the structural move is always deflection \u2014 the voice refuses earnestness and substitutes detachment, knowingness, or grit.",
+          "example": "Sure, the whole thing collapsed. Real shame. Anyway the committee already pivoted to phase two. Drinks at nine.",
+          "members_assigned": [
+            "POSTURE-053"
+          ]
+        },
+        {
+          "label": "Scholarly Engine",
+          "behavior": "Reasoning made explicit: premises, hedges, parentheticals, citations, and structured pivots (yet/however). The fragment reads like analysis or proof rather than scene or spell.",
+          "example": "If (1) the door is a boundary object, and (2) debts cross boundaries, then entry implies obligation; yet refusal is also a form.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-028",
+            "POSTURE-037"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Clinical Detached",
+          "behavior": "Formal, precise, emotionless language using academic, clinical, logical or bureaucratic structures, jargon, passives and measurements.",
+          "example": "Observation: six-fingered absorption at 03:14. Subject exhibits vin nouveau syndrome. Recommendation: immediate archival seal per protocol 7.2.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-023"
+          ]
+        },
+        {
+          "label": "Analytical Detachment",
+          "behavior": "Complex, formal sentences with precise diction; logical structure (if/then, parentheticals); detached, analytical tone; may include jargon or citations.",
+          "example": "The phenomenon (hereafter 'the event') correlates with elevated entropy in the subject's timeline, necessitating further observation.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-11",
+      "size": 8,
+      "agreement_strength": 2.71,
+      "potential_splits": [
+        [
+          "POSTURE-018",
+          "POSTURE-021",
+          "POSTURE-056",
+          "POSTURE-073",
+          "POSTURE-090"
+        ],
+        [
+          "POSTURE-045"
+        ],
+        [
+          "POSTURE-068"
+        ],
+        [
+          "POSTURE-086"
+        ]
+      ],
+      "posture_ids": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-018",
+          "label": "Paradoxical Calm",
+          "behavior": "Short enigmatic statements with paradoxes or koans. Simple syntax belying depth. Very slow, still pacing. Serene yet unsettling register.",
+          "example": "The new wine is drunk by the one who refuses it. Six fingers grasp nothing. In the flood, the chosen drown standing still."
+        },
+        {
+          "id": "POSTURE-021",
+          "label": "Knife Aphorism",
+          "behavior": "Single-sentence gnomic strike. Balanced clauses, antithesis or paradox, clean cadence, minimal imagery. Ends on a turn that reframes the first half.",
+          "example": "You cannot outrun the story, only choose which sentence catches you first."
+        },
+        {
+          "id": "POSTURE-045",
+          "label": "Apophatic Void",
+          "behavior": "Describes reality solely by what is absent. Heavy use of negation (no, not, neither, nor, without). The pacing is hollow, creating an existential, draining emotional register.",
+          "example": "It wasn't a sound. Not a shadow, either. An absence of light where the sun should be, a silence that swallowed the screaming."
+        },
+        {
+          "id": "POSTURE-056",
+          "label": "Paradoxical Riddle",
+          "behavior": "Puzzling, contradictory statements that tease the mind. Balanced syntax with twists, often using 'and' or 'but' to juxtapose opposites.",
+          "example": "The silence screams louder than thunder, and darkness blinds more than the sun."
+        },
+        {
+          "id": "POSTURE-068",
+          "label": "Cryptic Code",
+          "behavior": "Enigmatic, puzzle-like language. Uses symbols, numbers, or obscure references. Feels like a clue or cipher.",
+          "example": "X marks the place where the seventh moon hides the key."
+        },
+        {
+          "id": "POSTURE-073",
+          "label": "Philosophical Maxim",
+          "behavior": "Abstract, concise, universal statement about life or existence. Often timeless, without cynicism.",
+          "example": "To know the self is to unlearn every name you've been given."
+        },
+        {
+          "id": "POSTURE-086",
+          "label": "The Dialectician",
+          "behavior": "Pivot structure: thesis-then-antithesis in a single breath. 'But,' 'yet,' 'however,' 'and still.' Every assertion immediately complicated. Register is intellectual, restless, honest. Compression through the speed of the turn \u2014 meaning lives in the pivot, not in either side.",
+          "example": "Every border is a shared language, yet every shared language is a kind of border. We knew this. We crossed anyway."
+        },
+        {
+          "id": "POSTURE-090",
+          "label": "The Riddle",
+          "behavior": "Paradox, chiasmus, logical inversion. The sentence eats its own tail. Register is playful-serious: the language of koans, aphorisms, trick questions. Compression is maximal \u2014 the entire meaning lives in the structural reversal. Often exactly two clauses that mirror and negate each other.",
+          "example": "The answer that fits the lock was always the wrong key. The right key fits nothing. Try the window."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Paradoxical Turn",
+          "behavior": "Language turns on itself. Balanced clauses set up a reversal, contradiction, or pivot that reframes everything before it. Paradox, chiasmus, antithesis, dialectical 'but/yet,' or cryptic inversion carry the meaning. Sentences are often short, clean, and structurally mirrored. Whether gnomic aphorism, philosophical maxim, riddle, or dialectical complication, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. What you release returns, but never as itself.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+          "members_assigned": [
+            "POSTURE-045"
+          ]
+        },
+        {
+          "label": "Paradox Maxim",
+          "behavior": "Gnomic compression: paradox, antithesis, negation, and mirrored clauses. Typically ends on a turn that reframes the first half. Minimal imagery; meaning lives in structural reversal.",
+          "example": "The key that fits is wrong; the right key fits nothing. Not-knowing opens more doors than facts ever will.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Scholarly Engine",
+          "behavior": "Reasoning made explicit: premises, hedges, parentheticals, citations, and structured pivots (yet/however). The fragment reads like analysis or proof rather than scene or spell.",
+          "example": "If (1) the door is a boundary object, and (2) debts cross boundaries, then entry implies obligation; yet refusal is also a form.",
+          "members_assigned": [
+            "POSTURE-086"
+          ]
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Surreal Absurd",
+          "behavior": "Illogical juxtapositions, dreamlike or absurd image collisions, negations or cryptic references defying normal causality or sense.",
+          "example": "The new wine tastes of Tuesday's insurance policy while the exquisite corpse debates moon taxes with six invisible fingers that vote no.",
+          "members_assigned": [
+            "POSTURE-045",
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Probing Interrogatives",
+          "behavior": "Interrogative syntax, chains of questions or dialectical pivots that probe, accuse, or complicate ideas through inquiry and reversal.",
+          "example": "Why six fingers on the chosen hand? What if the wine remembers you first? Yet who chooses when the flood already knows the answer?",
+          "members_assigned": [
+            "POSTURE-086"
+          ]
+        },
+        {
+          "label": "Paradoxical Enigma",
+          "behavior": "Enigmatic, self-contradictory statements; balanced syntax with twists; often uses chiasmus or paradox; calm or playful-serious tone; invites reflection.",
+          "example": "The door that opens only when you stop knocking. The silence that speaks louder than any voice.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-068",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Minimal Compression",
+          "behavior": "Extremely compressed phrases; single words or short clauses; heavy implication through absence; slow, contemplative pacing; evokes serenity or melancholy.",
+          "example": "Cold wind. Empty chair. The last word unsaid. Breathe.",
+          "members_assigned": [
+            "POSTURE-021",
+            "POSTURE-073"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-045",
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Paradoxical Maxim",
+          "behavior": "Deploys highly structured, balanced clauses that turn on chiasmus, antithesis, or conceptual pivots. Aims for dense, logical neatness that encapsulates a profound, often contradictory truth in a single contained thought.",
+          "example": "The only cage that truly holds the bird is the open sky, for freedom without boundary is merely an exile with no name.",
+          "members_assigned": [
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-12",
+      "size": 1,
+      "agreement_strength": 2,
+      "note": "Disputed \u2014 max co-occurrence 2 (below threshold 3). Closest partner: POSTURE-002.",
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-061"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-061",
+          "label": "Narrative Fragment",
+          "behavior": "A snippet of story, with subject and action but truncated. Implies a larger scene. Often past tense, third person.",
+          "example": "She opened the door to find a room full of echoes, each one her own."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+          "members_assigned": [
+            "POSTURE-061"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-061"
+          ]
+        },
+        {
+          "label": "Lyrical Poetic",
+          "behavior": "Rhythmic, flowing syntax rich in sensory metaphors, alliteration, emotional resonance and imagery evoking rapture, sorrow or attentive presence.",
+          "example": "Velvet rot blooms soft across forgotten veins while moonlight weeps silver tears upon the exquisite corpse's silent six-fingered hand in the new wine's embrace.",
+          "members_assigned": [
+            "POSTURE-061"
+          ]
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+          "members_assigned": [
+            "POSTURE-061"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-061"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CLUSTER-13",
+      "size": 1,
+      "agreement_strength": 2,
+      "note": "Disputed \u2014 max co-occurrence 2 (below threshold 3). Closest partner: POSTURE-007.",
+      "potential_splits": null,
+      "posture_ids": [
+        "POSTURE-084"
+      ],
+      "postures": [
+        {
+          "id": "POSTURE-084",
+          "label": "The Epitaph",
+          "behavior": "Past tense, finality. Compressed biography or event. Register is monumental \u2014 carved-in-stone brevity. Complete sentences, perfectly balanced. No excess. Every word earned. Often begins with a name or 'Here.' The fragment reads like something intended to outlast its subject.",
+          "example": "Here slept a language that outlived everyone who spoke it. The grammar was beautiful. Nobody noticed."
+        }
+      ],
+      "contributor_views": [
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+          "members_assigned": [
+            "POSTURE-084"
+          ]
+        },
+        {
+          "label": "Elegiac Drift",
+          "behavior": "Ritualized mourning: slow breath, repetition/anaphora, past-tense remembrance, and beauty tinged with decay. The fragment records loss with controlled gravity and memorial finality.",
+          "example": "Gone the hands that knew the road. Gone the light at four. We used to say your name like bread; now it crumbles.",
+          "members_assigned": [
+            "POSTURE-084"
+          ]
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+          "members_assigned": [
+            "POSTURE-084"
+          ]
+        },
+        {
+          "label": "Prophetic Declamation",
+          "behavior": "Formal, declarative syntax with future tense or timeless pronouncements; solemn, awe-inspiring tone; often uses archaic or grand diction; slow, deliberate pacing.",
+          "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed in blood.",
+          "members_assigned": [
+            "POSTURE-084"
+          ]
+        },
+        {
+          "label": "Elegiac Lament",
+          "behavior": "Slow-paced, sorrowful syntax defined by repetition, softened consonants, and a heavy backward-looking gaze. Ritualistically circles themes of loss, using past tense to create a dragging, memorial weight.",
+          "example": "Oh, we walked those beautiful streets when the sun was ours, but now the stones are cold, and every footstep echoes with loss.",
+          "members_assigned": [
+            "POSTURE-084"
+          ]
+        }
+      ]
+    }
+  ]
+}

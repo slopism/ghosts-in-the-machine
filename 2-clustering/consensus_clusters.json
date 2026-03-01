@@ -1,0 +1,4634 @@
+{
+  "threshold": 3,
+  "total_postures": 91,
+  "consensus_cluster_count": 11,
+  "disputed_singleton_count": 2,
+  "consensus_clusters": [
+    {
+      "postures": [
+        "POSTURE-001",
+        "POSTURE-008",
+        "POSTURE-013",
+        "POSTURE-020",
+        "POSTURE-040",
+        "POSTURE-042",
+        "POSTURE-054",
+        "POSTURE-063",
+        "POSTURE-078",
+        "POSTURE-091"
+      ],
+      "size": 10,
+      "agreement_strength": 2.51,
+      "posture_origins": {
+        "POSTURE-001": "grok",
+        "POSTURE-008": "grok",
+        "POSTURE-013": "grok",
+        "POSTURE-020": "gpt",
+        "POSTURE-040": "gemini",
+        "POSTURE-042": "gemini",
+        "POSTURE-054": "deepseek",
+        "POSTURE-063": "deepseek",
+        "POSTURE-078": "claude",
+        "POSTURE-091": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Prophetic Declaration",
+          "behavior": "Language speaks from outside time with archaic certainty. Declarative sentences carry prophetic weight through parallel constructions, future tense or timeless present, and solemn register. Syntax is formal, often biblical; pacing is slow and deliberate. Whether whispering fate or thundering exhortation, every clause lands as inevitability. Grandeur is structural, not decorative \u2014 the voice assumes authority over what will be.",
+          "example": "The towers shall bend when the last name is spoken, and you who gathered here will know the sound as your own.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-013"
+          ]
+        },
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063"
+          ]
+        },
+        {
+          "label": "Solemn Oracle",
+          "behavior": "Elevated, archaic prophecy in declarative clauses. Uses timeless or future certainty (shall/when), parallelism, and slow, weighty cadence. Speaks impersonally from outside time.",
+          "example": "Behold: when the last cup empties, the river shall rise without mercy, and every name will taste of ash.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-078"
+          ]
+        },
+        {
+          "label": "Doom Shout",
+          "behavior": "High-volume urgency: exclamations, caps, threats, and catastrophic certainty. Language attacks the reader with hyperbole, condemnation, or feral aggression; punctuation amplifies force.",
+          "example": "THE SKY SPLITS! DRINK AND CHOKE! Six-fingered saints claw up the walls; if you hesitate, you vanish. NOW!",
+          "members_assigned": [
+            "POSTURE-008",
+            "POSTURE-013"
+          ]
+        },
+        {
+          "label": "Hard Orders",
+          "behavior": "Imperative mood with action-first compression. Short clauses land like gavels. No explanations, minimal ornament, assumes compliance. Authority is conveyed by rhythm and omission.",
+          "example": "Cut the light. Lock the door. Keep one word. Move north on the third bell. No questions. No mercy.",
+          "members_assigned": [
+            "POSTURE-020"
+          ]
+        },
+        {
+          "label": "Ritual Address",
+          "behavior": "Invocation to an audience or unseen power. Uses anaphora, parallel clauses, collective cadence (we/you as congregation), supplication or exhortation, and hypnotic guided imperatives.",
+          "example": "O listener of silence, let us be spared. Let us be small. Breathe with us, breathe with us, until the door forgets.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Oracular Prophecy",
+          "behavior": "Declarative, solemn or ritualistic language using elevated diction, future/conditional tense and certainty to prophesy events, invoke truths or exhort collective fate with inevitability.",
+          "example": "When the third veil rends at dawn the six-fingered chosen shall rise from exquisite graves to claim the flooded realms. Heed or be unmade by the new wine forever.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-040",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-008",
+            "POSTURE-042"
+          ]
+        },
+        {
+          "label": "Prophetic Declamation",
+          "behavior": "Formal, declarative syntax with future tense or timeless pronouncements; solemn, awe-inspiring tone; often uses archaic or grand diction; slow, deliberate pacing.",
+          "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed in blood.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-054",
+            "POSTURE-078"
+          ]
+        },
+        {
+          "label": "Paradoxical Enigma",
+          "behavior": "Enigmatic, self-contradictory statements; balanced syntax with twists; often uses chiasmus or paradox; calm or playful-serious tone; invites reflection.",
+          "example": "The door that opens only when you stop knocking. The silence that speaks louder than any voice.",
+          "members_assigned": [
+            "POSTURE-040"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-042",
+            "POSTURE-063"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Grand Prophecy",
+          "behavior": "Elevated, highly structured phrasing deployed to deliver sweeping declarations, warnings, or ritualistic repetition. Uses absolute certainty, future or timeless tense, and rhythmic cadence to project unquestionable authority from above.",
+          "example": "Behold, the final tide shall rise to drown the brass temples, and only those who drank the dark water shall remain untouched.",
+          "members_assigned": [
+            "POSTURE-001",
+            "POSTURE-008",
+            "POSTURE-013",
+            "POSTURE-020",
+            "POSTURE-042",
+            "POSTURE-054",
+            "POSTURE-063",
+            "POSTURE-078",
+            "POSTURE-091"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-040"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-020"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-054"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-078"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-020",
+            "POSTURE-054"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-020",
+            "POSTURE-078"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-042",
+            "POSTURE-063"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-054",
+            "POSTURE-078"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-008"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-013"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-040"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-001",
+            "POSTURE-091"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-008",
+            "POSTURE-013"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-008",
+            "POSTURE-020"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-008",
+            "POSTURE-054"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-008",
+            "POSTURE-078"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-013",
+            "POSTURE-020"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-013",
+            "POSTURE-054"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-013",
+            "POSTURE-078"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-020",
+            "POSTURE-091"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-040",
+            "POSTURE-054"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-040",
+            "POSTURE-078"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-054",
+            "POSTURE-091"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-063",
+            "POSTURE-091"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-078",
+            "POSTURE-091"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-001",
+          "POSTURE-020",
+          "POSTURE-054",
+          "POSTURE-078"
+        ],
+        [
+          "POSTURE-008"
+        ],
+        [
+          "POSTURE-013"
+        ],
+        [
+          "POSTURE-040"
+        ],
+        [
+          "POSTURE-042",
+          "POSTURE-063"
+        ],
+        [
+          "POSTURE-091"
+        ]
+      ]
+    },
+    {
+      "postures": [
+        "POSTURE-002",
+        "POSTURE-003",
+        "POSTURE-006",
+        "POSTURE-019",
+        "POSTURE-022",
+        "POSTURE-032",
+        "POSTURE-035",
+        "POSTURE-039",
+        "POSTURE-046",
+        "POSTURE-048",
+        "POSTURE-052",
+        "POSTURE-055",
+        "POSTURE-059",
+        "POSTURE-067",
+        "POSTURE-074",
+        "POSTURE-075",
+        "POSTURE-083",
+        "POSTURE-089"
+      ],
+      "size": 18,
+      "agreement_strength": 1.46,
+      "posture_origins": {
+        "POSTURE-002": "grok",
+        "POSTURE-003": "grok",
+        "POSTURE-006": "grok",
+        "POSTURE-019": "grok",
+        "POSTURE-022": "gpt",
+        "POSTURE-032": "gpt",
+        "POSTURE-035": "gpt",
+        "POSTURE-039": "gemini",
+        "POSTURE-046": "gemini",
+        "POSTURE-048": "gemini",
+        "POSTURE-052": "gemini",
+        "POSTURE-055": "deepseek",
+        "POSTURE-059": "deepseek",
+        "POSTURE-067": "deepseek",
+        "POSTURE-074": "claude",
+        "POSTURE-075": "claude",
+        "POSTURE-083": "claude",
+        "POSTURE-089": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-055",
+            "POSTURE-075"
+          ]
+        },
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Eruption",
+          "behavior": "Language exceeds its own container. Run-on clauses, comma splices, exclamations, capitalization, or guttural monosyllables \u2014 syntax accelerates or explodes past grammatical control. Whether driven by ecstasy, rage, panic, or primal instinct, the voice cannot or will not pause. Pacing is erratic, breathless, or violent. Register peaks at maximum intensity. Meaning is carried by momentum and force rather than by individual words or structures.",
+          "example": "GLASS EVERYWHERE and the dog won't stop barking, my hands, god my hands are shaking, run run run keep going don't",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-019",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-006",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-075",
+            "POSTURE-083",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Hard Orders",
+          "behavior": "Imperative mood with action-first compression. Short clauses land like gavels. No explanations, minimal ornament, assumes compliance. Authority is conveyed by rhythm and omission.",
+          "example": "Cut the light. Lock the door. Keep one word. Move north on the third bell. No questions. No mercy.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Doom Shout",
+          "behavior": "High-volume urgency: exclamations, caps, threats, and catastrophic certainty. Language attacks the reader with hyperbole, condemnation, or feral aggression; punctuation amplifies force.",
+          "example": "THE SKY SPLITS! DRINK AND CHOKE! Six-fingered saints claw up the walls; if you hesitate, you vanish. NOW!",
+          "members_assigned": [
+            "POSTURE-019",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048"
+          ]
+        },
+        {
+          "label": "Intimate Whisper",
+          "behavior": "Close-range address: second-person intimacy or first-person confession. Elliptical clauses imply shared context. Sensuality, secrecy, and coercive bargains arrive softly, as if overheard.",
+          "example": "Come closer. I never said this out loud: I hid your name under my tongue. Trade me one truth, and I'll let you pass.",
+          "members_assigned": [
+            "POSTURE-055"
+          ]
+        },
+        {
+          "label": "Shattered Fragments",
+          "behavior": "Disjointed, interrupted syntax with fragments, ellipses, dashes, repetitions or loops that convey disorientation, panic or linguistic breakdown.",
+          "example": "Wine... dripping... six... fingers... no, the cut... laughs back... door... half... too late now... exquisite... rot... everywhere...",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-055",
+            "POSTURE-075",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-035",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Feverish",
+          "behavior": "Rapid run-on clauses, wild associative leaps, non-sequiturs or escalating momentum mixing profound, absurd and tender in chaotic flow.",
+          "example": "new wine exploding six fingers typing the cadaver's dreams and the bridge loved me once because capitalism is just bad poetry anyway the cut laughs",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-046",
+            "POSTURE-052",
+            "POSTURE-067"
+          ]
+        },
+        {
+          "label": "Clinical Detached",
+          "behavior": "Formal, precise, emotionless language using academic, clinical, logical or bureaucratic structures, jargon, passives and measurements.",
+          "example": "Observation: six-fingered absorption at 03:14. Subject exhibits vin nouveau syndrome. Recommendation: immediate archival seal per protocol 7.2.",
+          "members_assigned": [
+            "POSTURE-048"
+          ]
+        },
+        {
+          "label": "Fractured Disorientation",
+          "behavior": "Broken syntax with ellipses, dashes, abrupt cuts; disjointed pacing; emotional register of panic, disorientation, or haunting; language interrupts itself.",
+          "example": "The door... it opened... but no one... shadows... too late now... can't breathe... falling...",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-055",
+            "POSTURE-067",
+            "POSTURE-075",
+            "POSTURE-089"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Manic Surrealism",
+          "behavior": "Run-on sentences or rapid clauses with wild associations; neologisms or surreal imagery; high-speed pacing; ecstatic or anxious register; language feels overwhelmed.",
+          "example": "neon butterflies in my veins the clock melts into laughter and the walls are singing my name backwards faster faster",
+          "members_assigned": [
+            "POSTURE-006",
+            "POSTURE-052",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Breathless Fracture",
+          "behavior": "Syntax collapses under emotional or sensory pressure. Relies heavily on dashes, ellipses, dropped subjects, and run-on associations. The pacing is rapid and urgently reactive, prioritizing visceral momentum over grammatical completion.",
+          "example": "Running out of\u2014wait, the walls are breathing now, too fast, don't look at the teeth, just keep your eyes on the cracked floor.",
+          "members_assigned": [
+            "POSTURE-002",
+            "POSTURE-006",
+            "POSTURE-022",
+            "POSTURE-039",
+            "POSTURE-046",
+            "POSTURE-055",
+            "POSTURE-067",
+            "POSTURE-075",
+            "POSTURE-083"
+          ]
+        },
+        {
+          "label": "Urgent Imperative",
+          "behavior": "Short, forceful commands heavily reliant on imperative verbs. Strips away nuance and adornment in favor of pure utility, outward aggression, or absolute authority, resulting in a staccato, highly demanding rhythm.",
+          "example": "Cut the wires immediately. Do not wait for the signal. Burn the manuals and seal the heavy iron door before the timer expires.",
+          "members_assigned": [
+            "POSTURE-003",
+            "POSTURE-019",
+            "POSTURE-032",
+            "POSTURE-035",
+            "POSTURE-048",
+            "POSTURE-052",
+            "POSTURE-059",
+            "POSTURE-074"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-089"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-002",
+            "POSTURE-022"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-002",
+            "POSTURE-039"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-002",
+            "POSTURE-055"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-002",
+            "POSTURE-075"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-003",
+            "POSTURE-035"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-003",
+            "POSTURE-059"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-003",
+            "POSTURE-074"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-006",
+            "POSTURE-083"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-019",
+            "POSTURE-052"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-022",
+            "POSTURE-039"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-022",
+            "POSTURE-055"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-022",
+            "POSTURE-075"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-032",
+            "POSTURE-035"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-032",
+            "POSTURE-048"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-035",
+            "POSTURE-048"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-035",
+            "POSTURE-059"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-035",
+            "POSTURE-074"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-075"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-046",
+            "POSTURE-067"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-055",
+            "POSTURE-075"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-059",
+            "POSTURE-074"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-002",
+            "POSTURE-089"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-003",
+            "POSTURE-032"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-003",
+            "POSTURE-048"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-006",
+            "POSTURE-039"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-019",
+            "POSTURE-032"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-019",
+            "POSTURE-046"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-019",
+            "POSTURE-067"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-022",
+            "POSTURE-089"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-032",
+            "POSTURE-059"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-032",
+            "POSTURE-074"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-046"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-055"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-067"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-083"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-039",
+            "POSTURE-089"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-046",
+            "POSTURE-052"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-048",
+            "POSTURE-059"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-048",
+            "POSTURE-074"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-052",
+            "POSTURE-067"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-075",
+            "POSTURE-089"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-002",
+          "POSTURE-022",
+          "POSTURE-039",
+          "POSTURE-055",
+          "POSTURE-075"
+        ],
+        [
+          "POSTURE-003",
+          "POSTURE-032",
+          "POSTURE-035",
+          "POSTURE-048",
+          "POSTURE-059",
+          "POSTURE-074"
+        ],
+        [
+          "POSTURE-006",
+          "POSTURE-083"
+        ],
+        [
+          "POSTURE-019",
+          "POSTURE-052"
+        ],
+        [
+          "POSTURE-046",
+          "POSTURE-067"
+        ],
+        [
+          "POSTURE-089"
+        ]
+      ]
+    },
+    {
+      "postures": [
+        "POSTURE-004",
+        "POSTURE-010",
+        "POSTURE-024",
+        "POSTURE-030",
+        "POSTURE-036",
+        "POSTURE-043",
+        "POSTURE-057",
+        "POSTURE-065",
+        "POSTURE-080",
+        "POSTURE-085"
+      ],
+      "size": 10,
+      "agreement_strength": 2.96,
+      "posture_origins": {
+        "POSTURE-004": "grok",
+        "POSTURE-010": "grok",
+        "POSTURE-024": "gpt",
+        "POSTURE-030": "gpt",
+        "POSTURE-036": "gpt",
+        "POSTURE-043": "gemini",
+        "POSTURE-057": "deepseek",
+        "POSTURE-065": "deepseek",
+        "POSTURE-080": "claude",
+        "POSTURE-085": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Lyrical Overflow",
+          "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and rhythmic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail (color, texture, temperature) carry the reader forward. Register is rapturous, attentive, or ornately controlled. Whether cascading through images or coiling in baroque syntax, coherence comes from melodic continuity and the body's engagement with the material world.",
+          "example": "Copper light pools in the cracked basin, warm as bread, and the evening loosens its grip one finger at a time.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Grief",
+          "behavior": "Language mourns. Pacing is slow, often dragging; vowels are long, consonants softened. Repetition and anaphora structure the grief rather than let it collapse. Past tense or retrospective address dominates. Images serve loss \u2014 beauty is always shadowed by what is gone. Whether dirge, drift, lament, or aestheticized decay, the voice makes sorrow rhythmic and controlled. Register is elegiac, nostalgic, or ritually sorrowful.",
+          "example": "You were the summer we kept returning to, the voice behind the door, the slow gold light we cannot find again.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Imagistic Lyric",
+          "behavior": "Image-first language: sensory detail, metaphor or precise observation, attention to texture/light/smell, and musical cadence. Can be flowing or sharply cut, but stays rooted in perception.",
+          "example": "Moonlight pools in the cup; jasmine and rust share the air. A beetle crosses wet bark, and the night keeps singing.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Drift",
+          "behavior": "Ritualized mourning: slow breath, repetition/anaphora, past-tense remembrance, and beauty tinged with decay. The fragment records loss with controlled gravity and memorial finality.",
+          "example": "Gone the hands that knew the road. Gone the light at four. We used to say your name like bread; now it crumbles.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Lyrical Poetic",
+          "behavior": "Rhythmic, flowing syntax rich in sensory metaphors, alliteration, emotional resonance and imagery evoking rapture, sorrow or attentive presence.",
+          "example": "Velvet rot blooms soft across forgotten veins while moonlight weeps silver tears upon the exquisite corpse's silent six-fingered hand in the new wine's embrace.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-080",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-030"
+          ]
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-010",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-036",
+            "POSTURE-043",
+            "POSTURE-057",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-080"
+          ]
+        },
+        {
+          "label": "Sensory Lyrical",
+          "behavior": "Flowing, rhythmically rich sentences packed with sensory adjectives, synesthesia, and extended metaphors. Prioritizes the aesthetic and melodic qualities of language, creating a highly textured, continuous read.",
+          "example": "Golden light pours like honey through the shattered stained glass, warming the velvet moss that hums with forgotten alphabets.",
+          "members_assigned": [
+            "POSTURE-004",
+            "POSTURE-024",
+            "POSTURE-030",
+            "POSTURE-043",
+            "POSTURE-065",
+            "POSTURE-085"
+          ]
+        },
+        {
+          "label": "Elegiac Lament",
+          "behavior": "Slow-paced, sorrowful syntax defined by repetition, softened consonants, and a heavy backward-looking gaze. Ritualistically circles themes of loss, using past tense to create a dragging, memorial weight.",
+          "example": "Oh, we walked those beautiful streets when the sun was ours, but now the stones are cold, and every footstep echoes with loss.",
+          "members_assigned": [
+            "POSTURE-010",
+            "POSTURE-036",
+            "POSTURE-057",
+            "POSTURE-080"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-004",
+            "POSTURE-024"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-004",
+            "POSTURE-030"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-004",
+            "POSTURE-065"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-004",
+            "POSTURE-085"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-010",
+            "POSTURE-036"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-010",
+            "POSTURE-043"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-010",
+            "POSTURE-057"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-010",
+            "POSTURE-080"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-024",
+            "POSTURE-030"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-024",
+            "POSTURE-065"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-024",
+            "POSTURE-085"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-030",
+            "POSTURE-065"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-030",
+            "POSTURE-085"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-036",
+            "POSTURE-043"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-036",
+            "POSTURE-057"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-036",
+            "POSTURE-080"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-043",
+            "POSTURE-057"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-057",
+            "POSTURE-080"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-065",
+            "POSTURE-085"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-004",
+            "POSTURE-043"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-024",
+            "POSTURE-043"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-043",
+            "POSTURE-065"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-043",
+            "POSTURE-080"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-043",
+            "POSTURE-085"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-004",
+          "POSTURE-024",
+          "POSTURE-030",
+          "POSTURE-065",
+          "POSTURE-085"
+        ],
+        [
+          "POSTURE-010",
+          "POSTURE-036",
+          "POSTURE-043",
+          "POSTURE-057",
+          "POSTURE-080"
+        ]
+      ]
+    },
+    {
+      "postures": [
+        "POSTURE-005",
+        "POSTURE-009",
+        "POSTURE-017",
+        "POSTURE-026",
+        "POSTURE-051",
+        "POSTURE-058",
+        "POSTURE-070"
+      ],
+      "size": 7,
+      "agreement_strength": 4.14,
+      "posture_origins": {
+        "POSTURE-005": "grok",
+        "POSTURE-009": "grok",
+        "POSTURE-017": "grok",
+        "POSTURE-026": "gpt",
+        "POSTURE-051": "gemini",
+        "POSTURE-058": "deepseek",
+        "POSTURE-070": "deepseek"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Cynical Deflection",
+          "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, often conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, corporate euphemism, or mock-epic inflation, the structural move is always deflection \u2014 the voice refuses earnestness and substitutes detachment, knowingness, or grit.",
+          "example": "Sure, the whole thing collapsed. Real shame. Anyway the committee already pivoted to phase two. Drinks at nine.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Absurd Illogic",
+          "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension \u2014 the voice pairs things that should not be paired. Grammar may be intact while meaning derails. Whether playful, dreamlike, whimsical, or unsettling, the structural move is radical adjacency without rational connection. Register shifts unpredictably. The reader cannot anticipate what comes next because the voice has abandoned causality as an organizing principle.",
+          "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+          "members_assigned": [
+            "POSTURE-009"
+          ]
+        },
+        {
+          "label": "Vernacular Bite",
+          "behavior": "Modern colloquial voice: slang, contractions, punchy lines, sardonic asides, streetwise humor, and hardboiled grit. Even when epic or naive, the diction stays conversational and worldly.",
+          "example": "New plan: don't trust the fancy wine. It's a scam. I've seen doors like this before. They open, you pay. Cheers, kid.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Paradox Maxim",
+          "behavior": "Gnomic compression: paradox, antithesis, negation, and mirrored clauses. Typically ends on a turn that reframes the first half. Minimal imagery; meaning lives in structural reversal.",
+          "example": "The key that fits is wrong; the right key fits nothing. Not-knowing opens more doors than facts ever will.",
+          "members_assigned": [
+            "POSTURE-058"
+          ]
+        },
+        {
+          "label": "Witty Sardonic",
+          "behavior": "Clipped, ironic or colloquial language with witty twists, puns, understatements or mocking observations delivered with conversational edge or humor.",
+          "example": "New wine? The exquisite corpse is already three sheets to the slop with those extra fingers. Cheers to bad decisions, bottoms up or down.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Witty Cynicism",
+          "behavior": "Ironic, playful, or cynical tone; concise or conversational syntax; often uses rhetorical questions, understatement, or unexpected twists; modern diction.",
+          "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058",
+            "POSTURE-070"
+          ]
+        },
+        {
+          "label": "Cynical Vernacular",
+          "behavior": "Relies on colloquialisms, sharp irony, and punchy syntax. Projects a detached, jaded, or darkly playful attitude through rhetorical asides, streetwise metaphors, and a distinctly conversational rhythm.",
+          "example": "Yeah, the apocalypse is great and all, but my rent is still due. Keep your shiny prophecies, pal, I just need a light for this.",
+          "members_assigned": [
+            "POSTURE-005",
+            "POSTURE-009",
+            "POSTURE-017",
+            "POSTURE-026",
+            "POSTURE-051",
+            "POSTURE-058"
+          ]
+        },
+        {
+          "label": "Grand Prophecy",
+          "behavior": "Elevated, highly structured phrasing deployed to deliver sweeping declarations, warnings, or ritualistic repetition. Uses absolute certainty, future or timeless tense, and rhythmic cadence to project unquestionable authority from above.",
+          "example": "Behold, the final tide shall rise to drown the brass temples, and only those who drank the dark water shall remain untouched.",
+          "members_assigned": [
+            "POSTURE-070"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-009"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-017"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-026"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-051"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-058"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-005",
+            "POSTURE-070"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-009",
+            "POSTURE-017"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-009",
+            "POSTURE-026"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-009",
+            "POSTURE-051"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-017",
+            "POSTURE-026"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-017",
+            "POSTURE-051"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-017",
+            "POSTURE-058"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-017",
+            "POSTURE-070"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-026",
+            "POSTURE-051"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-026",
+            "POSTURE-058"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-026",
+            "POSTURE-070"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-051",
+            "POSTURE-058"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-051",
+            "POSTURE-070"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-009",
+            "POSTURE-058"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-009",
+            "POSTURE-070"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-058",
+            "POSTURE-070"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek"
+          ]
+        }
+      ],
+      "potential_splits": null
+    },
+    {
+      "postures": [
+        "POSTURE-007",
+        "POSTURE-031",
+        "POSTURE-066"
+      ],
+      "size": 3,
+      "agreement_strength": 5.0,
+      "posture_origins": {
+        "POSTURE-007": "grok",
+        "POSTURE-031": "gpt",
+        "POSTURE-066": "deepseek"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Imagistic Lyric",
+          "behavior": "Image-first language: sensory detail, metaphor or precise observation, attention to texture/light/smell, and musical cadence. Can be flowing or sharply cut, but stays rooted in perception.",
+          "example": "Moonlight pools in the cup; jasmine and rust share the air. A beetle crosses wet bark, and the night keeps singing.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Minimal Compression",
+          "behavior": "Extremely compressed phrases; single words or short clauses; heavy implication through absence; slow, contemplative pacing; evokes serenity or melancholy.",
+          "example": "Cold wind. Empty chair. The last word unsaid. Breathe.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-007",
+            "POSTURE-031",
+            "POSTURE-066"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-007",
+            "POSTURE-031"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-007",
+            "POSTURE-066"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-031",
+            "POSTURE-066"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [],
+      "potential_splits": null
+    },
+    {
+      "postures": [
+        "POSTURE-011",
+        "POSTURE-044",
+        "POSTURE-062"
+      ],
+      "size": 3,
+      "agreement_strength": 4.33,
+      "posture_origins": {
+        "POSTURE-011": "grok",
+        "POSTURE-044": "gemini",
+        "POSTURE-062": "deepseek"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Commanding Directive",
+          "behavior": "Language exerts force. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, demanding answers, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm, but the structural move is always: language as directive pressure on a listener who must act or answer.",
+          "example": "Lock the north gate. Report any movement past the ridge. Do not answer if they ask your name. Go now.",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044"
+          ]
+        },
+        {
+          "label": "Paradoxical Turn",
+          "behavior": "Language turns on itself. Balanced clauses set up a reversal, contradiction, or pivot that reframes everything before it. Paradox, chiasmus, antithesis, dialectical 'but/yet,' or cryptic inversion carry the meaning. Sentences are often short, clean, and structurally mirrored. Whether gnomic aphorism, philosophical maxim, riddle, or dialectical complication, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. What you release returns, but never as itself.",
+          "members_assigned": [
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Relentless Questions",
+          "behavior": "Interrogative control: chains of questions that corner, probe, or philosophize. Tempo is driven by interrogation marks, not statements; the voice pressures the reader into answering.",
+          "example": "Who opened it? Why did you listen? What did it promise, exactly? And when it spoke your name, did you answer?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Probing Interrogatives",
+          "behavior": "Interrogative syntax, chains of questions or dialectical pivots that probe, accuse, or complicate ideas through inquiry and reversal.",
+          "example": "Why six fingers on the chosen hand? What if the wine remembers you first? Yet who chooses when the flood already knows the answer?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        },
+        {
+          "label": "Relentless Inquiry",
+          "behavior": "Chains of questions or interrogative syntax; probing, curious, or accusatory tone; medium-fast pacing; seeks answers or challenges.",
+          "example": "Why do the stars hide? Who built the walls? What do you know that you're not telling me?",
+          "members_assigned": [
+            "POSTURE-011",
+            "POSTURE-044",
+            "POSTURE-062"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-011",
+            "POSTURE-044"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-011",
+            "POSTURE-062"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-044",
+            "POSTURE-062"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [],
+      "potential_splits": null
+    },
+    {
+      "postures": [
+        "POSTURE-012",
+        "POSTURE-027",
+        "POSTURE-041",
+        "POSTURE-076",
+        "POSTURE-082",
+        "POSTURE-088"
+      ],
+      "size": 6,
+      "agreement_strength": 4.13,
+      "posture_origins": {
+        "POSTURE-012": "grok",
+        "POSTURE-027": "gpt",
+        "POSTURE-041": "gemini",
+        "POSTURE-076": "claude",
+        "POSTURE-082": "claude",
+        "POSTURE-088": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Accumulative Ritual",
+          "behavior": "Language builds through accumulation and repetition. Lists, parallel phrases, anaphora, comma-stacked nouns, or phonemic loops pile element upon element. Verbs are minimized or absent; structure is the meaning. Whether cataloging objects, chanting invocations, or degrading a word into pure sound, the voice accrues mass through iteration. Pacing is rhythmic and building. Register is incantatory, flat-inventorial, or trance-like. The whole exceeds any single item.",
+          "example": "Salt and iron and the dog's tooth and the river stone and the letter folded twice and the name and the name and the name.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076"
+          ]
+        },
+        {
+          "label": "Clinical Detachment",
+          "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, or logical connectives replace metaphor and feeling. Whether writing lab reports, legal contracts, footnotes, spatial coordinates, or formal proofs, the voice maintains detached precision. Pacing is steady and measured. Register is analytical, forensic, institutional, or navigational. Meaning advances through qualification, notation, and the omission of affect.",
+          "example": "Specimen C (ref. 11-4b) shows lateral displacement of 3.2mm; cf. prior notes on ambient humidity. Revise threshold.",
+          "members_assigned": [
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Accumulative Catalogs",
+          "behavior": "Rhythmic stacking of nouns, descriptors or measured items in parallel lists or comma chains to build texture or data without strong verbs.",
+          "example": "New wine, shattered glass, six fingers, laughing cadaver, flooded veins, salt ring, three lost names, 7.3 units of dread, one cut.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082"
+          ]
+        },
+        {
+          "label": "Explosive Intensity",
+          "behavior": "High-energy, hyperbolic, aggressive or urgent language with exclamations, bombast, rapid pacing or ritualistic force to overwhelm or command attention.",
+          "example": "DRINK THE MIGHTY NEW WINE NOW OR CHOKE ON SIX-FINGERED DOOM! The flood rises - BURN THE MAPS! ATTN: THIS IS THE CUT OR PERISH!",
+          "members_assigned": [
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Accumulative Inventory",
+          "behavior": "Accumulative lists of nouns or noun phrases; minimal verbs; flat, objective register; creates texture through enumeration.",
+          "example": "Three rusted keys, a photograph of strangers, broken glass, the scent of ozone, a child's shoe, silence.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        },
+        {
+          "label": "Static Accumulation",
+          "behavior": "Builds meaning through the rhythmic stacking of nouns, quantities, and spatial descriptors while minimizing or eliminating verbs. Functions as a sequence of discrete items or data points presented without narrative momentum.",
+          "example": "Seven rusted nails. A spool of copper wire. Three drops of dried ink on a torn ledger. The bitter scent of ozone and old dust.",
+          "members_assigned": [
+            "POSTURE-012",
+            "POSTURE-027",
+            "POSTURE-041",
+            "POSTURE-076",
+            "POSTURE-082",
+            "POSTURE-088"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-012",
+            "POSTURE-027"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-012",
+            "POSTURE-041"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-012",
+            "POSTURE-076"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-012",
+            "POSTURE-082"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-027",
+            "POSTURE-041"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-027",
+            "POSTURE-076"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-027",
+            "POSTURE-082"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-041",
+            "POSTURE-076"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-041",
+            "POSTURE-082"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-076",
+            "POSTURE-082"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-082",
+            "POSTURE-088"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-012",
+            "POSTURE-088"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-027",
+            "POSTURE-088"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-041",
+            "POSTURE-088"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-076",
+            "POSTURE-088"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": null
+    },
+    {
+      "postures": [
+        "POSTURE-014",
+        "POSTURE-029",
+        "POSTURE-033",
+        "POSTURE-047",
+        "POSTURE-049",
+        "POSTURE-069",
+        "POSTURE-072",
+        "POSTURE-077",
+        "POSTURE-087"
+      ],
+      "size": 9,
+      "agreement_strength": 3.14,
+      "posture_origins": {
+        "POSTURE-014": "grok",
+        "POSTURE-029": "gpt",
+        "POSTURE-033": "gpt",
+        "POSTURE-047": "gemini",
+        "POSTURE-049": "gemini",
+        "POSTURE-069": "deepseek",
+        "POSTURE-072": "deepseek",
+        "POSTURE-077": "claude",
+        "POSTURE-087": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Intimate Address",
+          "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener \u2014 the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or gently commanding, the structural move is radical proximity. Register is tender, conspiratorial, vulnerable, or devotional. The unsaid carries as much as the spoken.",
+          "example": "You already know what I came to say. Close your hands. Let the rest go quiet. I will stay until the light shifts.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor.",
+          "members_assigned": [
+            "POSTURE-072"
+          ]
+        },
+        {
+          "label": "Intimate Whisper",
+          "behavior": "Close-range address: second-person intimacy or first-person confession. Elliptical clauses imply shared context. Sensuality, secrecy, and coercive bargains arrive softly, as if overheard.",
+          "example": "Come closer. I never said this out loud: I hid your name under my tongue. Trade me one truth, and I'll let you pass.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077"
+          ]
+        },
+        {
+          "label": "Ritual Address",
+          "behavior": "Invocation to an audience or unseen power. Uses anaphora, parallel clauses, collective cadence (we/you as congregation), supplication or exhortation, and hypnotic guided imperatives.",
+          "example": "O listener of silence, let us be spared. Let us be small. Breathe with us, breathe with us, until the door forgets.",
+          "members_assigned": [
+            "POSTURE-029",
+            "POSTURE-049",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Intimate Whispers",
+          "behavior": "Soft, intimate second-person or confessional address using gentle proximity, vulnerability, seduction or supplication to draw reader close.",
+          "example": "Lean closer, love. I kept the new wine warm under my tongue just for you. Let it slip between us like a secret promise in the dark.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-069",
+            "POSTURE-072",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-049"
+          ]
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss.",
+          "members_assigned": [
+            "POSTURE-014"
+          ]
+        },
+        {
+          "label": "Ritual Incantation",
+          "behavior": "Repetitive structures, anaphora, or incantatory rhythm; addresses unseen forces; supplication or lament; slow, measured pacing; communal or solitary devotion.",
+          "example": "We call the rain, we call the fire, we call the names that echo in the void. Hear us.",
+          "members_assigned": [
+            "POSTURE-029",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Commanding Urgency",
+          "behavior": "Direct commands, urgent imperatives, short punchy sentences; authoritative or demanding tone; minimal adornment; often uses second-person 'you'.",
+          "example": "Stop. Listen. The walls are breathing. Run now or be consumed. Obey the signal. Do not look back.",
+          "members_assigned": [
+            "POSTURE-049"
+          ]
+        },
+        {
+          "label": "Intimate Confessional",
+          "behavior": "Operates in extreme physical or emotional proximity, primarily using second-person address or soft supplication. Creates a private, whispered register that feels vulnerably exposed, deeply tender, or invasively seductive.",
+          "example": "Come closer. I kept the secret hidden under my tongue just for you, warm and waiting in the dark where they can't hear us now.",
+          "members_assigned": [
+            "POSTURE-014",
+            "POSTURE-029",
+            "POSTURE-033",
+            "POSTURE-047",
+            "POSTURE-049",
+            "POSTURE-069",
+            "POSTURE-077",
+            "POSTURE-087"
+          ]
+        },
+        {
+          "label": "Cynical Vernacular",
+          "behavior": "Relies on colloquialisms, sharp irony, and punchy syntax. Projects a detached, jaded, or darkly playful attitude through rhetorical asides, streetwise metaphors, and a distinctly conversational rhythm.",
+          "example": "Yeah, the apocalypse is great and all, but my rent is still due. Keep your shiny prophecies, pal, I just need a light for this.",
+          "members_assigned": [
+            "POSTURE-072"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-033"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-047"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-069"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-077"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-087"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-033",
+            "POSTURE-047"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-033",
+            "POSTURE-069"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-033",
+            "POSTURE-077"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-047",
+            "POSTURE-069"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-047",
+            "POSTURE-077"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-069",
+            "POSTURE-077"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-029"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-014",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-033"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-047"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-049"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-069"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-029",
+            "POSTURE-077"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-033",
+            "POSTURE-072"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-033",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-047",
+            "POSTURE-072"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-047",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-049",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-069",
+            "POSTURE-072"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-069",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-072",
+            "POSTURE-077"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-077",
+            "POSTURE-087"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-014",
+          "POSTURE-033",
+          "POSTURE-047",
+          "POSTURE-069",
+          "POSTURE-077"
+        ],
+        [
+          "POSTURE-029",
+          "POSTURE-087"
+        ],
+        [
+          "POSTURE-049"
+        ],
+        [
+          "POSTURE-072"
+        ]
+      ]
+    },
+    {
+      "postures": [
+        "POSTURE-015",
+        "POSTURE-034",
+        "POSTURE-050",
+        "POSTURE-060",
+        "POSTURE-071",
+        "POSTURE-081"
+      ],
+      "size": 6,
+      "agreement_strength": 3.4,
+      "posture_origins": {
+        "POSTURE-015": "grok",
+        "POSTURE-034": "gpt",
+        "POSTURE-050": "gemini",
+        "POSTURE-060": "deepseek",
+        "POSTURE-071": "deepseek",
+        "POSTURE-081": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Absurd Illogic",
+          "behavior": "Language refuses logic. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension \u2014 the voice pairs things that should not be paired. Grammar may be intact while meaning derails. Whether playful, dreamlike, whimsical, or unsettling, the structural move is radical adjacency without rational connection. Register shifts unpredictably. The reader cannot anticipate what comes next because the voice has abandoned causality as an organizing principle.",
+          "example": "The umbrella elected itself mayor and the fish agreed, mostly because Tuesday had been raining opinions again.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Vernacular Bite",
+          "behavior": "Modern colloquial voice: slang, contractions, punchy lines, sardonic asides, streetwise humor, and hardboiled grit. Even when epic or naive, the diction stays conversational and worldly.",
+          "example": "New plan: don't trust the fancy wine. It's a scam. I've seen doors like this before. They open, you pay. Cheers, kid.",
+          "members_assigned": [
+            "POSTURE-050"
+          ]
+        },
+        {
+          "label": "Surreal Absurd",
+          "behavior": "Illogical juxtapositions, dreamlike or absurd image collisions, negations or cryptic references defying normal causality or sense.",
+          "example": "The new wine tastes of Tuesday's insurance policy while the exquisite corpse debates moon taxes with six invisible fingers that vote no.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071"
+          ]
+        },
+        {
+          "label": "Manic Feverish",
+          "behavior": "Rapid run-on clauses, wild associative leaps, non-sequiturs or escalating momentum mixing profound, absurd and tender in chaotic flow.",
+          "example": "new wine exploding six fingers typing the cadaver's dreams and the bridge loved me once because capitalism is just bad poetry anyway the cut laughs",
+          "members_assigned": [
+            "POSTURE-050",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Witty Cynicism",
+          "behavior": "Ironic, playful, or cynical tone; concise or conversational syntax; often uses rhetorical questions, understatement, or unexpected twists; modern diction.",
+          "example": "Sure, the end is nigh. But first, let's discuss the catering. Who brought the stale apocalypse?",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-081"
+          ]
+        },
+        {
+          "label": "Manic Surrealism",
+          "behavior": "Run-on sentences or rapid clauses with wild associations; neologisms or surreal imagery; high-speed pacing; ecstatic or anxious register; language feels overwhelmed.",
+          "example": "neon butterflies in my veins the clock melts into laughter and the walls are singing my name backwards faster faster",
+          "members_assigned": [
+            "POSTURE-034",
+            "POSTURE-060",
+            "POSTURE-071"
+          ]
+        },
+        {
+          "label": "Fractured Disorientation",
+          "behavior": "Broken syntax with ellipses, dashes, abrupt cuts; disjointed pacing; emotional register of panic, disorientation, or haunting; language interrupts itself.",
+          "example": "The door... it opened... but no one... shadows... too late now... can't breathe... falling...",
+          "members_assigned": [
+            "POSTURE-050"
+          ]
+        },
+        {
+          "label": "Surreal Juxtaposition",
+          "behavior": "Grammatically intact but logically broken language that violently pairs unrelated domains. Fosters a disorienting, dreamlike, or absurd register by treating nonsensical leaps with a flat or playful matter-of-fact delivery.",
+          "example": "The math teacher wept because the geometric proofs turned into angry lobsters, demanding their voting rights in a butter storm.",
+          "members_assigned": [
+            "POSTURE-015",
+            "POSTURE-034",
+            "POSTURE-050",
+            "POSTURE-060",
+            "POSTURE-071",
+            "POSTURE-081"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-015",
+            "POSTURE-034"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-015",
+            "POSTURE-060"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-015",
+            "POSTURE-071"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-015",
+            "POSTURE-081"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-034",
+            "POSTURE-060"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-034",
+            "POSTURE-071"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-060",
+            "POSTURE-071"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-034",
+            "POSTURE-081"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-050",
+            "POSTURE-081"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-060",
+            "POSTURE-081"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-071",
+            "POSTURE-081"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-015",
+          "POSTURE-034",
+          "POSTURE-060",
+          "POSTURE-071",
+          "POSTURE-081"
+        ],
+        [
+          "POSTURE-050"
+        ]
+      ]
+    },
+    {
+      "postures": [
+        "POSTURE-016",
+        "POSTURE-023",
+        "POSTURE-025",
+        "POSTURE-028",
+        "POSTURE-037",
+        "POSTURE-038",
+        "POSTURE-053",
+        "POSTURE-064",
+        "POSTURE-079"
+      ],
+      "size": 9,
+      "agreement_strength": 4.06,
+      "posture_origins": {
+        "POSTURE-016": "grok",
+        "POSTURE-023": "gpt",
+        "POSTURE-025": "gpt",
+        "POSTURE-028": "gpt",
+        "POSTURE-037": "gpt",
+        "POSTURE-038": "gemini",
+        "POSTURE-053": "gemini",
+        "POSTURE-064": "deepseek",
+        "POSTURE-079": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Clinical Detachment",
+          "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, or logical connectives replace metaphor and feeling. Whether writing lab reports, legal contracts, footnotes, spatial coordinates, or formal proofs, the voice maintains detached precision. Pacing is steady and measured. Register is analytical, forensic, institutional, or navigational. Meaning advances through qualification, notation, and the omission of affect.",
+          "example": "Specimen C (ref. 11-4b) shows lateral displacement of 3.2mm; cf. prior notes on ambient humidity. Revise threshold.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Cynical Deflection",
+          "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, often conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, corporate euphemism, or mock-epic inflation, the structural move is always deflection \u2014 the voice refuses earnestness and substitutes detachment, knowingness, or grit.",
+          "example": "Sure, the whole thing collapsed. Real shame. Anyway the committee already pivoted to phase two. Drinks at nine.",
+          "members_assigned": [
+            "POSTURE-053"
+          ]
+        },
+        {
+          "label": "Scholarly Engine",
+          "behavior": "Reasoning made explicit: premises, hedges, parentheticals, citations, and structured pivots (yet/however). The fragment reads like analysis or proof rather than scene or spell.",
+          "example": "If (1) the door is a boundary object, and (2) debts cross boundaries, then entry implies obligation; yet refusal is also a form.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-028",
+            "POSTURE-037"
+          ]
+        },
+        {
+          "label": "Institutional Record",
+          "behavior": "Impersonal administrative/technical register. Uses timestamps, regulations, numbered steps, fields (Observation/Action), passive voice, measurements, lists, and compliance logic. Meaning advances by documentation and procedure, not emotion.",
+          "example": "LOG 03:07 | Reg 7.2: Door opened 3cm. Inventory: 1 key, 2 flags. Pulse 140. Action: seal, report.",
+          "members_assigned": [
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Clinical Detached",
+          "behavior": "Formal, precise, emotionless language using academic, clinical, logical or bureaucratic structures, jargon, passives and measurements.",
+          "example": "Observation: six-fingered absorption at 03:14. Subject exhibits vin nouveau syndrome. Recommendation: immediate archival seal per protocol 7.2.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        },
+        {
+          "label": "Imperative Directives",
+          "behavior": "Heavy use of imperatives, direct commands, procedural steps or authoritative instructions that compel immediate action without explanation.",
+          "example": "Seal the door now. Drink only from the sixth vein. Reject the whispering map. Cut what reaches back. Walk north where the river pretends mercy.",
+          "members_assigned": [
+            "POSTURE-023"
+          ]
+        },
+        {
+          "label": "Analytical Detachment",
+          "behavior": "Complex, formal sentences with precise diction; logical structure (if/then, parentheticals); detached, analytical tone; may include jargon or citations.",
+          "example": "The phenomenon (hereafter 'the event') correlates with elevated entropy in the subject's timeline, necessitating further observation.",
+          "members_assigned": [
+            "POSTURE-016",
+            "POSTURE-023",
+            "POSTURE-025",
+            "POSTURE-028",
+            "POSTURE-037",
+            "POSTURE-038",
+            "POSTURE-053",
+            "POSTURE-064",
+            "POSTURE-079"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-025"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-028"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-037"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-038"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-064"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-079"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-025"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-038"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-064"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-079"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-028"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-037"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-038"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-053"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-064"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-025",
+            "POSTURE-079"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-028",
+            "POSTURE-037"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-028",
+            "POSTURE-038"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-028",
+            "POSTURE-064"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-028",
+            "POSTURE-079"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-037",
+            "POSTURE-038"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-037",
+            "POSTURE-064"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-037",
+            "POSTURE-079"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-038",
+            "POSTURE-053"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-038",
+            "POSTURE-064"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-038",
+            "POSTURE-079"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-053",
+            "POSTURE-064"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-053",
+            "POSTURE-079"
+          ],
+          "score": 4,
+          "models": [
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-064",
+            "POSTURE-079"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-023"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-016",
+            "POSTURE-053"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-028"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-037"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-023",
+            "POSTURE-053"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-028",
+            "POSTURE-053"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-037",
+            "POSTURE-053"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": null
+    },
+    {
+      "postures": [
+        "POSTURE-018",
+        "POSTURE-021",
+        "POSTURE-045",
+        "POSTURE-056",
+        "POSTURE-068",
+        "POSTURE-073",
+        "POSTURE-086",
+        "POSTURE-090"
+      ],
+      "size": 8,
+      "agreement_strength": 2.71,
+      "posture_origins": {
+        "POSTURE-018": "grok",
+        "POSTURE-021": "gpt",
+        "POSTURE-045": "gemini",
+        "POSTURE-056": "deepseek",
+        "POSTURE-068": "deepseek",
+        "POSTURE-073": "deepseek",
+        "POSTURE-086": "claude",
+        "POSTURE-090": "claude"
+      },
+      "contributing_phase2_models": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "grok"
+      ],
+      "model_cluster_views": [
+        {
+          "label": "Paradoxical Turn",
+          "behavior": "Language turns on itself. Balanced clauses set up a reversal, contradiction, or pivot that reframes everything before it. Paradox, chiasmus, antithesis, dialectical 'but/yet,' or cryptic inversion carry the meaning. Sentences are often short, clean, and structurally mirrored. Whether gnomic aphorism, philosophical maxim, riddle, or dialectical complication, the voice stakes everything on the structural turn. Register is intellectual, serene, or playfully serious.",
+          "example": "What you keep by holding tighter is exactly what escapes. What you release returns, but never as itself.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-068",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was.",
+          "members_assigned": [
+            "POSTURE-045"
+          ]
+        },
+        {
+          "label": "Paradox Maxim",
+          "behavior": "Gnomic compression: paradox, antithesis, negation, and mirrored clauses. Typically ends on a turn that reframes the first half. Minimal imagery; meaning lives in structural reversal.",
+          "example": "The key that fits is wrong; the right key fits nothing. Not-knowing opens more doors than facts ever will.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches.",
+          "members_assigned": [
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Scholarly Engine",
+          "behavior": "Reasoning made explicit: premises, hedges, parentheticals, citations, and structured pivots (yet/however). The fragment reads like analysis or proof rather than scene or spell.",
+          "example": "If (1) the door is a boundary object, and (2) debts cross boundaries, then entry implies obligation; yet refusal is also a form.",
+          "members_assigned": [
+            "POSTURE-086"
+          ]
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Surreal Absurd",
+          "behavior": "Illogical juxtapositions, dreamlike or absurd image collisions, negations or cryptic references defying normal causality or sense.",
+          "example": "The new wine tastes of Tuesday's insurance policy while the exquisite corpse debates moon taxes with six invisible fingers that vote no.",
+          "members_assigned": [
+            "POSTURE-045",
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Probing Interrogatives",
+          "behavior": "Interrogative syntax, chains of questions or dialectical pivots that probe, accuse, or complicate ideas through inquiry and reversal.",
+          "example": "Why six fingers on the chosen hand? What if the wine remembers you first? Yet who chooses when the flood already knows the answer?",
+          "members_assigned": [
+            "POSTURE-086"
+          ]
+        },
+        {
+          "label": "Paradoxical Enigma",
+          "behavior": "Enigmatic, self-contradictory statements; balanced syntax with twists; often uses chiasmus or paradox; calm or playful-serious tone; invites reflection.",
+          "example": "The door that opens only when you stop knocking. The silence that speaks louder than any voice.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-045",
+            "POSTURE-056",
+            "POSTURE-068",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        },
+        {
+          "label": "Minimal Compression",
+          "behavior": "Extremely compressed phrases; single words or short clauses; heavy implication through absence; slow, contemplative pacing; evokes serenity or melancholy.",
+          "example": "Cold wind. Empty chair. The last word unsaid. Breathe.",
+          "members_assigned": [
+            "POSTURE-021",
+            "POSTURE-073"
+          ]
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape.",
+          "members_assigned": [
+            "POSTURE-018",
+            "POSTURE-045",
+            "POSTURE-068"
+          ]
+        },
+        {
+          "label": "Paradoxical Maxim",
+          "behavior": "Deploys highly structured, balanced clauses that turn on chiasmus, antithesis, or conceptual pivots. Aims for dense, logical neatness that encapsulates a profound, often contradictory truth in a single contained thought.",
+          "example": "The only cage that truly holds the bird is the open sky, for freedom without boundary is merely an exile with no name.",
+          "members_assigned": [
+            "POSTURE-021",
+            "POSTURE-056",
+            "POSTURE-073",
+            "POSTURE-086",
+            "POSTURE-090"
+          ]
+        }
+      ],
+      "strong_pairs": [
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-056"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-090"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-021",
+            "POSTURE-056"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-021",
+            "POSTURE-073"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-021",
+            "POSTURE-090"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-056",
+            "POSTURE-073"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-056",
+            "POSTURE-090"
+          ],
+          "score": 5,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-073",
+            "POSTURE-090"
+          ],
+          "score": 4,
+          "models": [
+            "claude",
+            "gpt",
+            "grok",
+            "gemini"
+          ]
+        }
+      ],
+      "soft_pairs": [
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-021"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-045"
+          ],
+          "score": 3,
+          "models": [
+            "gpt",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-068"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-018",
+            "POSTURE-073"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "gpt",
+            "grok"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-045",
+            "POSTURE-068"
+          ],
+          "score": 3,
+          "models": [
+            "grok",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-056",
+            "POSTURE-086"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        },
+        {
+          "postures": [
+            "POSTURE-086",
+            "POSTURE-090"
+          ],
+          "score": 3,
+          "models": [
+            "claude",
+            "deepseek",
+            "gemini"
+          ]
+        }
+      ],
+      "potential_splits": [
+        [
+          "POSTURE-018",
+          "POSTURE-021",
+          "POSTURE-056",
+          "POSTURE-073",
+          "POSTURE-090"
+        ],
+        [
+          "POSTURE-045"
+        ],
+        [
+          "POSTURE-068"
+        ],
+        [
+          "POSTURE-086"
+        ]
+      ]
+    }
+  ],
+  "disputed_singletons": [
+    {
+      "posture": "POSTURE-061",
+      "origin_model": "deepseek",
+      "best_link_score": 2,
+      "best_link_partner": "POSTURE-002",
+      "model_cluster_views": [
+        {
+          "label": "Fragmented Rupture",
+          "behavior": "Language breaks itself open. Syntax is interrupted by dashes, ellipses, hard stops, or mid-clause abandonment. Subjects go missing; predicates trail off. Momentum comes from what is torn away rather than what is completed. The fragment implies a larger utterance \u2014 shattered, overheard, or cut short. Register ranges from haunted to volatile, but the structural move is always incompletion as meaning.",
+          "example": "She turned \u2014 the door \u2014 I think it was Tuesday when the. No. Start again. The glass was already on the floor."
+        },
+        {
+          "label": "Surreal Glitch",
+          "behavior": "Dislocated speech: dream adjacency, non sequiturs, wild association, and narrative without causal glue. Syntax may fracture (ellipses, false starts), loop (stutter/static), or run on (fever momentum). Often clue-like or cipherish.",
+          "example": "Wine... Tuesday-shaped. Door door door. A shrimp priest files my teeth. I almost remember my name and then it glitches."
+        },
+        {
+          "label": "Lyrical Poetic",
+          "behavior": "Rhythmic, flowing syntax rich in sensory metaphors, alliteration, emotional resonance and imagery evoking rapture, sorrow or attentive presence.",
+          "example": "Velvet rot blooms soft across forgotten veins while moonlight weeps silver tears upon the exquisite corpse's silent six-fingered hand in the new wine's embrace."
+        },
+        {
+          "label": "Lyrical Flow",
+          "behavior": "Flowing, rhythmic syntax with sensory imagery and emotional resonance; often uses alliteration, assonance; medium to long clauses; evokes beauty, sorrow, or rapture.",
+          "example": "The silver rain falls like forgotten tears on the bruised petals of dusk, and the wind sings a lullaby of loss."
+        },
+        {
+          "label": "Enigmatic Minimalism",
+          "behavior": "Extremely compressed phrasing that relies on absence, negative space, and evocative juxtaposition. Delivers quiet, cryptic images or statements that force the reader to fill in the missing logical or narrative tissue.",
+          "example": "The mirror holds no face. Only the quiet dust settling on glass. A door left open to the wind. Nothing remembers the shape."
+        }
+      ]
+    },
+    {
+      "posture": "POSTURE-084",
+      "origin_model": "claude",
+      "best_link_score": 2,
+      "best_link_partner": "POSTURE-007",
+      "model_cluster_views": [
+        {
+          "label": "Compressed Stillness",
+          "behavior": "Language achieves meaning through maximum deletion. Phrases are short or single words; syntax is stripped to its load-bearing minimum. Silence between units does as much work as the words. Whether evoking through image-juxtaposition, monumental brevity, or systematic negation of what exists, the voice trusts the gap. Pacing is very slow. Register is contemplative, serene, or monumental. Every word earns its place by what it allows to remain unsaid.",
+          "example": "Salt rim. A bell, once. No wind. No answer. Here is where the name was."
+        },
+        {
+          "label": "Elegiac Drift",
+          "behavior": "Ritualized mourning: slow breath, repetition/anaphora, past-tense remembrance, and beauty tinged with decay. The fragment records loss with controlled gravity and memorial finality.",
+          "example": "Gone the hands that knew the road. Gone the light at four. We used to say your name like bread; now it crumbles."
+        },
+        {
+          "label": "Gnomic Minimalism",
+          "behavior": "Extremely compressed, spare phrases or balanced statements laden with implication, paradox or crisp imagistic turns that suggest volumes in few words.",
+          "example": "Six fingers grasp the unseen key. The wine drinks the drinker. Stillness moves faster than flight. The exquisite corpse already chose the cut."
+        },
+        {
+          "label": "Prophetic Declamation",
+          "behavior": "Formal, declarative syntax with future tense or timeless pronouncements; solemn, awe-inspiring tone; often uses archaic or grand diction; slow, deliberate pacing.",
+          "example": "When the last bell tolls, the forgotten shall rise and name the stars anew. Behold, the covenant is sealed in blood."
+        },
+        {
+          "label": "Elegiac Lament",
+          "behavior": "Slow-paced, sorrowful syntax defined by repetition, softened consonants, and a heavy backward-looking gaze. Ritualistically circles themes of loss, using past tense to create a dragging, memorial weight.",
+          "example": "Oh, we walked those beautiful streets when the sun was ours, but now the stones are cold, and every footstep echoes with loss."
+        }
+      ]
+    }
+  ]
+}
