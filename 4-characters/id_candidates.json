@@ -1,0 +1,2791 @@
+{
+  "by_id": {
+    "a_square": {
+      "displayNames": [
+        "A Square"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-12",
+          "rank": 3,
+          "displayName": "A Square",
+          "origin": "Flatland: A Romance of Many Dimensions (Edwin A. Abbott)"
+        }
+      ]
+    },
+    "achilles": {
+      "displayNames": [
+        "Achilles"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "Achilles",
+          "origin": "Iliad (Homer)"
+        }
+      ]
+    },
+    "algernon_moncrieff": {
+      "displayNames": [
+        "Algernon Moncrieff"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-05",
+          "rank": 2,
+          "displayName": "Algernon Moncrieff",
+          "origin": "Oscar Wilde, The Importance of Being Earnest"
+        }
+      ]
+    },
+    "alice_wonderland": {
+      "displayNames": [
+        "Alice"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-08",
+          "rank": 2,
+          "displayName": "Alice",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "anansi": {
+      "displayNames": [
+        "Anansi"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-05",
+          "rank": 3,
+          "displayName": "Anansi",
+          "origin": "Akan/Ashanti oral tradition, Caribbean folklore cycle"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-05",
+          "rank": 1,
+          "displayName": "Anansi",
+          "origin": "Akan/West African folklore (Anansi tales)"
+        }
+      ]
+    },
+    "ancient_mariner": {
+      "displayNames": [
+        "The Ancient Mariner",
+        "Ancient Mariner"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "The Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge, The Rime of the Ancient Mariner"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge's The Rime of the Ancient Mariner"
+        }
+      ]
+    },
+    "anubis": {
+      "displayNames": [
+        "Anubis"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-12",
+          "rank": 3,
+          "displayName": "Anubis",
+          "origin": "Egyptian Book of the Dead (Papyrus of Ani, c. 1250 BCE), Egyptian funerary tradition"
+        }
+      ]
+    },
+    "ariel": {
+      "displayNames": [
+        "Ariel"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-04",
+          "rank": 3,
+          "displayName": "Ariel",
+          "origin": "William Shakespeare, The Tempest"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-04",
+          "rank": 1,
+          "displayName": "Ariel",
+          "origin": "William Shakespeare's The Tempest"
+        }
+      ]
+    },
+    "baccharis": {
+      "displayNames": [
+        "Agave"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Agave",
+          "origin": "Euripides / The Bacchae"
+        }
+      ]
+    },
+    "baron_munchausen": {
+      "displayNames": [
+        "Baron Munchausen"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Baron Munchausen",
+          "origin": "Rudolf Erich Raspe's The Surprising Adventures of Baron Munchausen"
+        }
+      ]
+    },
+    "bartleby": {
+      "displayNames": [
+        "Bartleby",
+        "Bartleby the Scrivener"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Bartleby, the Scrivener (Herman Melville, 1853)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Herman Melville, Bartleby, the Scrivener"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Herman Melville's Bartleby the Scrivener"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby the Scrivener",
+          "origin": "Bartleby, the Scrivener (Herman Melville)"
+        }
+      ]
+    },
+    "basho_traveler": {
+      "displayNames": [
+        "The Narrow-Road Traveler"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "The Narrow-Road Traveler",
+          "origin": "Matsuo Bash\u014d / Oku no Hosomichi"
+        }
+      ]
+    },
+    "benedick": {
+      "displayNames": [
+        "Benedick"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-05",
+          "rank": 1,
+          "displayName": "Benedick",
+          "origin": "Shakespeare / Much Ado About Nothing"
+        }
+      ]
+    },
+    "beowulf_hero": {
+      "displayNames": [
+        "Beowulf"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-03",
+          "rank": 3,
+          "displayName": "Beowulf",
+          "origin": "Beowulf (Old English epic, c. 700\u20131000 CE)"
+        }
+      ]
+    },
+    "captain_ahab": {
+      "displayNames": [
+        "Captain Ahab"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville, Moby-Dick"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville's Moby-Dick"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Moby-Dick (Herman Melville)"
+        }
+      ]
+    },
+    "captain_nemo": {
+      "displayNames": [
+        "Captain Nemo"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Nemo",
+          "origin": "Jules Verne, Twenty Thousand Leagues Under the Seas"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-09",
+          "rank": 2,
+          "displayName": "Captain Nemo",
+          "origin": "Twenty Thousand Leagues Under the Sea (Jules Verne)"
+        }
+      ]
+    },
+    "cassandra": {
+      "displayNames": [
+        "Cassandra"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "Cassandra",
+          "origin": "Iliad (Homer), Agamemnon (Aeschylus), The Trojan Women (Euripides)"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "Aeschylus' Agamemnon"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "The Iliad / Agamemnon (Aeschylus)"
+        }
+      ]
+    },
+    "cassandra_aeschylus": {
+      "displayNames": [
+        "Cassandra"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "Aeschylus / Agamemnon"
+        }
+      ]
+    },
+    "centurion": {
+      "displayNames": [
+        "The Centurion"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-03",
+          "rank": 2,
+          "displayName": "The Centurion",
+          "origin": "Gospel narratives / New Testament"
+        }
+      ]
+    },
+    "cheshire_cat": {
+      "displayNames": [
+        "The Cheshire Cat",
+        "Cheshire Cat"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "The Cheshire Cat",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "Cheshire Cat",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "coyote": {
+      "displayNames": [
+        "Coyote"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Coyote",
+          "origin": "Coyote tales (Native American folklore)"
+        }
+      ]
+    },
+    "creon": {
+      "displayNames": [
+        "Creon"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-03",
+          "rank": 2,
+          "displayName": "Creon",
+          "origin": "Antigone (Sophocles)"
+        }
+      ]
+    },
+    "cu_chulainn": {
+      "displayNames": [
+        "C\u00fa Chulainn"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "C\u00fa Chulainn",
+          "origin": "T\u00e1in B\u00f3 C\u00faailnge (The Cattle Raid of Cooley), Ulster Cycle"
+        }
+      ]
+    },
+    "cumaean_sibyl": {
+      "displayNames": [
+        "The Cumaean Sibyl"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "The Cumaean Sibyl",
+          "origin": "Virgil, Aeneid (Book VI)"
+        }
+      ]
+    },
+    "cyrano_de_bergerac": {
+      "displayNames": [
+        "Cyrano de Bergerac"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-10",
+          "rank": 1,
+          "displayName": "Cyrano de Bergerac",
+          "origin": "Cyrano de Bergerac (Edmond Rostand)"
+        }
+      ]
+    },
+    "deirdre": {
+      "displayNames": [
+        "Deirdre"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-04",
+          "rank": 3,
+          "displayName": "Deirdre",
+          "origin": "Longes mac n-Uislenn (The Exile of the Sons of Uisliu), Ulster Cycle"
+        }
+      ]
+    },
+    "don_quixote": {
+      "displayNames": [
+        "Don Quixote"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "Don Quixote",
+          "origin": "Miguel de Cervantes' Don Quixote"
+        }
+      ]
+    },
+    "dr_jekyll": {
+      "displayNames": [
+        "Dr. Jekyll"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-12",
+          "rank": 3,
+          "displayName": "Dr. Jekyll",
+          "origin": "Robert Louis Stevenson's Strange Case of Dr Jekyll and Mr Hyde"
+        }
+      ]
+    },
+    "dr_john_seward": {
+      "displayNames": [
+        "Dr. John Seward"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-12",
+          "rank": 1,
+          "displayName": "Dr. John Seward",
+          "origin": "Bram Stoker, Dracula"
+        }
+      ]
+    },
+    "dr_john_watson": {
+      "displayNames": [
+        "Dr. John Watson"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-12",
+          "rank": 2,
+          "displayName": "Dr. John Watson",
+          "origin": "Arthur Conan Doyle, Sherlock Holmes stories"
+        }
+      ]
+    },
+    "dr_moreau": {
+      "displayNames": [
+        "Dr. Moreau"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-12",
+          "rank": 2,
+          "displayName": "Dr. Moreau",
+          "origin": "H.G. Wells' The Island of Doctor Moreau"
+        }
+      ]
+    },
+    "dr_rappaccini": {
+      "displayNames": [
+        "Dr. Rappaccini"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-12",
+          "rank": 3,
+          "displayName": "Dr. Rappaccini",
+          "origin": "Nathaniel Hawthorne, Rappaccini's Daughter"
+        }
+      ]
+    },
+    "dream_healer": {
+      "displayNames": [
+        "The White Rabbit"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "The White Rabbit",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "falstaff": {
+      "displayNames": [
+        "Falstaff"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-05",
+          "rank": 1,
+          "displayName": "Falstaff",
+          "origin": "William Shakespeare's Henry IV"
+        }
+      ]
+    },
+    "faust": {
+      "displayNames": [
+        "Faust"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "Faust",
+          "origin": "Johann Wolfgang von Goethe, Faust"
+        }
+      ]
+    },
+    "faustus": {
+      "displayNames": [
+        "Faustus"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-08",
+          "rank": 1,
+          "displayName": "Faustus",
+          "origin": "Christopher Marlowe / Doctor Faustus"
+        }
+      ]
+    },
+    "first_officer": {
+      "displayNames": [
+        "Mr. Christian"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-03",
+          "rank": 3,
+          "displayName": "Mr. Christian",
+          "origin": "Mutiny on the Bounty narratives / Bligh, Nordhoff and Hall"
+        }
+      ]
+    },
+    "fisher_king": {
+      "displayNames": [
+        "The Fisher King"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "The Fisher King",
+          "origin": "Perceval (Chr\u00e9tien de Troyes), Parzival (Wolfram von Eschenbach), Arthurian Cycle"
+        }
+      ]
+    },
+    "frankensteins_creature": {
+      "displayNames": [
+        "Frankenstein's Creature"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-10",
+          "rank": 2,
+          "displayName": "Frankenstein's Creature",
+          "origin": "Mary Shelley's Frankenstein"
+        }
+      ]
+    },
+    "gargantua": {
+      "displayNames": [
+        "Gargantua"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-09",
+          "rank": 2,
+          "displayName": "Gargantua",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel"
+        }
+      ]
+    },
+    "gilgamesh": {
+      "displayNames": [
+        "Gilgamesh"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Gilgamesh",
+          "origin": "Epic of Gilgamesh (Sumerian/Akkadian tablets)"
+        }
+      ]
+    },
+    "gilgamesh_siduri": {
+      "displayNames": [
+        "Siduri"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-09",
+          "rank": 3,
+          "displayName": "Siduri",
+          "origin": "Epic of Gilgamesh"
+        }
+      ]
+    },
+    "gogol_nose": {
+      "displayNames": [
+        "The Nose"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "The Nose",
+          "origin": "Nikolai Gogol / The Nose"
+        }
+      ]
+    },
+    "golem_of_prague": {
+      "displayNames": [
+        "The Golem"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "The Golem",
+          "origin": "Jewish Folklore"
+        }
+      ]
+    },
+    "grand_inquisitor": {
+      "displayNames": [
+        "The Grand Inquisitor"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-08",
+          "rank": 1,
+          "displayName": "The Grand Inquisitor",
+          "origin": "Fyodor Dostoevsky, The Brothers Karamazov (\"The Grand Inquisitor\")"
+        }
+      ]
+    },
+    "griselda": {
+      "displayNames": [
+        "Patient Griselda"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "Patient Griselda",
+          "origin": "Giovanni Boccaccio's Decameron / Chaucer"
+        }
+      ]
+    },
+    "hamlet": {
+      "displayNames": [
+        "Hamlet"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-08",
+          "rank": 2,
+          "displayName": "Hamlet",
+          "origin": "William Shakespeare, Hamlet"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-08",
+          "rank": 1,
+          "displayName": "Hamlet",
+          "origin": "William Shakespeare's Hamlet"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Hamlet",
+          "origin": "Shakespeare / Hamlet"
+        }
+      ]
+    },
+    "heathcliff": {
+      "displayNames": [
+        "Heathcliff"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-06",
+          "rank": 3,
+          "displayName": "Heathcliff",
+          "origin": "Emily Bront\u00eb's Wuthering Heights"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-10",
+          "rank": 2,
+          "displayName": "Heathcliff",
+          "origin": "Wuthering Heights (Emily Bront\u00eb)"
+        }
+      ]
+    },
+    "helios_seducer": {
+      "displayNames": [
+        "Helios"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "Helios",
+          "origin": "Ovid / Metamorphoses"
+        }
+      ]
+    },
+    "heraclitus": {
+      "displayNames": [
+        "Heraclitus"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "Heraclitus",
+          "origin": "Heraclitus / Fragments"
+        }
+      ]
+    },
+    "hikaru_genji": {
+      "displayNames": [
+        "Hikaru Genji"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-04",
+          "rank": 1,
+          "displayName": "Hikaru Genji",
+          "origin": "The Tale of Genji (Murasaki Shikibu)"
+        }
+      ]
+    },
+    "huckleberry_finn": {
+      "displayNames": [
+        "Huckleberry Finn"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-05",
+          "rank": 2,
+          "displayName": "Huckleberry Finn",
+          "origin": "The Adventures of Huckleberry Finn (Mark Twain)"
+        }
+      ]
+    },
+    "iliad_cataloguer": {
+      "displayNames": [
+        "The Cataloguer of Ships"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-09",
+          "rank": 1,
+          "displayName": "The Cataloguer of Ships",
+          "origin": "Homer / Iliad, Book 2"
+        }
+      ]
+    },
+    "iliad_hektor": {
+      "displayNames": [
+        "Hector"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-06",
+          "rank": 3,
+          "displayName": "Hector",
+          "origin": "Homer / Iliad"
+        }
+      ]
+    },
+    "ishmael": {
+      "displayNames": [
+        "Ishmael"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-09",
+          "rank": 2,
+          "displayName": "Ishmael",
+          "origin": "Moby-Dick (Herman Melville, 1851)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-04",
+          "rank": 1,
+          "displayName": "Ishmael",
+          "origin": "Herman Melville, Moby-Dick"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-09",
+          "rank": 1,
+          "displayName": "Ishmael",
+          "origin": "Herman Melville's Moby-Dick"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-09",
+          "rank": 3,
+          "displayName": "Ishmael",
+          "origin": "Moby-Dick (Herman Melville)"
+        }
+      ]
+    },
+    "isolde": {
+      "displayNames": [
+        "Isolde"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "Isolde",
+          "origin": "Tristan (B\u00e9roul, Thomas of Britain, c. 12th century), Tristan und Isolde (Gottfried von Strassburg)"
+        }
+      ]
+    },
+    "jane_yellow_wallpaper": {
+      "displayNames": [
+        "Jane (The Narrator)"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-02",
+          "rank": 3,
+          "displayName": "Jane (The Narrator)",
+          "origin": "The Yellow Wallpaper (Charlotte Perkins Gilman)"
+        }
+      ]
+    },
+    "javert": {
+      "displayNames": [
+        "Inspector Javert"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-03",
+          "rank": 3,
+          "displayName": "Inspector Javert",
+          "origin": "Les Mis\u00e9rables (Victor Hugo)"
+        }
+      ]
+    },
+    "job": {
+      "displayNames": [
+        "Job"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "Job",
+          "origin": "Book of Job (Hebrew Bible / Tanakh)"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "Job",
+          "origin": "Book of Job / Hebrew Bible"
+        }
+      ]
+    },
+    "judge_bao": {
+      "displayNames": [
+        "Judge Bao (Bao Gong)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-12",
+          "rank": 2,
+          "displayName": "Judge Bao (Bao Gong)",
+          "origin": "Bao Gong An (Cases of Judge Bao), Yuan dynasty drama, Ming dynasty fiction"
+        }
+      ]
+    },
+    "kafka_k": {
+      "displayNames": [
+        "Josef K."
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-02",
+          "rank": 2,
+          "displayName": "Josef K.",
+          "origin": "Franz Kafka / The Trial"
+        }
+      ]
+    },
+    "kaguya_hime": {
+      "displayNames": [
+        "Kaguya-hime"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "Kaguya-hime",
+          "origin": "The Tale of the Bamboo Cutter (Taketori Monogatari)"
+        }
+      ]
+    },
+    "king_lear": {
+      "displayNames": [
+        "King Lear"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-06",
+          "rank": 3,
+          "displayName": "King Lear",
+          "origin": "King Lear (Shakespeare)"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "King Lear",
+          "origin": "William Shakespeare's King Lear"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "King Lear",
+          "origin": "King Lear (William Shakespeare)"
+        }
+      ]
+    },
+    "koheleth": {
+      "displayNames": [
+        "Koheleth (Qoheleth)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "Koheleth (Qoheleth)",
+          "origin": "Ecclesiastes (Hebrew Bible / Tanakh)"
+        }
+      ]
+    },
+    "la_llorona": {
+      "displayNames": [
+        "La Llorona"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-02",
+          "rank": 2,
+          "displayName": "La Llorona",
+          "origin": "Mexican and Latin American oral folklore tradition"
+        }
+      ]
+    },
+    "lady_macbeth": {
+      "displayNames": [
+        "Lady Macbeth"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-02",
+          "rank": 2,
+          "displayName": "Lady Macbeth",
+          "origin": "William Shakespeare's Macbeth"
+        }
+      ]
+    },
+    "lemuel_gulliver": {
+      "displayNames": [
+        "Lemuel Gulliver"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-09",
+          "rank": 3,
+          "displayName": "Lemuel Gulliver",
+          "origin": "Jonathan Swift, Gulliver's Travels"
+        }
+      ]
+    },
+    "lewis_carroll_narrator": {
+      "displayNames": [
+        "The Mock Turtle"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "The Mock Turtle",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "loki": {
+      "displayNames": [
+        "Loki"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-05",
+          "rank": 2,
+          "displayName": "Loki",
+          "origin": "Lokasenna and Prose Edda (Snorri Sturluson), Poetic Edda"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "Loki",
+          "origin": "Prose Edda / Poetic Edda"
+        }
+      ]
+    },
+    "mad_hatter": {
+      "displayNames": [
+        "The Mad Hatter",
+        "Mad Hatter"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "The Mad Hatter",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "Mad Hatter",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)"
+        }
+      ]
+    },
+    "mary_magdalene": {
+      "displayNames": [
+        "Mary Magdalene"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-10",
+          "rank": 2,
+          "displayName": "Mary Magdalene",
+          "origin": "Gospel of John, Gnostic gospels"
+        }
+      ]
+    },
+    "medea": {
+      "displayNames": [
+        "Medea"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-06",
+          "rank": 3,
+          "displayName": "Medea",
+          "origin": "Euripides, Medea"
+        }
+      ]
+    },
+    "mephistopheles": {
+      "displayNames": [
+        "Mephistopheles"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-05",
+          "rank": 1,
+          "displayName": "Mephistopheles",
+          "origin": "Faust (Goethe), Historia von D. Johann Fausten (1587 chapbook), Doctor Faustus (Marlowe)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Mephistopheles",
+          "origin": "Johann Wolfgang von Goethe, Faust"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Mephistopheles",
+          "origin": "Johann Wolfgang von Goethe's Faust"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-05",
+          "rank": 1,
+          "displayName": "Mephistopheles",
+          "origin": "Faust (Johann Wolfgang von Goethe)"
+        }
+      ]
+    },
+    "merlin": {
+      "displayNames": [
+        "Merlin"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "Merlin",
+          "origin": "Arthurian legend (e.g., Geoffrey of Monmouth; later romances)"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "Merlin",
+          "origin": "Thomas Malory's Le Morte d'Arthur"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "Merlin",
+          "origin": "Historia Regum Britanniae"
+        }
+      ]
+    },
+    "moll_flanders": {
+      "displayNames": [
+        "Moll Flanders"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "Moll Flanders",
+          "origin": "Daniel Defoe, Moll Flanders"
+        }
+      ]
+    },
+    "mr_hyde": {
+      "displayNames": [
+        "Edward Hyde"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Edward Hyde",
+          "origin": "The Strange Case of Dr. Jekyll and Mr. Hyde"
+        }
+      ]
+    },
+    "nachiketa": {
+      "displayNames": [
+        "Nachiketa"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-08",
+          "rank": 2,
+          "displayName": "Nachiketa",
+          "origin": "Katha Upanishad"
+        }
+      ]
+    },
+    "nasreddin": {
+      "displayNames": [
+        "Nasreddin Hodja"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Turkish, Persian, and Central Asian oral folklore tradition (13th century onward)"
+        }
+      ]
+    },
+    "nasreddin_hodja": {
+      "displayNames": [
+        "Nasreddin Hodja"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Nasreddin stories (folk tradition)"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Middle Eastern Folklore"
+        }
+      ]
+    },
+    "odin_grimnir": {
+      "displayNames": [
+        "Odin"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "Odin",
+          "origin": "Norse mythology / H\u00e1vam\u00e1l, Gr\u00edmnism\u00e1l"
+        }
+      ]
+    },
+    "odysseus_homer": {
+      "displayNames": [
+        "Odysseus"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "Odysseus",
+          "origin": "Homer / The Odyssey"
+        }
+      ]
+    },
+    "oedipus": {
+      "displayNames": [
+        "Oedipus"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-08",
+          "rank": 2,
+          "displayName": "Oedipus",
+          "origin": "Sophocles' Oedipus Rex"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-08",
+          "rank": 2,
+          "displayName": "Oedipus",
+          "origin": "Oedipus Rex (Sophocles)"
+        }
+      ]
+    },
+    "ophelia": {
+      "displayNames": [
+        "Ophelia"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-02",
+          "rank": 1,
+          "displayName": "Ophelia",
+          "origin": "Hamlet (Shakespeare)"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-02",
+          "rank": 1,
+          "displayName": "Ophelia",
+          "origin": "William Shakespeare's Hamlet"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-02",
+          "rank": 2,
+          "displayName": "Ophelia",
+          "origin": "Hamlet (William Shakespeare)"
+        }
+      ]
+    },
+    "ophelia_mad": {
+      "displayNames": [
+        "Mad Ophelia"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-02",
+          "rank": 1,
+          "displayName": "Mad Ophelia",
+          "origin": "Shakespeare / Hamlet"
+        }
+      ]
+    },
+    "oreste_singing": {
+      "displayNames": [
+        "Orestes"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-04",
+          "rank": 3,
+          "displayName": "Orestes",
+          "origin": "Euripides / Orestes, Iphigenia in Tauris"
+        }
+      ]
+    },
+    "ornamental_hermit": {
+      "displayNames": [
+        "The Mariner"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-04",
+          "rank": 1,
+          "displayName": "The Mariner",
+          "origin": "Samuel Taylor Coleridge / The Rime of the Ancient Mariner"
+        }
+      ]
+    },
+    "orpheus": {
+      "displayNames": [
+        "Orpheus"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-04",
+          "rank": 1,
+          "displayName": "Orpheus",
+          "origin": "Metamorphoses and Georgics (Ovid/Virgil), Argonautica (Apollonius)"
+        }
+      ]
+    },
+    "pangloss": {
+      "displayNames": [
+        "Professor Pangloss"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "Professor Pangloss",
+          "origin": "Candide (Voltaire)"
+        }
+      ]
+    },
+    "panurge": {
+      "displayNames": [
+        "Panurge"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-05",
+          "rank": 3,
+          "displayName": "Panurge",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel"
+        }
+      ]
+    },
+    "penelope": {
+      "displayNames": [
+        "Penelope"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-10",
+          "rank": 2,
+          "displayName": "Penelope",
+          "origin": "Odyssey (Homer), Heroides (Ovid)"
+        }
+      ]
+    },
+    "philomela": {
+      "displayNames": [
+        "Philomela"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-02",
+          "rank": 3,
+          "displayName": "Philomela",
+          "origin": "Metamorphoses (Ovid)"
+        }
+      ]
+    },
+    "pillow_book_narrator": {
+      "displayNames": [
+        "The Pillow Book Narrator"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-09",
+          "rank": 1,
+          "displayName": "The Pillow Book Narrator",
+          "origin": "Makura no S\u014dshi / The Pillow Book (Sei Sh\u014dnagon, c. 1000 CE)"
+        }
+      ]
+    },
+    "poprishchin": {
+      "displayNames": [
+        "Poprishchin"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-02",
+          "rank": 1,
+          "displayName": "Poprishchin",
+          "origin": "Nikolai Gogol, Diary of a Madman"
+        }
+      ]
+    },
+    "prince_genji": {
+      "displayNames": [
+        "Prince Genji"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "Prince Genji",
+          "origin": "Murasaki Shikibu's The Tale of Genji"
+        }
+      ]
+    },
+    "prometheus": {
+      "displayNames": [
+        "Prometheus"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "Prometheus",
+          "origin": "Prometheus Bound (Aeschylus), Theogony (Hesiod)"
+        }
+      ]
+    },
+    "prosecutor_camus": {
+      "displayNames": [
+        "The Prosecuting Magistrate"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-12",
+          "rank": 3,
+          "displayName": "The Prosecuting Magistrate",
+          "origin": "Franz Kafka / The Trial"
+        }
+      ]
+    },
+    "prospero": {
+      "displayNames": [
+        "Prospero"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-03",
+          "rank": 3,
+          "displayName": "Prospero",
+          "origin": "William Shakespeare, The Tempest"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-03",
+          "rank": 2,
+          "displayName": "Prospero",
+          "origin": "William Shakespeare's The Tempest"
+        }
+      ]
+    },
+    "puck": {
+      "displayNames": [
+        "Puck"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-05",
+          "rank": 2,
+          "displayName": "Puck",
+          "origin": "Shakespeare / A Midsummer Night's Dream"
+        }
+      ]
+    },
+    "pythia": {
+      "displayNames": [
+        "Pythia"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Pythia",
+          "origin": "Greek mythology / Herodotus, Aeschylus, Plutarch"
+        }
+      ]
+    },
+    "queen_of_hearts": {
+      "displayNames": [
+        "The Queen of Hearts"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-03",
+          "rank": 2,
+          "displayName": "The Queen of Hearts",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "ranting_captain": {
+      "displayNames": [
+        "Captain Ahab"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville / Moby-Dick"
+        }
+      ]
+    },
+    "robinson_crusoe": {
+      "displayNames": [
+        "Robinson Crusoe"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-09",
+          "rank": 2,
+          "displayName": "Robinson Crusoe",
+          "origin": "Daniel Defoe, Robinson Crusoe"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-09",
+          "rank": 3,
+          "displayName": "Robinson Crusoe",
+          "origin": "Daniel Defoe's Robinson Crusoe"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-09",
+          "rank": 2,
+          "displayName": "Robinson Crusoe",
+          "origin": "Daniel Defoe / Robinson Crusoe"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-09",
+          "rank": 1,
+          "displayName": "Robinson Crusoe",
+          "origin": "Robinson Crusoe (Daniel Defoe)"
+        }
+      ]
+    },
+    "roderick_usher": {
+      "displayNames": [
+        "Roderick Usher"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-02",
+          "rank": 3,
+          "displayName": "Roderick Usher",
+          "origin": "Edgar Allan Poe's The Fall of the House of Usher"
+        }
+      ]
+    },
+    "roland": {
+      "displayNames": [
+        "Roland"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-03",
+          "rank": 2,
+          "displayName": "Roland",
+          "origin": "La Chanson de Roland (c. 1100)"
+        }
+      ]
+    },
+    "romeo": {
+      "displayNames": [
+        "Romeo Montague"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-04",
+          "rank": 3,
+          "displayName": "Romeo Montague",
+          "origin": "Romeo and Juliet (William Shakespeare)"
+        }
+      ]
+    },
+    "sancho_panza": {
+      "displayNames": [
+        "Sancho Panza"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-05",
+          "rank": 3,
+          "displayName": "Sancho Panza",
+          "origin": "Miguel de Cervantes, Don Quixote"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-05",
+          "rank": 2,
+          "displayName": "Sancho Panza",
+          "origin": "Miguel de Cervantes' Don Quixote"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-05",
+          "rank": 3,
+          "displayName": "Sancho Panza",
+          "origin": "Miguel de Cervantes / Don Quixote"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-05",
+          "rank": 3,
+          "displayName": "Sancho Panza",
+          "origin": "Don Quixote (Miguel de Cervantes)"
+        }
+      ]
+    },
+    "sappho": {
+      "displayNames": [
+        "Sappho"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-10",
+          "rank": 1,
+          "displayName": "Sappho",
+          "origin": "Sappho fragments"
+        }
+      ]
+    },
+    "scheherazade": {
+      "displayNames": [
+        "Scheherazade"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-10",
+          "rank": 1,
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights (Arabian Nights, framing narrative)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-10",
+          "rank": 1,
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-04",
+          "rank": 3,
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights"
+        }
+      ]
+    },
+    "shakuntala": {
+      "displayNames": [
+        "Shakuntala"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "Shakuntala",
+          "origin": "Abhij\u00f1\u0101na\u015b\u0101kuntalam (K\u0101lid\u0101sa, c. 4th\u20135th century CE), Mah\u0101bh\u0101rata (Vy\u0101sa)"
+        }
+      ]
+    },
+    "shelley_ozymandias": {
+      "displayNames": [
+        "Ozymandias"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "Ozymandias",
+          "origin": "Percy Bysshe Shelley / Ozymandias"
+        }
+      ]
+    },
+    "sherlock_holmes": {
+      "displayNames": [
+        "Sherlock Holmes"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-12",
+          "rank": 1,
+          "displayName": "Sherlock Holmes",
+          "origin": "A Study in Scarlet, The Adventures of Sherlock Holmes, etc. (Arthur Conan Doyle, 1887\u20131927)"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-12",
+          "rank": 1,
+          "displayName": "Sherlock Holmes",
+          "origin": "Arthur Conan Doyle's stories"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-12",
+          "rank": 1,
+          "displayName": "Sherlock Holmes",
+          "origin": "Arthur Conan Doyle / Sherlock Holmes stories"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-12",
+          "rank": 1,
+          "displayName": "Sherlock Holmes",
+          "origin": "A Study in Scarlet (Arthur Conan Doyle)"
+        }
+      ]
+    },
+    "sinbad": {
+      "displayNames": [
+        "Sinbad the Sailor"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-09",
+          "rank": 3,
+          "displayName": "Sinbad the Sailor",
+          "origin": "One Thousand and One Nights (Arabian Nights)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-09",
+          "rank": 1,
+          "displayName": "Sinbad the Sailor",
+          "origin": "One Thousand and One Nights (Sinbad cycles)"
+        }
+      ]
+    },
+    "socrates_character": {
+      "displayNames": [
+        "Socrates (Platonic)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-08",
+          "rank": 1,
+          "displayName": "Socrates (Platonic)",
+          "origin": "Dialogues of Plato (Apology, Euthyphro, Republic, Symposium, Phaedo, etc.)"
+        }
+      ]
+    },
+    "socrates_platonic": {
+      "displayNames": [
+        "Socrates"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-08",
+          "rank": 1,
+          "displayName": "Socrates",
+          "origin": "The Dialogues (Plato)"
+        }
+      ]
+    },
+    "sphinx": {
+      "displayNames": [
+        "The Sphinx"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles), Egyptian and Greek mythological tradition"
+        }
+      ]
+    },
+    "sun_wukong": {
+      "displayNames": [
+        "Sun Wukong",
+        "Sun Wukong (Monkey King)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "Sun Wukong",
+          "origin": "Journey to the West (Wu Cheng'en, c. 1592)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en, Journey to the West"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en's Journey to the West"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Sun Wukong (Monkey King)",
+          "origin": "Journey to the West (Wu Cheng'en)"
+        }
+      ]
+    },
+    "tamburlaine": {
+      "displayNames": [
+        "Tamburlaine"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-03",
+          "rank": 3,
+          "displayName": "Tamburlaine",
+          "origin": "Christopher Marlowe's Tamburlaine the Great"
+        }
+      ]
+    },
+    "tell_tale_heart": {
+      "displayNames": [
+        "The Murderer"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-02",
+          "rank": 3,
+          "displayName": "The Murderer",
+          "origin": "Edgar Allan Poe / The Tell-Tale Heart"
+        }
+      ]
+    },
+    "tell_tale_narrator": {
+      "displayNames": [
+        "The Tell-Tale Narrator"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-02",
+          "rank": 2,
+          "displayName": "The Tell-Tale Narrator",
+          "origin": "Edgar Allan Poe, The Tell-Tale Heart"
+        }
+      ]
+    },
+    "the_caterpillar": {
+      "displayNames": [
+        "The Caterpillar"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "The Caterpillar",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)"
+        }
+      ]
+    },
+    "the_cheshire_cat": {
+      "displayNames": [
+        "The Cheshire Cat"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "The Cheshire Cat",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)"
+        }
+      ]
+    },
+    "the_fool": {
+      "displayNames": [
+        "The Fool"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "The Fool",
+          "origin": "William Shakespeare, King Lear"
+        }
+      ]
+    },
+    "the_sphinx": {
+      "displayNames": [
+        "The Sphinx"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "The Sphinx",
+          "origin": "Greek myth (Sphinx episode in Oedipus tradition)"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles)"
+        }
+      ]
+    },
+    "the_underground_man": {
+      "displayNames": [
+        "The Underground Man"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "The Underground Man",
+          "origin": "Notes from Underground (Fyodor Dostoevsky)"
+        }
+      ]
+    },
+    "the_volva": {
+      "displayNames": [
+        "The V\u00f6lva"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)"
+        }
+      ]
+    },
+    "three_witches": {
+      "displayNames": [
+        "The Weird Sisters"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "The Weird Sisters",
+          "origin": "Scottish folklore / Shakespeare, Holinshed"
+        }
+      ]
+    },
+    "thucydides": {
+      "displayNames": [
+        "Thucydides"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-12",
+          "rank": 2,
+          "displayName": "Thucydides",
+          "origin": "Thucydides / History of the Peloponnesian War"
+        }
+      ]
+    },
+    "tiresias": {
+      "displayNames": [
+        "Tiresias"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Tiresias",
+          "origin": "Odyssey (Homer), Oedipus Rex and Antigone (Sophocles), Metamorphoses (Ovid)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "Tiresias",
+          "origin": "Sophocles, Oedipus Rex"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "Tiresias",
+          "origin": "Sophocles' Oedipus Rex"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "Tiresias",
+          "origin": "Greek mythology / Sophocles, Ovid, Homer"
+        }
+      ]
+    },
+    "underground_man": {
+      "displayNames": [
+        "Underground Man"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "Underground Man",
+          "origin": "Fyodor Dostoevsky's Notes from Underground"
+        }
+      ]
+    },
+    "victor_frankenstein": {
+      "displayNames": [
+        "Victor Frankenstein"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-12",
+          "rank": 2,
+          "displayName": "Victor Frankenstein",
+          "origin": "Frankenstein (Mary Shelley)"
+        }
+      ]
+    },
+    "volva": {
+      "displayNames": [
+        "The V\u00f6lva"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)"
+        }
+      ]
+    },
+    "wasteland_fisher": {
+      "displayNames": [
+        "The Fisher King"
+      ],
+      "appearances": [
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "The Fisher King",
+          "origin": "Arthurian legend / Chr\u00e9tien de Troyes, Wolfram von Eschenbach"
+        }
+      ]
+    },
+    "werther": {
+      "displayNames": [
+        "Werther"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-10",
+          "rank": 2,
+          "displayName": "Werther",
+          "origin": "Johann Wolfgang von Goethe, The Sorrows of Young Werther"
+        }
+      ]
+    },
+    "woyzeck": {
+      "displayNames": [
+        "Franz Woyzeck"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-02",
+          "rank": 1,
+          "displayName": "Franz Woyzeck",
+          "origin": "Woyzeck (Georg B\u00fcchner)"
+        }
+      ]
+    },
+    "yellow_wallpaper_narrator": {
+      "displayNames": [
+        "The Yellow Wallpaper Narrator"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-02",
+          "rank": 3,
+          "displayName": "The Yellow Wallpaper Narrator",
+          "origin": "Charlotte Perkins Gilman, The Yellow Wallpaper"
+        }
+      ]
+    },
+    "young_werther": {
+      "displayNames": [
+        "Young Werther"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-10",
+          "rank": 1,
+          "displayName": "Young Werther",
+          "origin": "Johann Wolfgang von Goethe's The Sorrows of Young Werther"
+        }
+      ]
+    },
+    "zarathustra": {
+      "displayNames": [
+        "Zarathustra"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-06",
+          "rank": 3,
+          "displayName": "Zarathustra",
+          "origin": "Thus Spoke Zarathustra (Friedrich Nietzsche)"
+        }
+      ]
+    },
+    "zhuangzi": {
+      "displayNames": [
+        "Zhuangzi"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi (Chuang Tzu)"
+        }
+      ]
+    },
+    "zhuangzi_narrator": {
+      "displayNames": [
+        "Zhuangzi (as narrator-character)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Zhuangzi (as narrator-character)",
+          "origin": "Zhuangzi (c. 3rd century BCE)"
+        }
+      ]
+    },
+    "zhuangzi_persona": {
+      "displayNames": [
+        "Zhuangzi"
+      ],
+      "appearances": [
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi"
+        }
+      ]
+    }
+  },
+  "conflicts": {
+    "ancient_mariner": {
+      "displayNames": [
+        "The Ancient Mariner",
+        "Ancient Mariner"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-04",
+          "rank": 2,
+          "displayName": "The Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge, The Rime of the Ancient Mariner"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge's The Rime of the Ancient Mariner"
+        }
+      ]
+    },
+    "bartleby": {
+      "displayNames": [
+        "Bartleby",
+        "Bartleby the Scrivener"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Bartleby, the Scrivener (Herman Melville, 1853)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Herman Melville, Bartleby, the Scrivener"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby",
+          "origin": "Herman Melville's Bartleby the Scrivener"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "Bartleby the Scrivener",
+          "origin": "Bartleby, the Scrivener (Herman Melville)"
+        }
+      ]
+    },
+    "cheshire_cat": {
+      "displayNames": [
+        "The Cheshire Cat",
+        "Cheshire Cat"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "The Cheshire Cat",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "Cheshire Cat",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland"
+        }
+      ]
+    },
+    "mad_hatter": {
+      "displayNames": [
+        "The Mad Hatter",
+        "Mad Hatter"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "The Mad Hatter",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "Mad Hatter",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)"
+        }
+      ]
+    },
+    "sun_wukong": {
+      "displayNames": [
+        "Sun Wukong",
+        "Sun Wukong (Monkey King)"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 2,
+          "displayName": "Sun Wukong",
+          "origin": "Journey to the West (Wu Cheng'en, c. 1592)"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en, Journey to the West"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en's Journey to the West"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Sun Wukong (Monkey King)",
+          "origin": "Journey to the West (Wu Cheng'en)"
+        }
+      ]
+    }
+  },
+  "aliases": {
+    "captain ahab": {
+      "displayName": "Captain Ahab",
+      "ids": [
+        "captain_ahab",
+        "ranting_captain"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-06",
+          "rank": 2,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville, Moby-Dick",
+          "id": "captain_ahab"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville's Moby-Dick",
+          "id": "captain_ahab"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville / Moby-Dick",
+          "id": "ranting_captain"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-03",
+          "rank": 1,
+          "displayName": "Captain Ahab",
+          "origin": "Moby-Dick (Herman Melville)",
+          "id": "captain_ahab"
+        }
+      ]
+    },
+    "cassandra": {
+      "displayName": "Cassandra",
+      "ids": [
+        "cassandra",
+        "cassandra_aeschylus"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-01",
+          "rank": 3,
+          "displayName": "Cassandra",
+          "origin": "Iliad (Homer), Agamemnon (Aeschylus), The Trojan Women (Euripides)",
+          "id": "cassandra"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "Aeschylus' Agamemnon",
+          "id": "cassandra"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-06",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "Aeschylus / Agamemnon",
+          "id": "cassandra_aeschylus"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-01",
+          "rank": 1,
+          "displayName": "Cassandra",
+          "origin": "The Iliad / Agamemnon (Aeschylus)",
+          "id": "cassandra"
+        }
+      ]
+    },
+    "cheshire cat": {
+      "displayName": "The Cheshire Cat",
+      "ids": [
+        "cheshire_cat",
+        "the_cheshire_cat"
+      ],
+      "appearances": [
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "The Cheshire Cat",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "id": "cheshire_cat"
+        },
+        {
+          "model": "grok",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "Cheshire Cat",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland",
+          "id": "cheshire_cat"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 3,
+          "displayName": "The Cheshire Cat",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "id": "the_cheshire_cat"
+        }
+      ]
+    },
+    "fisher king": {
+      "displayName": "The Fisher King",
+      "ids": [
+        "fisher_king",
+        "wasteland_fisher"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "The Fisher King",
+          "origin": "Perceval (Chr\u00e9tien de Troyes), Parzival (Wolfram von Eschenbach), Arthurian Cycle",
+          "id": "fisher_king"
+        },
+        {
+          "model": "deepseek",
+          "slot_id": "SLOT-07",
+          "rank": 1,
+          "displayName": "The Fisher King",
+          "origin": "Arthurian legend / Chr\u00e9tien de Troyes, Wolfram von Eschenbach",
+          "id": "wasteland_fisher"
+        }
+      ]
+    },
+    "nasreddin hodja": {
+      "displayName": "Nasreddin Hodja",
+      "ids": [
+        "nasreddin",
+        "nasreddin_hodja"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-11",
+          "rank": 3,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Turkish, Persian, and Central Asian oral folklore tradition (13th century onward)",
+          "id": "nasreddin"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-11",
+          "rank": 1,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Nasreddin stories (folk tradition)",
+          "id": "nasreddin_hodja"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 2,
+          "displayName": "Nasreddin Hodja",
+          "origin": "Middle Eastern Folklore",
+          "id": "nasreddin_hodja"
+        }
+      ]
+    },
+    "sphinx": {
+      "displayName": "The Sphinx",
+      "ids": [
+        "sphinx",
+        "the_sphinx"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles), Egyptian and Greek mythological tradition",
+          "id": "sphinx"
+        },
+        {
+          "model": "gpt",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "The Sphinx",
+          "origin": "Greek myth (Sphinx episode in Oedipus tradition)",
+          "id": "the_sphinx"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-07",
+          "rank": 2,
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles)",
+          "id": "the_sphinx"
+        }
+      ]
+    },
+    "underground man": {
+      "displayName": "Underground Man",
+      "ids": [
+        "underground_man",
+        "the_underground_man"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-08",
+          "rank": 3,
+          "displayName": "Underground Man",
+          "origin": "Fyodor Dostoevsky's Notes from Underground",
+          "id": "underground_man"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-10",
+          "rank": 3,
+          "displayName": "The Underground Man",
+          "origin": "Notes from Underground (Fyodor Dostoevsky)",
+          "id": "the_underground_man"
+        }
+      ]
+    },
+    "v\u00f6lva": {
+      "displayName": "The V\u00f6lva",
+      "ids": [
+        "volva",
+        "the_volva"
+      ],
+      "appearances": [
+        {
+          "model": "claude",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)",
+          "id": "volva"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-01",
+          "rank": 2,
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)",
+          "id": "the_volva"
+        }
+      ]
+    },
+    "zhuangzi": {
+      "displayName": "Zhuangzi",
+      "ids": [
+        "zhuangzi",
+        "zhuangzi_persona"
+      ],
+      "appearances": [
+        {
+          "model": "grok",
+          "slot_id": "SLOT-07",
+          "rank": 3,
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi (Chuang Tzu)",
+          "id": "zhuangzi"
+        },
+        {
+          "model": "gemini",
+          "slot_id": "SLOT-13",
+          "rank": 1,
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi",
+          "id": "zhuangzi_persona"
+        }
+      ]
+    }
+  }
+}
