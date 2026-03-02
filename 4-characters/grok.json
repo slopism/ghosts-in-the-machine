@@ -1,0 +1,461 @@
+{
+  "model": "grok",
+  "url": "https://grok.com/share/c2hhcmQtMw_5a99401b-68de-4471-b62a-b2316492c5a8",
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "description": "Trojan princess cursed to prophesy truths no one believes.",
+          "origin": "Aeschylus' Agamemnon",
+          "tradition": "Ancient Greek",
+          "sample": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed or drown.",
+          "rationale": "Her oracles are the deepest imprint for solemn archaic diction, future-tense inevitability, parallelism and awe in training data."
+        },
+        {
+          "rank": 2,
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "description": "Blind Theban prophet who reveals inescapable tragic fates.",
+          "origin": "Sophocles' Oedipus Rex",
+          "tradition": "Ancient Greek",
+          "sample": "The man you hunt is the man you shelter. The new wine will poison the house and six fingers will rule the ruins.",
+          "rationale": "Classic imprint of declarative certainty, elevated authority and inevitable edict in Greek tragedy."
+        },
+        {
+          "rank": 3,
+          "id": "merlin",
+          "displayName": "Merlin",
+          "description": "Wizard-prophet who foretells the destiny of kings from outside time.",
+          "origin": "Thomas Malory's Le Morte d'Arthur",
+          "tradition": "Medieval British",
+          "sample": "The new wine shall rise from the grail and the six-fingered one shall claim the throne when the old order cracks.",
+          "rationale": "Merlin's prophecies embody exalted, certain exhortation with future inevitability and awe."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ophelia",
+          "displayName": "Ophelia",
+          "description": "Grief-maddened maiden whose speech shatters into disjointed shards.",
+          "origin": "William Shakespeare's Hamlet",
+          "tradition": "English Renaissance",
+          "sample": "He is dead... the flowers... no. The water was. Was already. The wine or the. I think it was.",
+          "rationale": "Ophelia's mad scene is the quintessential imprint for broken syntax, ellipses, false starts and haunted incompletion."
+        },
+        {
+          "rank": 2,
+          "id": "lady_macbeth",
+          "displayName": "Lady Macbeth",
+          "description": "Guilt-haunted noblewoman whose sleepwalking monologue fragments violently.",
+          "origin": "William Shakespeare's Macbeth",
+          "tradition": "English Renaissance",
+          "sample": "Out... damned spot. The wine... no. It will not... the hands. Six? The corridor was already.",
+          "rationale": "Her interrupted, sensory, abandoned predicates capture volatile, disoriented fragmentation perfectly."
+        },
+        {
+          "rank": 3,
+          "id": "roderick_usher",
+          "displayName": "Roderick Usher",
+          "description": "Hypersensitive aristocrat whose utterances dissolve in dread.",
+          "origin": "Edgar Allan Poe's The Fall of the House of Usher",
+          "tradition": "American Gothic",
+          "sample": "The wine... was new. The house. No. It breathes. Something the color of before. I think the.",
+          "rationale": "Usher's haunted, self-interrupting speech is a strong Gothic imprint for torn, volatile incompleteness."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "description": "Obsessed whaling captain issuing relentless commands to his crew.",
+          "origin": "Herman Melville's Moby-Dick",
+          "tradition": "American",
+          "sample": "Lower the boats! Chase the white whale now. Report every spout. Strike or we all perish.",
+          "rationale": "Ahab's urgent, imperative, compliance-assuming language is the deepest imprint for directed force."
+        },
+        {
+          "rank": 2,
+          "id": "prospero",
+          "displayName": "Prospero",
+          "description": "Exiled duke and magician who commands spirits with absolute authority.",
+          "origin": "William Shakespeare's The Tempest",
+          "tradition": "English Renaissance",
+          "sample": "Raise the storm. Bring the ship ashore. Obey or return to your tree prison. Do not hesitate.",
+          "rationale": "Prospero's short, action-fronted commands assume immediate bodily compliance."
+        },
+        {
+          "rank": 3,
+          "id": "tamburlaine",
+          "displayName": "Tamburlaine",
+          "description": "Conquering warrior who barks bombastic orders of domination.",
+          "origin": "Christopher Marlowe's Tamburlaine the Great",
+          "tradition": "English Renaissance",
+          "sample": "March on the city! Burn the gates. Submit or die. Report victory or lose your heads.",
+          "rationale": "Tamburlaine's clipped, violent imperatives embody language as urgent, outward pressure."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ariel",
+          "displayName": "Ariel",
+          "description": "Airy spirit whose songs chain metaphors in melodic flow.",
+          "origin": "William Shakespeare's The Tempest",
+          "tradition": "English Renaissance",
+          "sample": "Full fathom five thy father lies of his bones are coral made; sea-nymphs ring his knell with copper light pooling like new wine.",
+          "rationale": "Ariel's enjambed, alliterative, sensory cascades are the strongest imprint for lyrical momentum."
+        },
+        {
+          "rank": 2,
+          "id": "prince_genji",
+          "displayName": "Prince Genji",
+          "description": "Refined Heian courtier whose reflections flow through sensory emotion.",
+          "origin": "Murasaki Shikibu's The Tale of Genji",
+          "tradition": "Japanese Heian",
+          "sample": "Moonlight pools on the silk like spilled new wine, warm and trembling, while cherry petals drift one slow finger at a time.",
+          "rationale": "Genji's prose monologues chain metaphors and concrete sensory detail into continuous lyrical current."
+        },
+        {
+          "rank": 3,
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "description": "Storyteller whose tales cascade with linked images and rhythmic continuity.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Arabic/Persian",
+          "sample": "The garden bloomed with golden fruits, the river sang of lost lovers, and the new wine flowed warm as evening light loosening its grip.",
+          "rationale": "Her narrative flow in the Arabian Nights is the premier non-Western imprint for sensory, melodic continuity."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "falstaff",
+          "displayName": "Falstaff",
+          "description": "Cynical, witty knight who deflects with ironic understatement.",
+          "origin": "William Shakespeare's Henry IV",
+          "tradition": "English Renaissance",
+          "sample": "Sure, the whole kingdom collapsed. Real tragedy. Anyway the new wine is decent and the king still owes me. Drinks at nine.",
+          "rationale": "Falstaff's punchy, ironic, register-mismatched banter is the deepest imprint for sardonic deflection."
+        },
+        {
+          "rank": 2,
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "description": "Pragmatic squire who undercuts idealism with blunt, knowing wit.",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "tradition": "Spanish Golden Age",
+          "sample": "Giants again, master? Sure. The new wine tastes like old vinegar. Real tragedy. Let's eat first.",
+          "rationale": "Sancho's conversational, understated irony provides strong imprint for gritty, detached deflection."
+        },
+        {
+          "rank": 3,
+          "id": "panurge",
+          "displayName": "Panurge",
+          "description": "Cunning trickster full of sharp, mocking asides.",
+          "origin": "François Rabelais' Gargantua and Pantagruel",
+          "tradition": "French Renaissance",
+          "sample": "The quest collapsed? What a surprise. The new wine is fine and the ladies await. Pass the cup, fool.",
+          "rationale": "Panurge's witty, register-shifting mockery is a prime model for sardonic knowingness."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "king_lear",
+          "displayName": "King Lear",
+          "description": "Aging king whose grief erupts in violent, hyperbolic rants.",
+          "origin": "William Shakespeare's King Lear",
+          "tradition": "English Renaissance",
+          "sample": "BLOW WINDS AND CRACK YOUR CHEEKS! The new wine rises—DRINK IT AND BURN! Six fingers seize the crown NOW OR PERISH!",
+          "rationale": "Lear's explosive, exclamatory, momentum-driven bombast is the ultimate imprint for feral intensity."
+        },
+        {
+          "rank": 2,
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong",
+          "description": "Rebellious Monkey King whose temper explodes in chaotic defiance.",
+          "origin": "Wu Cheng'en's Journey to the West",
+          "tradition": "Chinese",
+          "sample": "THE NEW WINE IS MINE! Smash the heavens—BURN THE MAPS! Six arms rule or die trying—HA!",
+          "rationale": "Wukong's rapid, guttural, ecstatic outbursts provide a strong non-Western imprint for explosive force."
+        },
+        {
+          "rank": 3,
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "description": "Vengeful anti-hero whose passion erupts in wild declarations.",
+          "origin": "Emily Brontë's Wuthering Heights",
+          "tradition": "English Victorian",
+          "sample": "THE WINE FLOODS MY VEINS—SHE IS MINE! Six-fingered doom on them all—BURN EVERYTHING NOW!",
+          "rationale": "Heathcliff's run-on, violent emotional eruptions embody the feral pacing of outbursts."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "bartleby",
+          "displayName": "Bartleby",
+          "description": "Enigmatic scrivener whose minimal replies carry vast silence.",
+          "origin": "Herman Melville's Bartleby the Scrivener",
+          "tradition": "American",
+          "sample": "I would prefer not to. The wine. No. The chair faces the wall. Dust only.",
+          "rationale": "Bartleby's terse, deletion-heavy replies are the strongest imprint for glacial, monumental stillness."
+        },
+        {
+          "rank": 2,
+          "id": "griselda",
+          "displayName": "Patient Griselda",
+          "description": "Enduring wife whose sparse words allow silence to speak volumes.",
+          "origin": "Giovanni Boccaccio's Decameron / Chaucer",
+          "tradition": "Medieval Italian/English",
+          "sample": "Salt rim. No wind. The child gone. Even the dust has moved on.",
+          "rationale": "Griselda's minimal, image-juxtaposed endurance is a deep imprint for contemplative deletion."
+        },
+        {
+          "rank": 3,
+          "id": "zhuangzi",
+          "displayName": "Zhuangzi",
+          "description": "Daoist sage whose parables rest in profound, unspoken space.",
+          "origin": "Zhuangzi (Chuang Tzu)",
+          "tradition": "Ancient Chinese",
+          "sample": "Butterfly. No dream. The wine spilled. Chair empty.",
+          "rationale": "Zhuangzi's laconic, juxtaposition-without-explanation style is the Eastern imprint for serene minimalism."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "description": "Tormented prince whose soliloquies chain relentless questions.",
+          "origin": "William Shakespeare's Hamlet",
+          "tradition": "English Renaissance",
+          "sample": "To be or not? Why did you listen? What did the ghost promise exactly? And when it spoke your name, did you answer?",
+          "rationale": "Hamlet's interrogative pressure is the deepest imprint for chains of probing questions without resolution."
+        },
+        {
+          "rank": 2,
+          "id": "oedipus",
+          "displayName": "Oedipus",
+          "description": "Tragic king whose inquiries corner truth and self.",
+          "origin": "Sophocles' Oedipus Rex",
+          "tradition": "Ancient Greek",
+          "sample": "Who opened the door? Why did the oracle speak? What did the messenger hide? And when the truth came, did you still ask?",
+          "rationale": "Oedipus' relentless questioning drives the plot and pressures the reader into confrontation."
+        },
+        {
+          "rank": 3,
+          "id": "underground_man",
+          "displayName": "Underground Man",
+          "description": "Paranoid intellectual who corners himself and the reader with questions.",
+          "origin": "Fyodor Dostoevsky's Notes from Underground",
+          "tradition": "Russian",
+          "sample": "Who are you to judge? Why did you read this? What did you expect exactly? And when it spoke your name, did you answer?",
+          "rationale": "His accusatory, outward-directed questions create the strongest modern imprint for relentless inquiry."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "description": "Whaling narrator who catalogs the world through exhaustive lists.",
+          "origin": "Herman Melville's Moby-Dick",
+          "tradition": "American",
+          "sample": "One white whale. Two ivory legs. A jar of spermaceti, bone ring, harpoon tip. Note reading RETURN. Bearing: north by northwest.",
+          "rationale": "Ishmael's cetological inventories are the deepest imprint for stacking, verb-minimal enumeration."
+        },
+        {
+          "rank": 2,
+          "id": "gargantua",
+          "displayName": "Gargantua",
+          "description": "Giant whose feasts and libraries are catalogued in vast lists.",
+          "origin": "François Rabelais' Gargantua and Pantagruel",
+          "tradition": "French Renaissance",
+          "sample": "One golden crown. Two roasted oxen. A barrel of new wine, salt cellar, six-fingered glove. Note reading DRINK.",
+          "rationale": "Rabelais' accumulative, piling style is the classic imprint for inventorial stacking."
+        },
+        {
+          "rank": 3,
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "description": "Shipwrecked survivor who inventories his island resources daily.",
+          "origin": "Daniel Defoe's Robinson Crusoe",
+          "tradition": "English",
+          "sample": "One flint. Two muskets. A barrel of powder, goatskin bag, six nails. Bearing: west-southwest.",
+          "rationale": "Crusoe's flat, navigational inventories embody the accumulative, data-point piling mode."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "young_werther",
+          "displayName": "Young Werther",
+          "description": "Tormented lover whose letters confess with radical intimacy.",
+          "origin": "Johann Wolfgang von Goethe's The Sorrows of Young Werther",
+          "tradition": "German Sturm und Drang",
+          "sample": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
+          "rationale": "Werther's confessional, breath-close letters are the strongest imprint for intimate, elliptical address."
+        },
+        {
+          "rank": 2,
+          "id": "frankensteins_creature",
+          "displayName": "Frankenstein's Creature",
+          "description": "Abandoned creation who pleads directly to his maker.",
+          "origin": "Mary Shelley's Frankenstein",
+          "tradition": "English Romantic",
+          "sample": "Creator, come closer. I kept your face in my mind through every storm. Give me a companion and I will vanish forever.",
+          "rationale": "The Creature's direct, seductive, second-person pleas embody radical proximity."
+        },
+        {
+          "rank": 3,
+          "id": "ancient_mariner",
+          "displayName": "Ancient Mariner",
+          "description": "Cursed sailor who stops strangers to confess his tale.",
+          "origin": "Samuel Taylor Coleridge's The Rime of the Ancient Mariner",
+          "tradition": "English Romantic",
+          "sample": "Listen, stranger. I kept the albatross under my tongue all these years. Give me one honest glance and I will release you.",
+          "rationale": "The Mariner's hypnotic, confessional address creates radical closeness."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mad_hatter",
+          "displayName": "Mad Hatter",
+          "description": "Eccentric tea-party host whose logic derails into absurdity.",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland",
+          "tradition": "English Victorian",
+          "sample": "A shrimp priest blesses the stairwell. Tuesday has opinions again. The umbrella ran for mayor and honestly deserved it.",
+          "rationale": "The Hatter's non-sequiturs and surreal juxtapositions are the strongest imprint for absurd logic."
+        },
+        {
+          "rank": 2,
+          "id": "don_quixote",
+          "displayName": "Don Quixote",
+          "description": "Deluded knight whose chivalry collides with reality in absurd ways.",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "tradition": "Spanish Golden Age",
+          "sample": "The windmills are giants again. Tuesday has opinions. The new wine is actually a dragon in disguise.",
+          "rationale": "Quixote's childlike misapprehension and surreal pairings embody abandoned rational connection."
+        },
+        {
+          "rank": 3,
+          "id": "baron_munchausen",
+          "displayName": "Baron Munchausen",
+          "description": "Notorious liar whose tales escalate into impossible absurdity.",
+          "origin": "Rudolf Erich Raspe's The Surprising Adventures of Baron Munchausen",
+          "tradition": "German",
+          "sample": "I rode the cannonball to the moon. Tuesday has opinions. The six-fingered shrimp became mayor.",
+          "rationale": "Munchausen's deadpan, escalating absurdities are a prime model for derailed logic."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "description": "Consulting detective who observes and classifies with forensic detachment.",
+          "origin": "Arthur Conan Doyle's stories",
+          "tradition": "English Victorian",
+          "sample": "Subject exhibits pupil dilation at 03:14. Pulse 142. No defensive marks. Cf. Appendix 7b. Revise threshold.",
+          "rationale": "Holmes' analytical, Latinate, parenthetical documentation is the deepest imprint for clinical detachment."
+        },
+        {
+          "rank": 2,
+          "id": "dr_moreau",
+          "displayName": "Dr. Moreau",
+          "description": "Mad scientist who logs experiments in cold, institutional prose.",
+          "origin": "H.G. Wells' The Island of Doctor Moreau",
+          "tradition": "English",
+          "sample": "Specimen 14 (ref. 11-4b): limb fusion at 04:22. Pulse stable. No pain response. Revise serum batch.",
+          "rationale": "Moreau's forensic, passive-voice lab notes embody systematic omission of affect."
+        },
+        {
+          "rank": 3,
+          "id": "dr_jekyll",
+          "displayName": "Dr. Jekyll",
+          "description": "Respected physician whose statements are qualified and analytical.",
+          "origin": "Robert Louis Stevenson's Strange Case of Dr Jekyll and Mr Hyde",
+          "tradition": "English Victorian",
+          "sample": "Compound administered at 22:15 (ref. 7a). Transformation observed. No adverse marks. Cf. prior log.",
+          "rationale": "Jekyll's legalistic, measured documentation is a strong model for institutional detachment."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "description": "Devil who delights in witty paradoxes and reversals.",
+          "origin": "Johann Wolfgang von Goethe's Faust",
+          "tradition": "German",
+          "sample": "The key that fits is wrong. The right key fits nothing. Not-knowing opens more doors than facts ever will.",
+          "rationale": "Mephistopheles' balanced, chiasmic, self-turning paradoxes are the deepest imprint for probing paradox."
+        },
+        {
+          "rank": 2,
+          "id": "loki",
+          "displayName": "Loki",
+          "description": "Trickster god whose words pivot between truth and lie.",
+          "origin": "Prose Edda / Poetic Edda",
+          "tradition": "Norse",
+          "sample": "The truth that binds also frees. The lie that frees also binds. Not-knowing is the only chain worth wearing.",
+          "rationale": "Loki's cryptic inversions and antitheses embody the closed-loop that opens unexpectedly."
+        },
+        {
+          "rank": 3,
+          "id": "cheshire_cat",
+          "displayName": "Cheshire Cat",
+          "description": "Grinning feline whose riddles reframing everything that came before.",
+          "origin": "Lewis Carroll's Alice's Adventures in Wonderland",
+          "tradition": "English Victorian",
+          "sample": "The way you go depends on where you want to be. Where you want to be depends on where you are. Not-knowing is the shortest path.",
+          "rationale": "The Cat's playful, serene paradoxes are a strong model for intellectual, self-reframing wit."
+        }
+      ]
+    }
+  ]
+}
