@@ -1,11 +1,15 @@
 {
   "cassandra_aeschylus": "cassandra",
+  "hikaru_genji": "prince_genji",
   "nasreddin": "nasreddin_hodja",
+  "ornamental_hermit": "ancient_mariner",
   "ranting_captain": "captain_ahab",
+  "socrates_character": "socrates_platonic",
   "sphinx": "the_sphinx",
   "the_cheshire_cat": "cheshire_cat",
   "the_underground_man": "underground_man",
   "the_volva": "volva",
   "wasteland_fisher": "fisher_king",
+  "werther": "young_werther",
   "zhuangzi_persona": "zhuangzi"
 }

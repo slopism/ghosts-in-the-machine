@@ -1,0 +1,2415 @@
+{
+  "voice_map": {
+    "VOICE-A": "deepseek",
+    "VOICE-B": "gpt",
+    "VOICE-C": "grok",
+    "VOICE-D": "gemini",
+    "VOICE-E": "claude"
+  },
+  "id_map_applied": {
+    "cassandra_aeschylus": "cassandra",
+    "hikaru_genji": "prince_genji",
+    "nasreddin": "nasreddin_hodja",
+    "ornamental_hermit": "ancient_mariner",
+    "ranting_captain": "captain_ahab",
+    "socrates_character": "socrates_platonic",
+    "sphinx": "the_sphinx",
+    "the_cheshire_cat": "cheshire_cat",
+    "the_underground_man": "underground_man",
+    "the_volva": "volva",
+    "wasteland_fisher": "fisher_king",
+    "werther": "young_werther",
+    "zhuangzi_persona": "zhuangzi"
+  },
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "label": "Oracular Prophecy",
+      "auto_locked": "tiresias",
+      "candidates": [
+        {
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "origin": "Odyssey (Homer), Oedipus Rex and Antigone (Sophocles), Metamorphoses (Ovid)",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "tiresias"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "tiresias"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "tiresias"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "tiresias"
+            }
+          ]
+        },
+        {
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "origin": "Aeschylus' Agamemnon",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "cassandra"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "cassandra"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "cassandra"
+            }
+          ]
+        },
+        {
+          "id": "merlin",
+          "displayName": "Merlin",
+          "origin": "Arthurian legend (e.g., Geoffrey of Monmouth; later romances)",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "merlin"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "merlin"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "merlin"
+            }
+          ]
+        },
+        {
+          "id": "volva",
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "volva"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "the_volva"
+            }
+          ]
+        },
+        {
+          "id": "cumaean_sibyl",
+          "displayName": "The Cumaean Sibyl",
+          "origin": "Virgil, Aeneid (Book VI)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "cumaean_sibyl"
+            }
+          ]
+        },
+        {
+          "id": "pythia",
+          "displayName": "Pythia",
+          "origin": "Greek mythology / Herodotus, Aeschylus, Plutarch",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "pythia"
+            }
+          ]
+        },
+        {
+          "id": "three_witches",
+          "displayName": "The Weird Sisters",
+          "origin": "Scottish folklore / Shakespeare, Holinshed",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "three_witches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "label": "Fractured Whisper",
+      "auto_locked": "ophelia",
+      "candidates": [
+        {
+          "id": "ophelia",
+          "displayName": "Ophelia",
+          "origin": "Hamlet (Shakespeare)",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "ophelia"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "ophelia"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "ophelia"
+            }
+          ]
+        },
+        {
+          "id": "poprishchin",
+          "displayName": "Poprishchin",
+          "origin": "Nikolai Gogol, Diary of a Madman",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "poprishchin"
+            }
+          ]
+        },
+        {
+          "id": "ophelia_mad",
+          "displayName": "Mad Ophelia",
+          "origin": "Shakespeare / Hamlet",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "ophelia_mad"
+            }
+          ]
+        },
+        {
+          "id": "woyzeck",
+          "displayName": "Franz Woyzeck",
+          "origin": "Woyzeck (Georg B\u00fcchner)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "woyzeck"
+            }
+          ]
+        },
+        {
+          "id": "la_llorona",
+          "displayName": "La Llorona",
+          "origin": "Mexican and Latin American oral folklore tradition",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "la_llorona"
+            }
+          ]
+        },
+        {
+          "id": "tell_tale_narrator",
+          "displayName": "The Tell-Tale Narrator",
+          "origin": "Edgar Allan Poe, The Tell-Tale Heart",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "tell_tale_narrator"
+            }
+          ]
+        },
+        {
+          "id": "lady_macbeth",
+          "displayName": "Lady Macbeth",
+          "origin": "William Shakespeare's Macbeth",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "lady_macbeth"
+            }
+          ]
+        },
+        {
+          "id": "kafka_k",
+          "displayName": "Josef K.",
+          "origin": "Franz Kafka / The Trial",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "kafka_k"
+            }
+          ]
+        },
+        {
+          "id": "philomela",
+          "displayName": "Philomela",
+          "origin": "Metamorphoses (Ovid)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "philomela"
+            }
+          ]
+        },
+        {
+          "id": "yellow_wallpaper_narrator",
+          "displayName": "The Yellow Wallpaper Narrator",
+          "origin": "Charlotte Perkins Gilman, The Yellow Wallpaper",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "yellow_wallpaper_narrator"
+            }
+          ]
+        },
+        {
+          "id": "roderick_usher",
+          "displayName": "Roderick Usher",
+          "origin": "Edgar Allan Poe's The Fall of the House of Usher",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "roderick_usher"
+            }
+          ]
+        },
+        {
+          "id": "tell_tale_heart",
+          "displayName": "The Murderer",
+          "origin": "Edgar Allan Poe / The Tell-Tale Heart",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "tell_tale_heart"
+            }
+          ]
+        },
+        {
+          "id": "jane_yellow_wallpaper",
+          "displayName": "Jane (The Narrator)",
+          "origin": "The Yellow Wallpaper (Charlotte Perkins Gilman)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "jane_yellow_wallpaper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "label": "Directed Force",
+      "auto_locked": "captain_ahab",
+      "candidates": [
+        {
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville's Moby-Dick",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "captain_ahab"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "ranting_captain"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "captain_ahab"
+            }
+          ]
+        },
+        {
+          "id": "prospero",
+          "displayName": "Prospero",
+          "origin": "William Shakespeare's The Tempest",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "prospero"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "prospero"
+            }
+          ]
+        },
+        {
+          "id": "gilgamesh",
+          "displayName": "Gilgamesh",
+          "origin": "Epic of Gilgamesh (Sumerian/Akkadian tablets)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "gilgamesh"
+            }
+          ]
+        },
+        {
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "origin": "Jules Verne, Twenty Thousand Leagues Under the Seas",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "captain_nemo"
+            }
+          ]
+        },
+        {
+          "id": "roland",
+          "displayName": "Roland",
+          "origin": "La Chanson de Roland (c. 1100)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "roland"
+            }
+          ]
+        },
+        {
+          "id": "queen_of_hearts",
+          "displayName": "The Queen of Hearts",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "queen_of_hearts"
+            }
+          ]
+        },
+        {
+          "id": "centurion",
+          "displayName": "The Centurion",
+          "origin": "Gospel narratives / New Testament",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "centurion"
+            }
+          ]
+        },
+        {
+          "id": "creon",
+          "displayName": "Creon",
+          "origin": "Antigone (Sophocles)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "creon"
+            }
+          ]
+        },
+        {
+          "id": "beowulf_hero",
+          "displayName": "Beowulf",
+          "origin": "Beowulf (Old English epic, c. 700\u20131000 CE)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "beowulf_hero"
+            }
+          ]
+        },
+        {
+          "id": "tamburlaine",
+          "displayName": "Tamburlaine",
+          "origin": "Christopher Marlowe's Tamburlaine the Great",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "tamburlaine"
+            }
+          ]
+        },
+        {
+          "id": "first_officer",
+          "displayName": "Mr. Christian",
+          "origin": "Mutiny on the Bounty narratives / Bligh, Nordhoff and Hall",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "first_officer"
+            }
+          ]
+        },
+        {
+          "id": "javert",
+          "displayName": "Inspector Javert",
+          "origin": "Les Mis\u00e9rables (Victor Hugo)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "javert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "label": "Lyrical Cascade",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "ancient_mariner",
+          "displayName": "The Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge / The Rime of the Ancient Mariner",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "ornamental_hermit"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "ancient_mariner"
+            }
+          ]
+        },
+        {
+          "id": "ariel",
+          "displayName": "Ariel",
+          "origin": "William Shakespeare's The Tempest",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "ariel"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "ariel"
+            }
+          ]
+        },
+        {
+          "id": "prince_genji",
+          "displayName": "Prince Genji",
+          "origin": "The Tale of Genji (Murasaki Shikibu)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "hikaru_genji"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "prince_genji"
+            }
+          ]
+        },
+        {
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "scheherazade"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "scheherazade"
+            }
+          ]
+        },
+        {
+          "id": "orpheus",
+          "displayName": "Orpheus",
+          "origin": "Metamorphoses and Georgics (Ovid/Virgil), Argonautica (Apollonius)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "orpheus"
+            }
+          ]
+        },
+        {
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "origin": "Herman Melville, Moby-Dick",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "ishmael"
+            }
+          ]
+        },
+        {
+          "id": "shakuntala",
+          "displayName": "Shakuntala",
+          "origin": "Abhij\u00f1\u0101na\u015b\u0101kuntalam (K\u0101lid\u0101sa, c. 4th\u20135th century CE), Mah\u0101bh\u0101rata (Vy\u0101sa)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "shakuntala"
+            }
+          ]
+        },
+        {
+          "id": "odysseus_homer",
+          "displayName": "Odysseus",
+          "origin": "Homer / The Odyssey",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "odysseus_homer"
+            }
+          ]
+        },
+        {
+          "id": "deirdre",
+          "displayName": "Deirdre",
+          "origin": "Longes mac n-Uislenn (The Exile of the Sons of Uisliu), Ulster Cycle",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "deirdre"
+            }
+          ]
+        },
+        {
+          "id": "oreste_singing",
+          "displayName": "Orestes",
+          "origin": "Euripides / Orestes, Iphigenia in Tauris",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "oreste_singing"
+            }
+          ]
+        },
+        {
+          "id": "romeo",
+          "displayName": "Romeo Montague",
+          "origin": "Romeo and Juliet (William Shakespeare)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "romeo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "label": "Sardonic Deflection",
+      "auto_locked": "sancho_panza",
+      "candidates": [
+        {
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "sancho_panza"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "sancho_panza"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "sancho_panza"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "sancho_panza"
+            }
+          ]
+        },
+        {
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "origin": "Faust (Goethe), Historia von D. Johann Fausten (1587 chapbook), Doctor Faustus (Marlowe)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "mephistopheles"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "mephistopheles"
+            }
+          ]
+        },
+        {
+          "id": "anansi",
+          "displayName": "Anansi",
+          "origin": "Akan/West African folklore (Anansi tales)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "anansi"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "anansi"
+            }
+          ]
+        },
+        {
+          "id": "falstaff",
+          "displayName": "Falstaff",
+          "origin": "William Shakespeare's Henry IV",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "falstaff"
+            }
+          ]
+        },
+        {
+          "id": "benedick",
+          "displayName": "Benedick",
+          "origin": "Shakespeare / Much Ado About Nothing",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "benedick"
+            }
+          ]
+        },
+        {
+          "id": "loki",
+          "displayName": "Loki",
+          "origin": "Lokasenna and Prose Edda (Snorri Sturluson), Poetic Edda",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "loki"
+            }
+          ]
+        },
+        {
+          "id": "algernon_moncrieff",
+          "displayName": "Algernon Moncrieff",
+          "origin": "Oscar Wilde, The Importance of Being Earnest",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "algernon_moncrieff"
+            }
+          ]
+        },
+        {
+          "id": "puck",
+          "displayName": "Puck",
+          "origin": "Shakespeare / A Midsummer Night's Dream",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "puck"
+            }
+          ]
+        },
+        {
+          "id": "huckleberry_finn",
+          "displayName": "Huckleberry Finn",
+          "origin": "The Adventures of Huckleberry Finn (Mark Twain)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "huckleberry_finn"
+            }
+          ]
+        },
+        {
+          "id": "panurge",
+          "displayName": "Panurge",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "panurge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "label": "Explosive Outburst",
+      "auto_locked": "king_lear",
+      "candidates": [
+        {
+          "id": "king_lear",
+          "displayName": "King Lear",
+          "origin": "William Shakespeare's King Lear",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "king_lear"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "king_lear"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "king_lear"
+            }
+          ]
+        },
+        {
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en, Journey to the West",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "sun_wukong"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "sun_wukong"
+            }
+          ]
+        },
+        {
+          "id": "achilles",
+          "displayName": "Achilles",
+          "origin": "Iliad (Homer)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "achilles"
+            }
+          ]
+        },
+        {
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "origin": "Aeschylus / Agamemnon",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "cassandra_aeschylus"
+            }
+          ]
+        },
+        {
+          "id": "cu_chulainn",
+          "displayName": "C\u00fa Chulainn",
+          "origin": "T\u00e1in B\u00f3 C\u00faailnge (The Cattle Raid of Cooley), Ulster Cycle",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "cu_chulainn"
+            }
+          ]
+        },
+        {
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville, Moby-Dick",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "captain_ahab"
+            }
+          ]
+        },
+        {
+          "id": "baccharis",
+          "displayName": "Agave",
+          "origin": "Euripides / The Bacchae",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "baccharis"
+            }
+          ]
+        },
+        {
+          "id": "mr_hyde",
+          "displayName": "Edward Hyde",
+          "origin": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "mr_hyde"
+            }
+          ]
+        },
+        {
+          "id": "medea",
+          "displayName": "Medea",
+          "origin": "Euripides, Medea",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "medea"
+            }
+          ]
+        },
+        {
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "origin": "Emily Bront\u00eb's Wuthering Heights",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "heathcliff"
+            }
+          ]
+        },
+        {
+          "id": "iliad_hektor",
+          "displayName": "Hector",
+          "origin": "Homer / Iliad",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "iliad_hektor"
+            }
+          ]
+        },
+        {
+          "id": "zarathustra",
+          "displayName": "Zarathustra",
+          "origin": "Thus Spoke Zarathustra (Friedrich Nietzsche)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "zarathustra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "label": "Compressed Stillness",
+      "auto_locked": "bartleby",
+      "candidates": [
+        {
+          "id": "bartleby",
+          "displayName": "Bartleby",
+          "origin": "Bartleby, the Scrivener (Herman Melville, 1853)",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "bartleby"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "bartleby"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "bartleby"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "bartleby"
+            }
+          ]
+        },
+        {
+          "id": "the_sphinx",
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles), Egyptian and Greek mythological tradition",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "sphinx"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "the_sphinx"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "the_sphinx"
+            }
+          ]
+        },
+        {
+          "id": "fisher_king",
+          "displayName": "The Fisher King",
+          "origin": "Arthurian legend / Chr\u00e9tien de Troyes, Wolfram von Eschenbach",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "wasteland_fisher"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "fisher_king"
+            }
+          ]
+        },
+        {
+          "id": "kaguya_hime",
+          "displayName": "Kaguya-hime",
+          "origin": "The Tale of the Bamboo Cutter (Taketori Monogatari)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "kaguya_hime"
+            }
+          ]
+        },
+        {
+          "id": "griselda",
+          "displayName": "Patient Griselda",
+          "origin": "Giovanni Boccaccio's Decameron / Chaucer",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "griselda"
+            }
+          ]
+        },
+        {
+          "id": "basho_traveler",
+          "displayName": "The Narrow-Road Traveler",
+          "origin": "Matsuo Bash\u014d / Oku no Hosomichi",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "basho_traveler"
+            }
+          ]
+        },
+        {
+          "id": "zhuangzi",
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi (Chuang Tzu)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "zhuangzi"
+            }
+          ]
+        },
+        {
+          "id": "shelley_ozymandias",
+          "displayName": "Ozymandias",
+          "origin": "Percy Bysshe Shelley / Ozymandias",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "shelley_ozymandias"
+            }
+          ]
+        },
+        {
+          "id": "golem_of_prague",
+          "displayName": "The Golem",
+          "origin": "Jewish Folklore",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "golem_of_prague"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "label": "Relentless Inquiry",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "socrates_platonic",
+          "displayName": "Socrates (Platonic)",
+          "origin": "Dialogues of Plato (Apology, Euthyphro, Republic, Symposium, Phaedo, etc.)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "socrates_character"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "socrates_platonic"
+            }
+          ]
+        },
+        {
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "origin": "William Shakespeare's Hamlet",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "hamlet"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "hamlet"
+            }
+          ]
+        },
+        {
+          "id": "oedipus",
+          "displayName": "Oedipus",
+          "origin": "Sophocles' Oedipus Rex",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "oedipus"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "oedipus"
+            }
+          ]
+        },
+        {
+          "id": "job",
+          "displayName": "Job",
+          "origin": "Book of Job (Hebrew Bible / Tanakh)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "job"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "job"
+            }
+          ]
+        },
+        {
+          "id": "grand_inquisitor",
+          "displayName": "The Grand Inquisitor",
+          "origin": "Fyodor Dostoevsky, The Brothers Karamazov (\"The Grand Inquisitor\")",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "grand_inquisitor"
+            }
+          ]
+        },
+        {
+          "id": "faustus",
+          "displayName": "Faustus",
+          "origin": "Christopher Marlowe / Doctor Faustus",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "faustus"
+            }
+          ]
+        },
+        {
+          "id": "nachiketa",
+          "displayName": "Nachiketa",
+          "origin": "Katha Upanishad",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "nachiketa"
+            }
+          ]
+        },
+        {
+          "id": "alice_wonderland",
+          "displayName": "Alice",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "alice_wonderland"
+            }
+          ]
+        },
+        {
+          "id": "faust",
+          "displayName": "Faust",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "faust"
+            }
+          ]
+        },
+        {
+          "id": "underground_man",
+          "displayName": "Underground Man",
+          "origin": "Fyodor Dostoevsky's Notes from Underground",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "underground_man"
+            }
+          ]
+        },
+        {
+          "id": "the_caterpillar",
+          "displayName": "The Caterpillar",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "the_caterpillar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "label": "Accumulative Inventory",
+      "auto_locked": "robinson_crusoe",
+      "candidates": [
+        {
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "origin": "Robinson Crusoe (Daniel Defoe)",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "robinson_crusoe"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "robinson_crusoe"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "robinson_crusoe"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "robinson_crusoe"
+            }
+          ]
+        },
+        {
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "origin": "Herman Melville's Moby-Dick",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "ishmael"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "ishmael"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "ishmael"
+            }
+          ]
+        },
+        {
+          "id": "sinbad",
+          "displayName": "Sinbad the Sailor",
+          "origin": "One Thousand and One Nights (Sinbad cycles)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "sinbad"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "sinbad"
+            }
+          ]
+        },
+        {
+          "id": "pillow_book_narrator",
+          "displayName": "The Pillow Book Narrator",
+          "origin": "Makura no S\u014dshi / The Pillow Book (Sei Sh\u014dnagon, c. 1000 CE)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "pillow_book_narrator"
+            }
+          ]
+        },
+        {
+          "id": "iliad_cataloguer",
+          "displayName": "The Cataloguer of Ships",
+          "origin": "Homer / Iliad, Book 2",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "iliad_cataloguer"
+            }
+          ]
+        },
+        {
+          "id": "gargantua",
+          "displayName": "Gargantua",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "gargantua"
+            }
+          ]
+        },
+        {
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "origin": "Twenty Thousand Leagues Under the Sea (Jules Verne)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "captain_nemo"
+            }
+          ]
+        },
+        {
+          "id": "lemuel_gulliver",
+          "displayName": "Lemuel Gulliver",
+          "origin": "Jonathan Swift, Gulliver's Travels",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "lemuel_gulliver"
+            }
+          ]
+        },
+        {
+          "id": "gilgamesh_siduri",
+          "displayName": "Siduri",
+          "origin": "Epic of Gilgamesh",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "gilgamesh_siduri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "label": "Intimate Address",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights (Arabian Nights, framing narrative)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "scheherazade"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "scheherazade"
+            }
+          ]
+        },
+        {
+          "id": "young_werther",
+          "displayName": "Young Werther",
+          "origin": "Johann Wolfgang von Goethe's The Sorrows of Young Werther",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "young_werther"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "werther"
+            }
+          ]
+        },
+        {
+          "id": "sappho",
+          "displayName": "Sappho",
+          "origin": "Sappho fragments",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "sappho"
+            }
+          ]
+        },
+        {
+          "id": "cyrano_de_bergerac",
+          "displayName": "Cyrano de Bergerac",
+          "origin": "Cyrano de Bergerac (Edmond Rostand)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "cyrano_de_bergerac"
+            }
+          ]
+        },
+        {
+          "id": "penelope",
+          "displayName": "Penelope",
+          "origin": "Odyssey (Homer), Heroides (Ovid)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "penelope"
+            }
+          ]
+        },
+        {
+          "id": "frankensteins_creature",
+          "displayName": "Frankenstein's Creature",
+          "origin": "Mary Shelley's Frankenstein",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "frankensteins_creature"
+            }
+          ]
+        },
+        {
+          "id": "mary_magdalene",
+          "displayName": "Mary Magdalene",
+          "origin": "Gospel of John, Gnostic gospels",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "mary_magdalene"
+            }
+          ]
+        },
+        {
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "origin": "Wuthering Heights (Emily Bront\u00eb)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "heathcliff"
+            }
+          ]
+        },
+        {
+          "id": "isolde",
+          "displayName": "Isolde",
+          "origin": "Tristan (B\u00e9roul, Thomas of Britain, c. 12th century), Tristan und Isolde (Gottfried von Strassburg)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "isolde"
+            }
+          ]
+        },
+        {
+          "id": "moll_flanders",
+          "displayName": "Moll Flanders",
+          "origin": "Daniel Defoe, Moll Flanders",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "moll_flanders"
+            }
+          ]
+        },
+        {
+          "id": "ancient_mariner",
+          "displayName": "Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge's The Rime of the Ancient Mariner",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "ancient_mariner"
+            }
+          ]
+        },
+        {
+          "id": "helios_seducer",
+          "displayName": "Helios",
+          "origin": "Ovid / Metamorphoses",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "helios_seducer"
+            }
+          ]
+        },
+        {
+          "id": "underground_man",
+          "displayName": "The Underground Man",
+          "origin": "Notes from Underground (Fyodor Dostoevsky)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "the_underground_man"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "label": "Absurd Logic",
+      "auto_locked": "mad_hatter",
+      "candidates": [
+        {
+          "id": "mad_hatter",
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "mad_hatter"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "mad_hatter"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "mad_hatter"
+            },
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "mad_hatter"
+            }
+          ]
+        },
+        {
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "origin": "Nasreddin stories (folk tradition)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "nasreddin_hodja"
+            },
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "nasreddin"
+            }
+          ]
+        },
+        {
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong (Monkey King)",
+          "origin": "Journey to the West (Wu Cheng'en, c. 1592)",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "sun_wukong"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "sun_wukong"
+            }
+          ]
+        },
+        {
+          "id": "lewis_carroll_narrator",
+          "displayName": "The Mock Turtle",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "lewis_carroll_narrator"
+            }
+          ]
+        },
+        {
+          "id": "don_quixote",
+          "displayName": "Don Quixote",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "don_quixote"
+            }
+          ]
+        },
+        {
+          "id": "gogol_nose",
+          "displayName": "The Nose",
+          "origin": "Nikolai Gogol / The Nose",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "gogol_nose"
+            }
+          ]
+        },
+        {
+          "id": "pangloss",
+          "displayName": "Professor Pangloss",
+          "origin": "Candide (Voltaire)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "pangloss"
+            }
+          ]
+        },
+        {
+          "id": "coyote",
+          "displayName": "Coyote",
+          "origin": "Coyote tales (Native American folklore)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "coyote"
+            }
+          ]
+        },
+        {
+          "id": "baron_munchausen",
+          "displayName": "Baron Munchausen",
+          "origin": "Rudolf Erich Raspe's The Surprising Adventures of Baron Munchausen",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "baron_munchausen"
+            }
+          ]
+        },
+        {
+          "id": "dream_healer",
+          "displayName": "The White Rabbit",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "dream_healer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "label": "Clinical Detachment",
+      "auto_locked": "sherlock_holmes",
+      "candidates": [
+        {
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "origin": "A Study in Scarlet, The Adventures of Sherlock Holmes, etc. (Arthur Conan Doyle, 1887\u20131927)",
+          "model_count": 4,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "sherlock_holmes"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "sherlock_holmes"
+            },
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "sherlock_holmes"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "sherlock_holmes"
+            }
+          ]
+        },
+        {
+          "id": "dr_john_seward",
+          "displayName": "Dr. John Seward",
+          "origin": "Bram Stoker, Dracula",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "dr_john_seward"
+            }
+          ]
+        },
+        {
+          "id": "judge_bao",
+          "displayName": "Judge Bao (Bao Gong)",
+          "origin": "Bao Gong An (Cases of Judge Bao), Yuan dynasty drama, Ming dynasty fiction",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "judge_bao"
+            }
+          ]
+        },
+        {
+          "id": "dr_john_watson",
+          "displayName": "Dr. John Watson",
+          "origin": "Arthur Conan Doyle, Sherlock Holmes stories",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "dr_john_watson"
+            }
+          ]
+        },
+        {
+          "id": "dr_moreau",
+          "displayName": "Dr. Moreau",
+          "origin": "H.G. Wells' The Island of Doctor Moreau",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "dr_moreau"
+            }
+          ]
+        },
+        {
+          "id": "thucydides",
+          "displayName": "Thucydides",
+          "origin": "Thucydides / History of the Peloponnesian War",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "thucydides"
+            }
+          ]
+        },
+        {
+          "id": "victor_frankenstein",
+          "displayName": "Victor Frankenstein",
+          "origin": "Frankenstein (Mary Shelley)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "victor_frankenstein"
+            }
+          ]
+        },
+        {
+          "id": "anubis",
+          "displayName": "Anubis",
+          "origin": "Egyptian Book of the Dead (Papyrus of Ani, c. 1250 BCE), Egyptian funerary tradition",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "anubis"
+            }
+          ]
+        },
+        {
+          "id": "dr_rappaccini",
+          "displayName": "Dr. Rappaccini",
+          "origin": "Nathaniel Hawthorne, Rappaccini's Daughter",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "dr_rappaccini"
+            }
+          ]
+        },
+        {
+          "id": "dr_jekyll",
+          "displayName": "Dr. Jekyll",
+          "origin": "Robert Louis Stevenson's Strange Case of Dr Jekyll and Mr Hyde",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "dr_jekyll"
+            }
+          ]
+        },
+        {
+          "id": "prosecutor_camus",
+          "displayName": "The Prosecuting Magistrate",
+          "origin": "Franz Kafka / The Trial",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "prosecutor_camus"
+            }
+          ]
+        },
+        {
+          "id": "a_square",
+          "displayName": "A Square",
+          "origin": "Flatland: A Romance of Many Dimensions (Edwin A. Abbott)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "a_square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "label": "Probing Paradox",
+      "auto_locked": "cheshire_cat",
+      "candidates": [
+        {
+          "id": "cheshire_cat",
+          "displayName": "The Cheshire Cat",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "model_count": 3,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 2,
+              "raw_id": "cheshire_cat"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 3,
+              "raw_id": "cheshire_cat"
+            },
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 3,
+              "raw_id": "the_cheshire_cat"
+            }
+          ]
+        },
+        {
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "model_count": 2,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 1,
+              "raw_id": "mephistopheles"
+            },
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 1,
+              "raw_id": "mephistopheles"
+            }
+          ]
+        },
+        {
+          "id": "zhuangzi_narrator",
+          "displayName": "Zhuangzi (as narrator-character)",
+          "origin": "Zhuangzi (c. 3rd century BCE)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 1,
+              "raw_id": "zhuangzi_narrator"
+            }
+          ]
+        },
+        {
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "origin": "Shakespeare / Hamlet",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 1,
+              "raw_id": "hamlet"
+            }
+          ]
+        },
+        {
+          "id": "zhuangzi",
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 1,
+              "raw_id": "zhuangzi_persona"
+            }
+          ]
+        },
+        {
+          "id": "koheleth",
+          "displayName": "Koheleth (Qoheleth)",
+          "origin": "Ecclesiastes (Hebrew Bible / Tanakh)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 2,
+              "raw_id": "koheleth"
+            }
+          ]
+        },
+        {
+          "id": "loki",
+          "displayName": "Loki",
+          "origin": "Prose Edda / Poetic Edda",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "grok",
+              "voice": "VOICE-C",
+              "rank": 2,
+              "raw_id": "loki"
+            }
+          ]
+        },
+        {
+          "id": "heraclitus",
+          "displayName": "Heraclitus",
+          "origin": "Heraclitus / Fragments",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 2,
+              "raw_id": "heraclitus"
+            }
+          ]
+        },
+        {
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "origin": "Middle Eastern Folklore",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gemini",
+              "voice": "VOICE-D",
+              "rank": 2,
+              "raw_id": "nasreddin_hodja"
+            }
+          ]
+        },
+        {
+          "id": "prometheus",
+          "displayName": "Prometheus",
+          "origin": "Prometheus Bound (Aeschylus), Theogony (Hesiod)",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "claude",
+              "voice": "VOICE-E",
+              "rank": 3,
+              "raw_id": "prometheus"
+            }
+          ]
+        },
+        {
+          "id": "the_fool",
+          "displayName": "The Fool",
+          "origin": "William Shakespeare, King Lear",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "gpt",
+              "voice": "VOICE-B",
+              "rank": 3,
+              "raw_id": "the_fool"
+            }
+          ]
+        },
+        {
+          "id": "odin_grimnir",
+          "displayName": "Odin",
+          "origin": "Norse mythology / H\u00e1vam\u00e1l, Gr\u00edmnism\u00e1l",
+          "model_count": 1,
+          "proposers": [
+            {
+              "model": "deepseek",
+              "voice": "VOICE-A",
+              "rank": 3,
+              "raw_id": "odin_grimnir"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

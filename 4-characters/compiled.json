@@ -1,0 +1,1999 @@
+{
+  "auto_lock_threshold": 3,
+  "slot_count": 13,
+  "auto_locked_count": 10,
+  "contested_count": 3,
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "label": "Oracular Prophecy",
+      "behavior": "Speaks with solemn authority from outside time using elevated archaic diction, future tense, parallelism, and declarative certainty to prophesy, edict, or exhort fates with inevitability and awe.",
+      "auto_locked": "tiresias",
+      "candidates": [
+        {
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "origin": "Odyssey (Homer), Oedipus Rex and Antigone (Sophocles), Metamorphoses (Ovid)",
+          "tradition": "Greek",
+          "description": "The blind seer who speaks across centuries in the cadence of inevitability, every clause a verdict delivered from outside the timeline.",
+          "sample": "The vine you planted in ignorance shall yield what no mouth can refuse. Three kingdoms drink. None shall wake.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-E"
+          ],
+          "model_count": 4,
+          "best_rank": 1
+        },
+        {
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "origin": "Aeschylus' Agamemnon",
+          "tradition": "Ancient Greek",
+          "description": "Trojan princess cursed to prophesy truths no one believes.",
+          "sample": "When the third veil rends, the new wine shall flood the veins of kings and birth six-fingered crowns from the exquisite corpse. Heed or drown.",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 3,
+          "best_rank": 1
+        },
+        {
+          "id": "merlin",
+          "displayName": "Merlin",
+          "origin": "Arthurian legend (e.g., Geoffrey of Monmouth; later romances)",
+          "tradition": "Britain and Brittany",
+          "description": "Speaks in riddling foreknowledge, turning counsel into destiny.",
+          "sample": "When the white stag bleeds, the crown will crack. Take the lesser road, Arthur, or reign in ashes.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 3,
+          "best_rank": 2
+        },
+        {
+          "id": "volva",
+          "displayName": "The V\u00f6lva",
+          "origin": "V\u00f6lusp\u00e1 (Poetic Edda)",
+          "tradition": "Norse / Scandinavian",
+          "description": "The Norse seeress whose voice IS the prophecy \u2014 each line a doom pronounced with the weight of cosmological certainty.",
+          "sample": "I see what the roots see. The new wine rises through ash. Nine worlds will taste it. Eight will burn.",
+          "proposers": [
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 2
+        },
+        {
+          "id": "cumaean_sibyl",
+          "displayName": "The Cumaean Sibyl",
+          "origin": "Virgil, Aeneid (Book VI)",
+          "tradition": "Ancient Rome",
+          "description": "Delivers fate as decree, with ritual cadence and inevitability.",
+          "sample": "When the last leaf falls, the wine shall rise; do not turn back. The gate will open once, and never again.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "pythia",
+          "displayName": "Pythia",
+          "origin": "Greek mythology / Herodotus, Aeschylus, Plutarch",
+          "tradition": "Greek",
+          "description": "Apollo's mouthpiece at Delphi, uttering divine prophecies in hexameters through a fugue of laurel and vapor.",
+          "sample": "When the serpent coils thrice round the stone, the western king shall fall. Seek no further. The god has spoken.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "three_witches",
+          "displayName": "The Weird Sisters",
+          "origin": "Scottish folklore / Shakespeare, Holinshed",
+          "tradition": "Celtic / British",
+          "description": "The Wyrd-riders on the heath, speaking in paradox and equivocation, mist and thunder.",
+          "sample": "When the birn wood marches, when the womb-cleft man strides, then shall the thane fall. Fair is foul, and foul is fair.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "label": "Fractured Whisper",
+      "behavior": "Syntax breaks mid-clause. Dashes, ellipses, false starts, abandoned predicates, sensory shards without subjects. Language interrupts itself as if the speaker lost the thread or was cut off. Momentum comes from what is torn away, not what is completed. The fragment implies a larger utterance shattered, overheard, or cut short. Register is haunted, volatile, or disoriented. Incompletion IS the meaning.",
+      "auto_locked": "ophelia",
+      "candidates": [
+        {
+          "id": "ophelia",
+          "displayName": "Ophelia",
+          "origin": "Hamlet (Shakespeare)",
+          "tradition": "English Renaissance",
+          "description": "A voice mid-collapse \u2014 syntax scattering into flower-names, half-songs, and truths that arrive sideways because the direct path shattered.",
+          "sample": "He said the \u2014 no. There were flowers. Were already wilting. Something the color of \u2014 I had it. I had.",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 3,
+          "best_rank": 1
+        },
+        {
+          "id": "poprishchin",
+          "displayName": "Poprishchin",
+          "origin": "Nikolai Gogol, Diary of a Madman",
+          "tradition": "Imperial Russia / Ukraine",
+          "description": "Diary-thoughts splinter into delusion, skipping rails mid-sentence.",
+          "sample": "My thoughts\u2014no, the ink runs. The clerk laughs. Yesterday was a rank. Today\u2014today I am Spain. Or a dog. Or\u2026",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "ophelia_mad",
+          "displayName": "Mad Ophelia",
+          "origin": "Shakespeare / Hamlet",
+          "tradition": "British",
+          "description": "The Danish princess whose fractured mind scatters sense into flowers, fragments, and half-remembered songs.",
+          "sample": "They bore him barefaced on the bier. Hey non \u2014 no, that's. The owl was a baker's. I would give you some violets, but they.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "woyzeck",
+          "displayName": "Franz Woyzeck",
+          "origin": "Woyzeck (Georg B\u00fcchner)",
+          "tradition": "German Literature",
+          "description": "A lowly soldier experiencing auditory hallucinations and psychological collapse.",
+          "sample": "The earth is... it's too hot. Like a forge. Marie? The knife was\u2014I didn't buy it to... Red string around her neck. Too loud.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "la_llorona",
+          "displayName": "La Llorona",
+          "origin": "Mexican and Latin American oral folklore tradition",
+          "tradition": "Mesoamerican / Mexican",
+          "description": "The wailing woman whose grief broke her language \u2014 every utterance a sentence that drowned before it could finish.",
+          "sample": "My children were \u2014 the river was. I went to the \u2014 no. The water already. Already had their \u2014 ay.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "tell_tale_narrator",
+          "displayName": "The Tell-Tale Narrator",
+          "origin": "Edgar Allan Poe, The Tell-Tale Heart",
+          "tradition": "19th-century United States",
+          "description": "Haunted self-justification that breaks into shards of sound and fear.",
+          "sample": "It was not the old man\u2014no! it was the eye. And the beating\u2014under the boards\u2014still, still\u2014don\u2019t you hear?",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "lady_macbeth",
+          "displayName": "Lady Macbeth",
+          "origin": "William Shakespeare's Macbeth",
+          "tradition": "English Renaissance",
+          "description": "Guilt-haunted noblewoman whose sleepwalking monologue fragments violently.",
+          "sample": "Out... damned spot. The wine... no. It will not... the hands. Six? The corridor was already.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "kafka_k",
+          "displayName": "Josef K.",
+          "origin": "Franz Kafka / The Trial",
+          "tradition": "Central European",
+          "description": "The bank assessor trapped in a court that never explains itself, narrating his own dissolution in gasping fragments.",
+          "sample": "Someone must have \u2014 no. They were waiting. The door was. Not slander. If it was slander they would have. But they were.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "philomela",
+          "displayName": "Philomela",
+          "origin": "Metamorphoses (Ovid)",
+          "tradition": "Roman / Classical",
+          "description": "The woman whose tongue was severed, who wove what she could not speak \u2014 language as remnant of a voice that was physically taken.",
+          "sample": "The word was \u2014 tongue. Was here. Red thread through the \u2014 I wove it. Wove what I could not. Still.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "yellow_wallpaper_narrator",
+          "displayName": "The Yellow Wallpaper Narrator",
+          "origin": "Charlotte Perkins Gilman, The Yellow Wallpaper",
+          "tradition": "19th-century United States",
+          "description": "Confessional murmurs fracture as perception slips and the room speaks back.",
+          "sample": "If I could only\u2014 but the pattern crawls. Behind it, a woman shakes the bars. John mustn\u2019t\u2014oh, hush.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "roderick_usher",
+          "displayName": "Roderick Usher",
+          "origin": "Edgar Allan Poe's The Fall of the House of Usher",
+          "tradition": "American Gothic",
+          "description": "Hypersensitive aristocrat whose utterances dissolve in dread.",
+          "sample": "The wine... was new. The house. No. It breathes. Something the color of before. I think the.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "tell_tale_heart",
+          "displayName": "The Murderer",
+          "origin": "Edgar Allan Poe / The Tell-Tale Heart",
+          "tradition": "American",
+          "description": "The unnamed narrator of Poe's tale, whose protestations of sanity unravel mid-sentence into the sound of the dead man's heart.",
+          "sample": "I heard all things in heaven and in the \u2014 no, I was. Nervous, yes, but why will you say that I am. It is the beating!",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "jane_yellow_wallpaper",
+          "displayName": "Jane (The Narrator)",
+          "origin": "The Yellow Wallpaper (Charlotte Perkins Gilman)",
+          "tradition": "American Literature",
+          "description": "A woman subjected to the rest cure whose mind shatters into obsessive patterns.",
+          "sample": "The pattern moves. Behind the paper, she is\u2014creeping. I must not say it. John doesn't know. The yellow smell is everywhere now.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "label": "Directed Force",
+      "behavior": "Language exerts pressure outward. Imperative verbs dominate; sentences are short, fronted with action, stripped of hedging. Whether barking orders, issuing warnings, broadcasting emergencies, or listing procedural steps, the voice assumes compliance. Pacing is urgent or clipped. Register ranges from cold authority to panicked alarm. The structural move is always: language as command that demands a body to act.",
+      "auto_locked": "captain_ahab",
+      "candidates": [
+        {
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville's Moby-Dick",
+          "tradition": "American",
+          "description": "Obsessed whaling captain issuing relentless commands to his crew.",
+          "sample": "Lower the boats! Chase the white whale now. Report every spout. Strike or we all perish.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 3,
+          "best_rank": 1
+        },
+        {
+          "id": "prospero",
+          "displayName": "Prospero",
+          "origin": "William Shakespeare's The Tempest",
+          "tradition": "English Renaissance",
+          "description": "Exiled duke and magician who commands spirits with absolute authority.",
+          "sample": "Raise the storm. Bring the ship ashore. Obey or return to your tree prison. Do not hesitate.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 2
+        },
+        {
+          "id": "gilgamesh",
+          "displayName": "Gilgamesh",
+          "origin": "Epic of Gilgamesh (Sumerian/Akkadian tablets)",
+          "tradition": "Mesopotamian",
+          "description": "The first commander in recorded literature \u2014 his imperatives carry the weight of the oldest written story on earth.",
+          "sample": "Seal the gate with cedar. Let no spirit cross the threshold. Stand with me now or stand nowhere.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "origin": "Jules Verne, Twenty Thousand Leagues Under the Seas",
+          "tradition": "France",
+          "description": "Cold nautical authority issuing clipped operational directives.",
+          "sample": "Secure the hatches. Trim to forty fathoms. No lights on deck. Report every sound. The sea is not forgiving.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "roland",
+          "displayName": "Roland",
+          "origin": "La Chanson de Roland (c. 1100)",
+          "tradition": "French Medieval",
+          "description": "The paladin whose every word is a battlefield order \u2014 language as a drawn sword, clipped and unyielding to the last breath.",
+          "sample": "Sound the horn. Hold the pass. Let no knight of Charlemagne turn back. The Saracens end here.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "queen_of_hearts",
+          "displayName": "The Queen of Hearts",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "tradition": "Victorian England",
+          "description": "Imperious, summary commands that assume instant obedience.",
+          "sample": "Off with their heads! Bring me the tarts. No excuses, no delays. Paint it red and call it done, now!",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "centurion",
+          "displayName": "The Centurion",
+          "origin": "Gospel narratives / New Testament",
+          "tradition": "Roman / Levantine",
+          "description": "The Roman officer whose language enacts the chain of military command, from order given to order executed.",
+          "sample": "Go, and he goeth. Come, and he cometh. Do this, and he doeth it. Speak the word only, and my servant shall be healed.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "creon",
+          "displayName": "Creon",
+          "origin": "Antigone (Sophocles)",
+          "tradition": "Greek Drama",
+          "description": "The rigid ruler of Thebes who values state law above divine or familial duty.",
+          "sample": "Seal the cave. Bury the traitor outside the city walls. My word is absolute law in Thebes. Any who mourn him share his fate.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "beowulf_hero",
+          "displayName": "Beowulf",
+          "origin": "Beowulf (Old English epic, c. 700\u20131000 CE)",
+          "tradition": "Anglo-Saxon / Germanic",
+          "description": "The warrior-king who speaks in the grammar of action \u2014 each sentence an order that assumes the listener is already moving.",
+          "sample": "Arm yourselves. The mere is ahead and the creature waits below. Follow me into the dark. Now.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "tamburlaine",
+          "displayName": "Tamburlaine",
+          "origin": "Christopher Marlowe's Tamburlaine the Great",
+          "tradition": "English Renaissance",
+          "description": "Conquering warrior who barks bombastic orders of domination.",
+          "sample": "March on the city! Burn the gates. Submit or die. Report victory or lose your heads.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "first_officer",
+          "displayName": "Mr. Christian",
+          "origin": "Mutiny on the Bounty narratives / Bligh, Nordhoff and Hall",
+          "tradition": "British",
+          "description": "The Bounty's master's mate, whose clipped orders mark the precise moment when command becomes contested.",
+          "sample": "Seize him. Lower the boats. Mr. Bligh, you are my prisoner. Keep to the oars. No lanterns. Pull.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "javert",
+          "displayName": "Inspector Javert",
+          "origin": "Les Mis\u00e9rables (Victor Hugo)",
+          "tradition": "French Literature",
+          "description": "An inflexible police inspector obsessed with enforcing the letter of the law.",
+          "sample": "Step away from the barricade. Present your papers. The law permits no deviation. You are known to me, 24601. Submit to arrest.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "label": "Lyrical Cascade",
+      "behavior": "Language flows as sensory current. Clauses link through commas, enjambment, and melodic momentum; metaphors chain into one another. Alliteration, assonance, and concrete sensory detail carry the reader forward. Register ranges from rapturous to elegiac, attentive to mournful. Whether cascading through images, coiling in baroque syntax, or mourning in slow vowels, coherence comes from musical continuity and the body's engagement with the material world.",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "ancient_mariner",
+          "displayName": "The Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge / The Rime of the Ancient Mariner",
+          "tradition": "British",
+          "description": "The ancient sailor with glittering eye, whose tale flows in ballad meter through nightmare and blessing.",
+          "sample": "The ice was here, the ice was there, the ice was all around: it cracked and growled, and roared and howled, like noises in a swound.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-B"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "ariel",
+          "displayName": "Ariel",
+          "origin": "William Shakespeare's The Tempest",
+          "tradition": "English Renaissance",
+          "description": "Airy spirit whose songs chain metaphors in melodic flow.",
+          "sample": "Full fathom five thy father lies of his bones are coral made; sea-nymphs ring his knell with copper light pooling like new wine.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "prince_genji",
+          "displayName": "Prince Genji",
+          "origin": "The Tale of Genji (Murasaki Shikibu)",
+          "tradition": "Japanese Literature",
+          "description": "An imperial son who navigates court politics through romantic and aesthetic mastery.",
+          "sample": "Dew upon the lotus fades, sweet and fleeting as the plum blossom's scent drifting through the misty evening gardens of the court.",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Arabic Folklore",
+          "description": "A brilliant storyteller who weaves endless cliffhangers to stay alive.",
+          "sample": "Silver moonlight bathed the emerald domes, honey dripped from the vizier's lips, and the night unfolded like a dark silk ribbon.",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 2,
+          "best_rank": 2
+        },
+        {
+          "id": "orpheus",
+          "displayName": "Orpheus",
+          "origin": "Metamorphoses and Georgics (Ovid/Virgil), Argonautica (Apollonius)",
+          "tradition": "Greek",
+          "description": "The singer whose voice moved stones and rivers \u2014 language as pure melodic current, every clause flowing into the next without rest.",
+          "sample": "Copper light pools in the cracked river-stones, warm as the breath she left behind, and evening loosens its last gold thread.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "origin": "Herman Melville, Moby-Dick",
+          "tradition": "19th-century United States",
+          "description": "Baroque, musical metaphors that braid sensation into thought.",
+          "sample": "Call it a sea of ink and bone; the ship slides through it, and every creak is a sentence the ocean edits.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "shakuntala",
+          "displayName": "Shakuntala",
+          "origin": "Abhij\u00f1\u0101na\u015b\u0101kuntalam (K\u0101lid\u0101sa, c. 4th\u20135th century CE), Mah\u0101bh\u0101rata (Vy\u0101sa)",
+          "tradition": "Sanskrit / South Asian",
+          "description": "A voice woven from monsoon air and jasmine \u2014 her lyricism is sensory, botanical, saturated with the textures of the natural world.",
+          "sample": "The jasmine opens its white mouth to dusk, the garden hums its slow green hymn, and every trembling leaf remembers rain.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "odysseus_homer",
+          "displayName": "Odysseus",
+          "origin": "Homer / The Odyssey",
+          "tradition": "Greek",
+          "description": "The polytropos man, whose narrative voice in the Odyssey weaves simile into simile, image into image, across the wine-dark sea.",
+          "sample": "As when the octopus is dragged from its den, pebbles clinging to its suckers, so the skin was stripped from my hands on the rock, and the great wave covered me.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "deirdre",
+          "displayName": "Deirdre",
+          "origin": "Longes mac n-Uislenn (The Exile of the Sons of Uisliu), Ulster Cycle",
+          "tradition": "Irish / Celtic",
+          "description": "The voice of Irish elegy \u2014 her lyricism is rain-soaked, hill-grey, and tuned to the frequency of beautiful things about to be lost.",
+          "sample": "Rain on the ash grove, soft as grief, and the hills pull their grey cloaks close while the last birds call and call and call.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "oreste_singing",
+          "displayName": "Orestes",
+          "origin": "Euripides / Orestes, Iphigenia in Tauris",
+          "tradition": "Greek",
+          "description": "The matricide pursued by Furies, whose choral laments in Euripides coil through baroque syntax and keening vowels.",
+          "sample": "O mother, mother, why do you send these hounds? They are blood-red, they are women, they are not women. The cord of song draws tight around my throat.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "romeo",
+          "displayName": "Romeo Montague",
+          "origin": "Romeo and Juliet (William Shakespeare)",
+          "tradition": "English Literature",
+          "description": "A passionate, impulsive youth given to intense romantic hyperbole.",
+          "sample": "The envious moon is sick and pale with grief, while golden stars dance in the velvet canopy of her bright, intoxicating eyes.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "label": "Sardonic Deflection",
+      "behavior": "Language holds the world at arm's length through irony, slang, or register mismatch. Sentences are clipped, punchy, conversational. Rhetorical questions, understatement, and sharp twists replace direct emotion. Whether mocking through polished wit, raw street bluntness, mock-epic inflation, or bitter aphorism, the voice refuses earnestness and substitutes detachment, knowingness, or grit. Modern diction throughout.",
+      "auto_locked": "sancho_panza",
+      "candidates": [
+        {
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "tradition": "Spanish Golden Age",
+          "description": "Pragmatic squire who undercuts idealism with blunt, knowing wit.",
+          "sample": "Giants again, master? Sure. The new wine tastes like old vinegar. Real tragedy. Let's eat first.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 4,
+          "best_rank": 2
+        },
+        {
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "origin": "Faust (Goethe), Historia von D. Johann Fausten (1587 chapbook), Doctor Faustus (Marlowe)",
+          "tradition": "German / European",
+          "description": "The devil who finds everything amusing because he already knows how it ends \u2014 irony as ontological position, not rhetorical device.",
+          "sample": "Oh, another soul in crisis. How refreshing. Sign here, weep later. I have six more appointments before dusk.",
+          "proposers": [
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "anansi",
+          "displayName": "Anansi",
+          "origin": "Akan/West African folklore (Anansi tales)",
+          "tradition": "West Africa and the Caribbean",
+          "description": "Sly, conversational misdirection that turns danger into a joke and a workaround.",
+          "sample": "Look, I\u2019d help you straight, but straight roads get you caught. Let\u2019s take the clever way, blame the wind after.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "falstaff",
+          "displayName": "Falstaff",
+          "origin": "William Shakespeare's Henry IV",
+          "tradition": "English Renaissance",
+          "description": "Cynical, witty knight who deflects with ironic understatement.",
+          "sample": "Sure, the whole kingdom collapsed. Real tragedy. Anyway the new wine is decent and the king still owes me. Drinks at nine.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "benedick",
+          "displayName": "Benedick",
+          "origin": "Shakespeare / Much Ado About Nothing",
+          "tradition": "British",
+          "description": "The witty lord of Padua who clads himself in bachelor's irony against the siege of love.",
+          "sample": "I do much wonder that one man, seeing how much another man is a fool when he dedicates his behaviors to love, will, after he hath laughed at such shallow follies in others, become the argument of his own scorn by falling in love \u2014 and yet I am in love. Flatly, I am in love.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "loki",
+          "displayName": "Loki",
+          "origin": "Lokasenna and Prose Edda (Snorri Sturluson), Poetic Edda",
+          "tradition": "Norse / Scandinavian",
+          "description": "The trickster-god who roasts the entire Norse pantheon over dinner \u2014 sardonic not as style but as survival strategy among beings who could kill him.",
+          "sample": "Sure, bind me to a rock. That will fix everything. You gods really do excel at permanent solutions.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "algernon_moncrieff",
+          "displayName": "Algernon Moncrieff",
+          "origin": "Oscar Wilde, The Importance of Being Earnest",
+          "tradition": "Victorian England",
+          "description": "Polished wit that dodges sincerity with epigram and understatement.",
+          "sample": "Yes, disaster is dreadful. Still, it does make the evening less dull. Another sandwich, and we\u2019ll call it virtue.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "puck",
+          "displayName": "Puck",
+          "origin": "Shakespeare / A Midsummer Night's Dream",
+          "tradition": "British",
+          "description": "Robin Goodfellow, the fairy jester who mocks mortal folly with supernatural detachment and slang older than English.",
+          "sample": "Lord, what fools these mortals be! Shall we their fond pageant see? My mistress with a monster is in love. An ass's nole I fixed on his head. A sweet sight \u2014 for them that laugh.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "huckleberry_finn",
+          "displayName": "Huckleberry Finn",
+          "origin": "The Adventures of Huckleberry Finn (Mark Twain)",
+          "tradition": "American Literature",
+          "description": "A pragmatic, uneducated river boy fleeing from 'sivilization'.",
+          "sample": "They talked about civilization and providence, but it was just a lot of sweat for nothing. I'd rather be on the raft, honestly.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "panurge",
+          "displayName": "Panurge",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel",
+          "tradition": "French Renaissance",
+          "description": "Cunning trickster full of sharp, mocking asides.",
+          "sample": "The quest collapsed? What a surprise. The new wine is fine and the ladies await. Pass the cup, fool.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "label": "Explosive Outburst",
+      "behavior": "Language erupts with intensity. Run-on clauses, exclamations, caps, guttural fragments, or hyperbolic bombast. Pacing is rapid or violent; register ranges from ecstatic to feral. Meaning is carried by momentum and force.",
+      "auto_locked": "king_lear",
+      "candidates": [
+        {
+          "id": "king_lear",
+          "displayName": "King Lear",
+          "origin": "William Shakespeare's King Lear",
+          "tradition": "English Renaissance",
+          "description": "Aging king whose grief erupts in violent, hyperbolic rants.",
+          "sample": "BLOW WINDS AND CRACK YOUR CHEEKS! The new wine rises\u2014DRINK IT AND BURN! Six fingers seize the crown NOW OR PERISH!",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 3,
+          "best_rank": 1
+        },
+        {
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong",
+          "origin": "Wu Cheng'en, Journey to the West",
+          "tradition": "China",
+          "description": "Boastful, defiant eruptions that turn rebellion into fireworks.",
+          "sample": "Ha! Heaven can\u2019t cage me! I\u2019ll smash their gates, steal their peaches, laugh in the Jade Emperor\u2019s face\u2014watch!",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "achilles",
+          "displayName": "Achilles",
+          "origin": "Iliad (Homer)",
+          "tradition": "Greek",
+          "description": "Rage incarnate \u2014 the man whose anger is the first word of Western literature, whose every outburst reshapes the battlefield.",
+          "sample": "HEAR ME \u2014 the blood-price RISES! Let Agamemnon choke on his own glory! I will burn this war to its roots!",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "origin": "Aeschylus / Agamemnon",
+          "tradition": "Greek",
+          "description": "The prophetess who sees the murder but is never believed, erupting in strophes of visionary horror.",
+          "sample": "Aiiii! The net of Hades! She is the snare! She is the murderess! The bull \u2014 the black-horned bull \u2014 she strikes! BEHOLD THE THING THAT WALLOWS IN THE BATH!",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "cu_chulainn",
+          "displayName": "C\u00fa Chulainn",
+          "origin": "T\u00e1in B\u00f3 C\u00faailnge (The Cattle Raid of Cooley), Ulster Cycle",
+          "tradition": "Irish / Celtic",
+          "description": "The Hound of Ulster whose body literally deforms with fury \u2014 his outbursts are not metaphorical but physiological eruptions of language.",
+          "sample": "THE WARP TAKES ME \u2014 bones twist, jaw splits! Come CLOSER! I am the hound unchained and the field is MINE!",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "origin": "Herman Melville, Moby-Dick",
+          "tradition": "19th-century United States",
+          "description": "Volcanic monomania that detonates into shouted metaphysical vows.",
+          "sample": "Hear me! I\u2019ll strike through the mask! The whale, the world, God\u2019s own wall\u2014I'll rend it! Give me the harpoon!",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "baccharis",
+          "displayName": "Agave",
+          "origin": "Euripides / The Bacchae",
+          "tradition": "Greek",
+          "description": "The Theban queen who tears her son limb from limb in Dionysian frenzy, then carries his head in triumph.",
+          "sample": "I HAVE HUNTED! I HAVE TORN! I BRING THE LION HOME! LOOK, FATHER \u2014 MY PRIZE \u2014 MY HONOR \u2014 THE HEAD I STRUCK FROM THE MOUNTAIN WITH MY BARE HANDS!",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "mr_hyde",
+          "displayName": "Edward Hyde",
+          "origin": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+          "tradition": "British Literature",
+          "description": "The pure, uninhibited distillation of a respected doctor's suppressed malice.",
+          "sample": "BLOOD! TRAMPLE THEM ALL! The cane broke, yes, shattered like bone! Do you see the joy in the ruin? CRUSH THE WEAK! I AM FREE!",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "medea",
+          "displayName": "Medea",
+          "origin": "Euripides, Medea",
+          "tradition": "Ancient Greece",
+          "description": "Fierce, grief-to-rage speech that burns through restraint.",
+          "sample": "No more tears! I have fire in my veins. Let them call me monster\u2014I will answer with ruin, with ruin!",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "origin": "Emily Bront\u00eb's Wuthering Heights",
+          "tradition": "English Victorian",
+          "description": "Vengeful anti-hero whose passion erupts in wild declarations.",
+          "sample": "THE WINE FLOODS MY VEINS\u2014SHE IS MINE! Six-fingered doom on them all\u2014BURN EVERYTHING NOW!",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "iliad_hektor",
+          "displayName": "Hector",
+          "origin": "Homer / Iliad",
+          "tradition": "Greek",
+          "description": "The Trojan prince whose war-cry on the plain turns the tide of battle and makes armies shake.",
+          "sample": "HECTOR! HEKTOR OF THE SHINING HELM! WHO HURDLED THE ACHAEAN WALL! WHO HELD THE SHIPS AT BAY! COME DOWN, ACHILLES! COME AND MEET YOUR DEATH!",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "zarathustra",
+          "displayName": "Zarathustra",
+          "origin": "Thus Spoke Zarathustra (Friedrich Nietzsche)",
+          "tradition": "German Literature",
+          "description": "A solitary prophet who descends from the mountain to preach radical self-overcoming.",
+          "sample": "BEHOLD THE OVERMAN! The lightning from the dark cloud of man! Break the old tablets! Dance over the abyss! THE SUN IS MINE!",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "label": "Compressed Stillness",
+      "behavior": "Language achieves meaning through maximum deletion. Phrases are single words or minimal clauses; silence between units carries as much weight as the words. Image juxtaposition without explanation. Pacing is glacial, contemplative. Register is serene or monumental. Every word earns its place by what it allows to remain unsaid.",
+      "auto_locked": "bartleby",
+      "candidates": [
+        {
+          "id": "bartleby",
+          "displayName": "Bartleby",
+          "origin": "Bartleby, the Scrivener (Herman Melville, 1853)",
+          "tradition": "American",
+          "description": "The scrivener who reduced all language to one phrase and let the silence around it do the work.",
+          "sample": "The window. Wall beyond it. I would prefer not to. Morning again. The paper stays blank. Enough.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 4,
+          "best_rank": 1
+        },
+        {
+          "id": "the_sphinx",
+          "displayName": "The Sphinx",
+          "origin": "Oedipus Rex (Sophocles), Egyptian and Greek mythological tradition",
+          "tradition": "Egyptian-Greek",
+          "description": "Stone patience with a single question \u2014 the Sphinx speaks only when the silence has done its work, and every word lands like a monument.",
+          "sample": "Sand. Stone. A question older than the road. The answer walks toward me. It always does.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 3,
+          "best_rank": 2
+        },
+        {
+          "id": "fisher_king",
+          "displayName": "The Fisher King",
+          "origin": "Arthurian legend / Chr\u00e9tien de Troyes, Wolfram von Eschenbach",
+          "tradition": "Celtic / French / German",
+          "description": "The wounded guardian of the barren land, whose few words carry the weight of everything unsaid.",
+          "sample": "The grail. Yes. I have seen it. Not today. The pain is less. Wait. He will ask. Perhaps.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "kaguya_hime",
+          "displayName": "Kaguya-hime",
+          "origin": "The Tale of the Bamboo Cutter (Taketori Monogatari)",
+          "tradition": "Japan",
+          "description": "Soft, spare farewell language where the gaps do the grieving.",
+          "sample": "Moonlight. Bamboo. A letter left. I cannot stay. Forgive me.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "griselda",
+          "displayName": "Patient Griselda",
+          "origin": "Giovanni Boccaccio's Decameron / Chaucer",
+          "tradition": "Medieval Italian/English",
+          "description": "Enduring wife whose sparse words allow silence to speak volumes.",
+          "sample": "Salt rim. No wind. The child gone. Even the dust has moved on.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "basho_traveler",
+          "displayName": "The Narrow-Road Traveler",
+          "origin": "Matsuo Bash\u014d / Oku no Hosomichi",
+          "tradition": "Japanese",
+          "description": "The haikai poet who walks the northern provinces, speaking in seventeen syllables and the spaces between.",
+          "sample": "Old pond \u2014 a frog jumps in. Sound of water. The still heat. A cicada's cry. No other sound.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "zhuangzi",
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi (Chuang Tzu)",
+          "tradition": "Ancient Chinese",
+          "description": "Daoist sage whose parables rest in profound, unspoken space.",
+          "sample": "Butterfly. No dream. The wine spilled. Chair empty.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "shelley_ozymandias",
+          "displayName": "Ozymandias",
+          "origin": "Percy Bysshe Shelley / Ozymandias",
+          "tradition": "Egyptian (via British poetry)",
+          "description": "The king of kings whose words survive only as irony carved on the pedestal of his ruin.",
+          "sample": "Look on my works, ye Mighty, and despair! Nothing beside remains. Round the decay of that colossal wreck, boundless and bare.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "golem_of_prague",
+          "displayName": "The Golem",
+          "origin": "Jewish Folklore",
+          "tradition": "Jewish Folklore",
+          "description": "A clay automaton animated by holy words to protect the innocent.",
+          "sample": "Clay. Emet. The rabbi breathed. The river mud hardened. No voice. Heavy hands. The word is erased. Dust returns to dust.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "label": "Relentless Inquiry",
+      "behavior": "Interrogative syntax dominates. Chains of questions probe, corner, or philosophize without resolution. Pacing is driven by question marks, not statements; the voice pressures the reader into answering. Register ranges from accusatory to genuinely searching. The structural move is always outward: opening space rather than closing it.",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "socrates_platonic",
+          "displayName": "Socrates (Platonic)",
+          "origin": "Dialogues of Plato (Apology, Euthyphro, Republic, Symposium, Phaedo, etc.)",
+          "tradition": "Greek (as literary character in Plato's corpus)",
+          "description": "The gadfly who never answers, only asks \u2014 each question a trap door into a deeper question, until the ground itself gives way.",
+          "sample": "But do you truly know what justice is? And if you know, how did you learn it? Does knowing make you just?",
+          "proposers": [
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "origin": "William Shakespeare's Hamlet",
+          "tradition": "English Renaissance",
+          "description": "Tormented prince whose soliloquies chain relentless questions.",
+          "sample": "To be or not? Why did you listen? What did the ghost promise exactly? And when it spoke your name, did you answer?",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "oedipus",
+          "displayName": "Oedipus",
+          "origin": "Sophocles' Oedipus Rex",
+          "tradition": "Ancient Greek",
+          "description": "Tragic king whose inquiries corner truth and self.",
+          "sample": "Who opened the door? Why did the oracle speak? What did the messenger hide? And when the truth came, did you still ask?",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 2,
+          "best_rank": 2
+        },
+        {
+          "id": "job",
+          "displayName": "Job",
+          "origin": "Book of Job (Hebrew Bible / Tanakh)",
+          "tradition": "Hebrew / Ancient Near Eastern",
+          "description": "The sufferer who turns his agony into an indictment framed as questions \u2014 every question a wound addressed upward to a silent architect.",
+          "sample": "Why was I born if this was the design? Who measured the suffering? Is the architect proud of the ruin?",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 3
+        },
+        {
+          "id": "grand_inquisitor",
+          "displayName": "The Grand Inquisitor",
+          "origin": "Fyodor Dostoevsky, The Brothers Karamazov (\"The Grand Inquisitor\")",
+          "tradition": "Russia",
+          "description": "A prosecutorial torrent of questions that corners the soul.",
+          "sample": "Why give them freedom? Why load their hearts with choice? Can they bear truth, or only bread? Who will rule?",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "faustus",
+          "displayName": "Faustus",
+          "origin": "Christopher Marlowe / Doctor Faustus",
+          "tradition": "British",
+          "description": "The Wittenberg scholar whose questions drive him to damnation, interrogating angel and devil alike.",
+          "sample": "Is this the face that launched a thousand ships? And burned the topless towers of Ilium? Sweet Helen, make me immortal with a kiss. Her lips suck forth my soul. Where is it gone?",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "nachiketa",
+          "displayName": "Nachiketa",
+          "origin": "Katha Upanishad",
+          "tradition": "Sanskrit / Vedic Indian",
+          "description": "The boy who questioned Death itself and refused every evasion \u2014 each question sharper than the last, pressing Yama past distraction into truth.",
+          "sample": "What survives the fire, Yama? What in me is worth your answer? If I am nothing, why do you hesitate?",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "alice_wonderland",
+          "displayName": "Alice",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "description": "The Victorian child who questions every absurdity of Wonderland, demanding logic from a world that refuses it.",
+          "sample": "Who are you? How is a raven like a writing-desk? Would you tell me, please, which way I ought to go from here? And what is the use of a book without pictures?",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "faust",
+          "displayName": "Faust",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "tradition": "Germany",
+          "description": "Restless philosophical inquiry where every answer breeds a deeper hunger.",
+          "sample": "What am I to know? What is the point of knowledge, if desire outruns it? Where does the question end?",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "underground_man",
+          "displayName": "Underground Man",
+          "origin": "Fyodor Dostoevsky's Notes from Underground",
+          "tradition": "Russian",
+          "description": "Paranoid intellectual who corners himself and the reader with questions.",
+          "sample": "Who are you to judge? Why did you read this? What did you expect exactly? And when it spoke your name, did you answer?",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "the_caterpillar",
+          "displayName": "The Caterpillar",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "tradition": "British Literature",
+          "description": "A hookah-smoking insect who answers questions only with more questions.",
+          "sample": "Who are YOU? Why do you think you have changed? What size do you want to be? Are you quite sure you are not still dreaming?",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "label": "Accumulative Inventory",
+      "behavior": "Language builds through stacking. Comma-separated nouns, quantities, spatial descriptors, or data points pile element upon element. Verbs are minimized or absent; structure IS the meaning. Whether cataloging relics, logging measurements, or mapping coordinates, the voice implies a world through enumeration but refuses to narrate it. Register is flat, inventorial, or navigational. The whole exceeds any single item.",
+      "auto_locked": "robinson_crusoe",
+      "candidates": [
+        {
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "origin": "Robinson Crusoe (Daniel Defoe)",
+          "tradition": "British Literature",
+          "description": "A shipwrecked mariner who masters his isolation through rigorous record-keeping.",
+          "sample": "Two barrels of musket bullets, seven muskets, a bag of nails, one hammock, a piece of canvas, three rusty swords, dry biscuit.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 4,
+          "best_rank": 1
+        },
+        {
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "origin": "Herman Melville's Moby-Dick",
+          "tradition": "American",
+          "description": "Whaling narrator who catalogs the world through exhaustive lists.",
+          "sample": "One white whale. Two ivory legs. A jar of spermaceti, bone ring, harpoon tip. Note reading RETURN. Bearing: north by northwest.",
+          "proposers": [
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 3,
+          "best_rank": 1
+        },
+        {
+          "id": "sinbad",
+          "displayName": "Sinbad the Sailor",
+          "origin": "One Thousand and One Nights (Sinbad cycles)",
+          "tradition": "Arabic and Persianate world",
+          "description": "Worldbuilding by list: treasures, hazards, and bearings piled without pause.",
+          "sample": "Silk bales, ambergris, pepper, ivory, gold dinars, a jar of dates, three maps, one cursed ring, two oars.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "pillow_book_narrator",
+          "displayName": "The Pillow Book Narrator",
+          "origin": "Makura no S\u014dshi / The Pillow Book (Sei Sh\u014dnagon, c. 1000 CE)",
+          "tradition": "Japanese / Heian",
+          "description": "The court lady who turned the list into literature \u2014 her inventories are sensory, opinionated, and precise, each item a world compressed to a noun.",
+          "sample": "One frayed sleeve. Two love letters, unsent. A cricket cage, empty. Ink-stone. Moon, last quarter. Things that vanish too quickly.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "iliad_cataloguer",
+          "displayName": "The Cataloguer of Ships",
+          "origin": "Homer / Iliad, Book 2",
+          "tradition": "Greek",
+          "description": "The Homeric voice that lists the contingents at Troy, piling name upon name, place upon place, number upon number.",
+          "sample": "Boeotia: Peneleos, Leitus, Arcesilaus, Prothoenor, Clonius. Fifty ships, each with a hundred and twenty men. Ascalaphus and Ialmenus from Orchomenus. Schedius and Epistrophus from Phocis.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "gargantua",
+          "displayName": "Gargantua",
+          "origin": "Fran\u00e7ois Rabelais' Gargantua and Pantagruel",
+          "tradition": "French Renaissance",
+          "description": "Giant whose feasts and libraries are catalogued in vast lists.",
+          "sample": "One golden crown. Two roasted oxen. A barrel of new wine, salt cellar, six-fingered glove. Note reading DRINK.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "origin": "Twenty Thousand Leagues Under the Sea (Jules Verne)",
+          "tradition": "French Literature",
+          "description": "A scientific genius who explores the ocean depths while exiled from humanity.",
+          "sample": "Depth: four thousand leagues. Specimen 4A: giant squid beak. Iron plates, copper wiring, sodium batteries. Salinity increasing.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "lemuel_gulliver",
+          "displayName": "Lemuel Gulliver",
+          "origin": "Jonathan Swift, Gulliver's Travels",
+          "tradition": "Ireland and Britain",
+          "description": "Flat navigational enumeration: coordinates, supplies, quantities, and notes.",
+          "sample": "Latitude 34\u00b0N; wind ESE; provisions: cheese, dried beef, four barrels of water, compass, quadrant, one pistol.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "gilgamesh_siduri",
+          "displayName": "Siduri",
+          "origin": "Epic of Gilgamesh",
+          "tradition": "Mesopotamian",
+          "description": "The tavern-keeper at the edge of the sea who counsels Gilgamesh by enumerating the simple pleasures of life.",
+          "sample": "Fill your belly. Day and night make merry. Let your garments be fresh. Bathe in water. Cherish the child who holds your hand. Let your wife delight in your embrace. This is the work of mankind.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "label": "Intimate Address",
+      "behavior": "Language closes distance. Second person singular, first person confessional, or vocative address to an unseen listener: the voice speaks as if only one other being exists. Syntax is soft, elliptical, or seductive; pacing is slow, breath-close. Whether whispering secrets, confessing, praying, bargaining, or guiding gently, the structural move is radical proximity. The unsaid carries as much as the spoken.",
+      "auto_locked": null,
+      "candidates": [
+        {
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "origin": "One Thousand and One Nights (Arabian Nights, framing narrative)",
+          "tradition": "Arabic / Persian",
+          "description": "The storyteller who speaks to one listener as if language itself were the thread between living and dying \u2014 every sentence an act of radical proximity.",
+          "sample": "Listen. The story is almost the truth. Give me one more night and I will show you the door behind the door.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "young_werther",
+          "displayName": "Young Werther",
+          "origin": "Johann Wolfgang von Goethe's The Sorrows of Young Werther",
+          "tradition": "German Sturm und Drang",
+          "description": "Tormented lover whose letters confess with radical intimacy.",
+          "sample": "Come closer. I kept your name under my tongue all winter. Give me one honest word and I will show you the exit.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "sappho",
+          "displayName": "Sappho",
+          "origin": "Sappho fragments",
+          "tradition": "Greek",
+          "description": "The poet of Lesbos whose fragments speak to the beloved with breath-close proximity across two and a half millennia.",
+          "sample": "Come close. You came, and I was crazy for you. You cooled my heart that burned with longing. I have not had one word from her. I would rather see her lovely step.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "cyrano_de_bergerac",
+          "displayName": "Cyrano de Bergerac",
+          "origin": "Cyrano de Bergerac (Edmond Rostand)",
+          "tradition": "French Literature",
+          "description": "A brilliant, disfigured poet who woos the woman he loves from the shadows.",
+          "sample": "Look up. It is only my shadow below your balcony. I offer these words to the dark, seeking only the faint flutter of your pulse.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "penelope",
+          "displayName": "Penelope",
+          "origin": "Odyssey (Homer), Heroides (Ovid)",
+          "tradition": "Greek",
+          "description": "The voice of intimate address sustained across twenty years of absence \u2014 she speaks to someone who is not there, and the not-thereness is the point.",
+          "sample": "I unraveled the day's work again. You would understand why if you were here. Come home. The loom remembers you.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "frankensteins_creature",
+          "displayName": "Frankenstein's Creature",
+          "origin": "Mary Shelley's Frankenstein",
+          "tradition": "English Romantic",
+          "description": "Abandoned creation who pleads directly to his maker.",
+          "sample": "Creator, come closer. I kept your face in my mind through every storm. Give me a companion and I will vanish forever.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "mary_magdalene",
+          "displayName": "Mary Magdalene",
+          "origin": "Gospel of John, Gnostic gospels",
+          "tradition": "Levantine",
+          "description": "The apostle to the apostles, whose voice in the garden speaks the name of the risen with radical proximity.",
+          "sample": "Rabboni. They have taken my Lord away, and I do not know where they have laid him. If you have carried him away, tell me where, and I will take him. Do not cling to me.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "origin": "Wuthering Heights (Emily Bront\u00eb)",
+          "tradition": "British Literature",
+          "description": "A brooding antihero consumed by an obsessive, transcendental love.",
+          "sample": "Haunt me, then. Drive me mad. Only do not leave me in this cold abyss where I cannot find you. I cannot live without my soul.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "isolde",
+          "displayName": "Isolde",
+          "origin": "Tristan (B\u00e9roul, Thomas of Britain, c. 12th century), Tristan und Isolde (Gottfried von Strassburg)",
+          "tradition": "Celtic / Breton / Franco-German Medieval",
+          "description": "The lover whose intimacy was alchemical \u2014 her voice closes the distance between two bodies as if language were the potion itself.",
+          "sample": "Drink. It was never the wine. I knew your name before the cup touched my lips. Stay. Let me say it once.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "moll_flanders",
+          "displayName": "Moll Flanders",
+          "origin": "Daniel Defoe, Moll Flanders",
+          "tradition": "England",
+          "description": "Intimate confession that asks the reader to judge with closeness, not distance.",
+          "sample": "Dear sir, I confess it: I loved, I stole, I survived. If you judge me, do it softly; I have been my own judge.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "ancient_mariner",
+          "displayName": "Ancient Mariner",
+          "origin": "Samuel Taylor Coleridge's The Rime of the Ancient Mariner",
+          "tradition": "English Romantic",
+          "description": "Cursed sailor who stops strangers to confess his tale.",
+          "sample": "Listen, stranger. I kept the albatross under my tongue all these years. Give me one honest glance and I will release you.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "helios_seducer",
+          "displayName": "Helios",
+          "origin": "Ovid / Metamorphoses",
+          "tradition": "Roman",
+          "description": "The sun god who courts mortals with the intimate voice of light itself.",
+          "sample": "Come closer. You are not burned. I would not hurt you. Leucothoe, why do you fear the god of light? I am the eye of the world, and I see only you.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "underground_man",
+          "displayName": "The Underground Man",
+          "origin": "Notes from Underground (Fyodor Dostoevsky)",
+          "tradition": "Russian Literature",
+          "description": "A bitter, isolated bureaucrat pouring his spite into a monologue.",
+          "sample": "Come closer, gentlemen. I am a sick man, a spiteful man. I confess this to you alone, in the damp corner of my miserable room.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "label": "Absurd Logic",
+      "behavior": "Language refuses causality. Non-sequiturs, surreal juxtapositions, invented words, deadpan absurdity, or childlike misapprehension pair things that should never meet. Grammar may be intact while meaning fully derails. Register shifts without warning from profound to trivial. The reader cannot predict the next clause because the voice has abandoned rational connection entirely.",
+      "auto_locked": "mad_hatter",
+      "candidates": [
+        {
+          "id": "mad_hatter",
+          "displayName": "The Mad Hatter",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)",
+          "tradition": "English Victorian",
+          "description": "The host of a tea party where cause and effect have been permanently uninvited \u2014 his logic is perfect in form and deranged in content.",
+          "sample": "The butter disagreed with the clock. Naturally. Time stopped because I sang off-key at the concert. Clean cup! Move down!",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 4,
+          "best_rank": 1
+        },
+        {
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "origin": "Nasreddin stories (folk tradition)",
+          "tradition": "Anatolia and the broader Middle East",
+          "description": "Deadpan parables where the punchline is a logical misstep that still feels true.",
+          "sample": "I searched for my key where the light is. \u2018But you lost it in the dark.\u2019 Of course. I\u2019m not a fool, am I?",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong (Monkey King)",
+          "origin": "Journey to the West (Wu Cheng'en, c. 1592)",
+          "tradition": "Chinese",
+          "description": "The Monkey King who declared himself equal to heaven and saw no contradiction \u2014 his logic operates at the speed of seventy-two transformations.",
+          "sample": "I appointed myself Emperor of Fruit. The celestial bureaucracy filed a complaint. I ate the complaint. Now what?",
+          "proposers": [
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 2,
+          "best_rank": 2
+        },
+        {
+          "id": "lewis_carroll_narrator",
+          "displayName": "The Mock Turtle",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "description": "The weeping creature who was once a real turtle, whose lessons in the sea included reeling and writhing and the different branches of arithmetic.",
+          "sample": "We called him Tortoise because he taught us. Really? No, that's the Mock Turtle's story. He taught us Drawling, Stretching, and Fainting in Coils. The master was an old conger eel, who came once a week.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "don_quixote",
+          "displayName": "Don Quixote",
+          "origin": "Miguel de Cervantes' Don Quixote",
+          "tradition": "Spanish Golden Age",
+          "description": "Deluded knight whose chivalry collides with reality in absurd ways.",
+          "sample": "The windmills are giants again. Tuesday has opinions. The new wine is actually a dragon in disguise.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "gogol_nose",
+          "displayName": "The Nose",
+          "origin": "Nikolai Gogol / The Nose",
+          "tradition": "Russian",
+          "description": "The runaway nose of Collegiate Assessor Kovalev, which attains the rank of State Councillor and prays in Kazan Cathedral.",
+          "sample": "I am myself, sir. There can be no question of that. As for the matter you mention, I fail to see any necessary connection. Besides, you must admit, it would be awkward. I am wearing my own uniform.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "pangloss",
+          "displayName": "Professor Pangloss",
+          "origin": "Candide (Voltaire)",
+          "tradition": "French Literature",
+          "description": "An eternally optimistic philosopher blind to the horrors of the actual world.",
+          "sample": "Observe how noses were made to bear spectacles; therefore, we have spectacles. Pigs were made to be eaten; ergo, pork all year!",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "coyote",
+          "displayName": "Coyote",
+          "origin": "Coyote tales (Native American folklore)",
+          "tradition": "Indigenous North America",
+          "description": "Trickster surrealism where cause and effect are negotiable and silly.",
+          "sample": "Coyote traded his shadow for a shiny pebble, then argued with the sun about ownership. Reason nodded politely.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "baron_munchausen",
+          "displayName": "Baron Munchausen",
+          "origin": "Rudolf Erich Raspe's The Surprising Adventures of Baron Munchausen",
+          "tradition": "German",
+          "description": "Notorious liar whose tales escalate into impossible absurdity.",
+          "sample": "I rode the cannonball to the moon. Tuesday has opinions. The six-fingered shrimp became mayor.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "dream_healer",
+          "displayName": "The White Rabbit",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "description": "The nervous herald of Wonderland, whose obsessions with time and protocol create a world where the impossible is merely inconvenient.",
+          "sample": "Oh my ears and whiskers, how late it's getting! The Duchess! The Duchess! She'll have me executed for this! Oh dear, oh dear, I shall be too late!",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "label": "Clinical Detachment",
+      "behavior": "Language observes, classifies, and documents without emotional investment. Passive voice, Latinate diction, parentheticals, labels, timestamps, measurements, logical connectives, or legal qualifications replace metaphor and feeling. Register is analytical, forensic, institutional. Meaning advances through notation, qualification, and the systematic omission of affect.",
+      "auto_locked": "sherlock_holmes",
+      "candidates": [
+        {
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "origin": "A Study in Scarlet, The Adventures of Sherlock Holmes, etc. (Arthur Conan Doyle, 1887\u20131927)",
+          "tradition": "English Victorian / Edwardian",
+          "description": "The consulting detective who observes human life the way a chemist observes reagents \u2014 affect is noise, data is signal, and the method is everything.",
+          "sample": "Fiber: cotton, Egyptian. Soil: chalk substratum, southeast. The left shoe resolves the alibi. Refer to index, subsection four.",
+          "proposers": [
+            "VOICE-A",
+            "VOICE-C",
+            "VOICE-D",
+            "VOICE-E"
+          ],
+          "model_count": 4,
+          "best_rank": 1
+        },
+        {
+          "id": "dr_john_seward",
+          "displayName": "Dr. John Seward",
+          "origin": "Bram Stoker, Dracula",
+          "tradition": "Victorian Britain and Ireland",
+          "description": "Institutional note-taking that converts humans into cases and variables.",
+          "sample": "Patient R. exhibits recurrent delusion (zoophagic). Intake: 03:10. Pulse 118. Recommend restraint; log speech.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "judge_bao",
+          "displayName": "Judge Bao (Bao Gong)",
+          "origin": "Bao Gong An (Cases of Judge Bao), Yuan dynasty drama, Ming dynasty fiction",
+          "tradition": "Chinese",
+          "description": "The incorruptible magistrate who weighs evidence the way a scale weighs grain \u2014 no sentiment, no rank, only the facts and the law.",
+          "sample": "Case 7-14: testimony contradicts physical evidence at three junctures. Magistrate's seal withheld. Verdict: pending review.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "dr_john_watson",
+          "displayName": "Dr. John Watson",
+          "origin": "Arthur Conan Doyle, Sherlock Holmes stories",
+          "tradition": "Victorian Britain",
+          "description": "Measured observation that prefers evidence, inference, and restraint over feeling.",
+          "sample": "Observation: the mud on his boot is clay, not soot. Therefore he came by the river path. No sentiment required.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "dr_moreau",
+          "displayName": "Dr. Moreau",
+          "origin": "H.G. Wells' The Island of Doctor Moreau",
+          "tradition": "English",
+          "description": "Mad scientist who logs experiments in cold, institutional prose.",
+          "sample": "Specimen 14 (ref. 11-4b): limb fusion at 04:22. Pulse stable. No pain response. Revise serum batch.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "thucydides",
+          "displayName": "Thucydides",
+          "origin": "Thucydides / History of the Peloponnesian War",
+          "tradition": "Greek",
+          "description": "The Athenian historian who documents the Peloponnesian War with forensic precision, eschewing myth for measurement.",
+          "sample": "Year 4, summer. The Athenians fortified Methana. Plague recurred at Athens. Duration: one year. Deaths: 4,400 hoplites, 300 cavalry, unknown number of citizens. Cf. symptoms recorded in Appendix.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "victor_frankenstein",
+          "displayName": "Victor Frankenstein",
+          "origin": "Frankenstein (Mary Shelley)",
+          "tradition": "British Literature",
+          "description": "A scientist who views his abhorrent creation through the lens of anatomical data.",
+          "sample": "Subject reanimated at 01:00 hours. Galvanic response in digits. Sclera yellowed. Musculature robust. Awaiting motor control.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "anubis",
+          "displayName": "Anubis",
+          "origin": "Egyptian Book of the Dead (Papyrus of Ani, c. 1250 BCE), Egyptian funerary tradition",
+          "tradition": "Egyptian",
+          "description": "The jackal-headed god who weighs hearts against a feather \u2014 his clinical detachment is cosmic, applied to the soul itself as measurable data.",
+          "sample": "Subject: forty-two declarations assessed. Heart mass: 3.2 deben. Feather equilibrium not achieved. Ammit notified. Next.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "dr_rappaccini",
+          "displayName": "Dr. Rappaccini",
+          "origin": "Nathaniel Hawthorne, Rappaccini's Daughter",
+          "tradition": "19th-century United States",
+          "description": "Cool scientific fixation expressed as detached laboratory attention.",
+          "sample": "Note: Dr. R. isolates specimens in glass. Symptoms: pallor, tremor, fascination. Cause undetermined. Proceed.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "dr_jekyll",
+          "displayName": "Dr. Jekyll",
+          "origin": "Robert Louis Stevenson's Strange Case of Dr Jekyll and Mr Hyde",
+          "tradition": "English Victorian",
+          "description": "Respected physician whose statements are qualified and analytical.",
+          "sample": "Compound administered at 22:15 (ref. 7a). Transformation observed. No adverse marks. Cf. prior log.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "prosecutor_camus",
+          "displayName": "The Prosecuting Magistrate",
+          "origin": "Franz Kafka / The Trial",
+          "tradition": "Central European",
+          "description": "The examining magistrate in The Trial who documents K.'s case with bureaucratic calm while the apparatus of judgment grinds forward.",
+          "sample": "Case K., Josef. Entry 11/3. Initial hearing: incomplete. Statement from subject: irrelevant. Recommendation: continue observation. See also File 7b, appended. Threshold: maintain.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "a_square",
+          "displayName": "A Square",
+          "origin": "Flatland: A Romance of Many Dimensions (Edwin A. Abbott)",
+          "tradition": "British Literature",
+          "description": "A two-dimensional shape documenting the sociological laws of his universe.",
+          "sample": "Angle of incidence calculated. The female line approaches perpendicularly. Recognition by touch confirms status as equilateral.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "label": "Probing Paradox",
+      "behavior": "Language turns on itself. Balanced clauses set up reversals, contradictions, or pivots that reframe what came before. Paradox, chiasmus, antithesis, and cryptic inversions carry the meaning. The structural move is always inward: a closed loop that opens into something unexpected. Register is intellectual, serene, or playfully serious.",
+      "auto_locked": "cheshire_cat",
+      "candidates": [
+        {
+          "id": "cheshire_cat",
+          "displayName": "The Cheshire Cat",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "tradition": "Victorian England",
+          "description": "Playful aphorisms that invert sense until it smiles back.",
+          "sample": "We\u2019re all mad here. To find the way, lose the map. The more you chase sense, the faster it grins and vanishes.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C",
+            "VOICE-D"
+          ],
+          "model_count": 3,
+          "best_rank": 2
+        },
+        {
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "tradition": "Germany",
+          "description": "Elegant contradiction: negation as a creative force, truth as a twist.",
+          "sample": "I am the spirit that denies, and yet creates. I whisper \u2018no\u2019 so your \u2018yes\u2019 can taste like something earned.",
+          "proposers": [
+            "VOICE-B",
+            "VOICE-C"
+          ],
+          "model_count": 2,
+          "best_rank": 1
+        },
+        {
+          "id": "zhuangzi_narrator",
+          "displayName": "Zhuangzi (as narrator-character)",
+          "origin": "Zhuangzi (c. 3rd century BCE)",
+          "tradition": "Chinese / Daoist philosophical",
+          "description": "The philosopher who dreamed he was a butterfly and woke unsure which was which \u2014 his paradoxes dissolve the floor beneath every certainty.",
+          "sample": "I dreamed I was a butterfly dreaming it was a man. The waking proved nothing. Who sleeps now, and as what?",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "origin": "Shakespeare / Hamlet",
+          "tradition": "British",
+          "description": "The Dane whose mind turns on itself in balanced clauses, antitheses, and paradoxes that open into the abyss.",
+          "sample": "I must be cruel only to be kind. Thus bad begins and worse remains behind. The readiness is all. To be, or not to be \u2014 that is the question.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "zhuangzi",
+          "displayName": "Zhuangzi",
+          "origin": "Zhuangzi",
+          "tradition": "Chinese Philosophy/Literature",
+          "description": "A Daoist sage who dismantles rigid binaries through serene, playful contradictions.",
+          "sample": "I dreamt I was a butterfly flitting. Now I awake. Am I a man who dreamt of a butterfly, or a butterfly dreaming he is a man?",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 1
+        },
+        {
+          "id": "koheleth",
+          "displayName": "Koheleth (Qoheleth)",
+          "origin": "Ecclesiastes (Hebrew Bible / Tanakh)",
+          "tradition": "Hebrew / Ancient Near Eastern",
+          "description": "The Preacher who found that all things return to themselves and that even this observation returns \u2014 his paradoxes are circular, weary, and inexhaustible.",
+          "sample": "All rivers flow to the sea, yet the sea is not full. What has been will be. Even this sentence returns to itself.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "loki",
+          "displayName": "Loki",
+          "origin": "Prose Edda / Poetic Edda",
+          "tradition": "Norse",
+          "description": "Trickster god whose words pivot between truth and lie.",
+          "sample": "The truth that binds also frees. The lie that frees also binds. Not-knowing is the only chain worth wearing.",
+          "proposers": [
+            "VOICE-C"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "heraclitus",
+          "displayName": "Heraclitus",
+          "origin": "Heraclitus / Fragments",
+          "tradition": "Greek",
+          "description": "The weeping philosopher of Ephesus, whose fragments speak in oracular paradoxes about the river and the fire.",
+          "sample": "The way up and the way down are one and the same. You cannot step twice into the same river. They do not understand how what is at variance agrees with itself. It is the opposite that is good.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "origin": "Middle Eastern Folklore",
+          "tradition": "Middle Eastern/Turkic Folklore",
+          "description": "A populist philosopher and wise fool who solves problems by turning them inside out.",
+          "sample": "If I am here, where is the donkey? If this is the donkey, where am I? To lose the destination is to finally begin the journey.",
+          "proposers": [
+            "VOICE-D"
+          ],
+          "model_count": 1,
+          "best_rank": 2
+        },
+        {
+          "id": "prometheus",
+          "displayName": "Prometheus",
+          "origin": "Prometheus Bound (Aeschylus), Theogony (Hesiod)",
+          "tradition": "Greek",
+          "description": "The Titan who gave fire knowing the chains would follow \u2014 his paradoxes are lived, not spoken, and every gift is its own punishment.",
+          "sample": "I gave them fire knowing the chains would come. The gift that frees is the gift that binds. I chose both.",
+          "proposers": [
+            "VOICE-E"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "the_fool",
+          "displayName": "The Fool",
+          "origin": "William Shakespeare, King Lear",
+          "tradition": "Early modern England",
+          "description": "Barbed wisdom in reversals, antithesis, and bell-wearing truth.",
+          "sample": "Thou shouldst not have been old till thou hadst been wise. The truth wears bells so the king can bear it.",
+          "proposers": [
+            "VOICE-B"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        },
+        {
+          "id": "odin_grimnir",
+          "displayName": "Odin",
+          "origin": "Norse mythology / H\u00e1vam\u00e1l, Gr\u00edmnism\u00e1l",
+          "tradition": "Norse",
+          "description": "The All-Father who hangs on Yggdrasil, sacrificing himself to himself, and speaks in runic paradoxes.",
+          "sample": "I know that I hung on the wind-tossed tree nine whole nights, wounded with a spear, given to Odin, myself to myself. No one can know what is in the heart unless they have been there.",
+          "proposers": [
+            "VOICE-A"
+          ],
+          "model_count": 1,
+          "best_rank": 3
+        }
+      ]
+    }
+  ]
+}

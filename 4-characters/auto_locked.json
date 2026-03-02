@@ -1,0 +1,316 @@
+{
+  "threshold": 3,
+  "count": 10,
+  "locked": [
+    {
+      "slot_id": "SLOT-01",
+      "label": "Oracular Prophecy",
+      "id": "tiresias",
+      "displayName": "Tiresias",
+      "origin": "Odyssey (Homer), Oedipus Rex and Antigone (Sophocles), Metamorphoses (Ovid)",
+      "tradition": "Greek",
+      "description": "The blind seer who speaks across centuries in the cadence of inevitability, every clause a verdict delivered from outside the timeline.",
+      "sample": "The vine you planted in ignorance shall yield what no mouth can refuse. Three kingdoms drink. None shall wake.",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 1
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 2
+        },
+        {
+          "model": "deepseek",
+          "voice": "VOICE-A",
+          "rank": 2
+        },
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "label": "Fractured Whisper",
+      "id": "ophelia",
+      "displayName": "Ophelia",
+      "origin": "Hamlet (Shakespeare)",
+      "tradition": "English Renaissance",
+      "description": "A voice mid-collapse \u2014 syntax scattering into flower-names, half-songs, and truths that arrive sideways because the direct path shattered.",
+      "sample": "He said the \u2014 no. There were flowers. Were already wilting. Something the color of \u2014 I had it. I had.",
+      "model_count": 3,
+      "proposers": [
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 1
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "label": "Directed Force",
+      "id": "captain_ahab",
+      "displayName": "Captain Ahab",
+      "origin": "Herman Melville's Moby-Dick",
+      "tradition": "American",
+      "description": "Obsessed whaling captain issuing relentless commands to his crew.",
+      "sample": "Lower the boats! Chase the white whale now. Report every spout. Strike or we all perish.",
+      "model_count": 3,
+      "proposers": [
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "deepseek",
+          "voice": "VOICE-A",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "label": "Sardonic Deflection",
+      "id": "sancho_panza",
+      "displayName": "Sancho Panza",
+      "origin": "Miguel de Cervantes' Don Quixote",
+      "tradition": "Spanish Golden Age",
+      "description": "Pragmatic squire who undercuts idealism with blunt, knowing wit.",
+      "sample": "Giants again, master? Sure. The new wine tastes like old vinegar. Real tragedy. Let's eat first.",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 2
+        },
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 3
+        },
+        {
+          "model": "deepseek",
+          "voice": "VOICE-A",
+          "rank": 3
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "label": "Explosive Outburst",
+      "id": "king_lear",
+      "displayName": "King Lear",
+      "origin": "William Shakespeare's King Lear",
+      "tradition": "English Renaissance",
+      "description": "Aging king whose grief erupts in violent, hyperbolic rants.",
+      "sample": "BLOW WINDS AND CRACK YOUR CHEEKS! The new wine rises\u2014DRINK IT AND BURN! Six fingers seize the crown NOW OR PERISH!",
+      "model_count": 3,
+      "proposers": [
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        },
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "label": "Compressed Stillness",
+      "id": "bartleby",
+      "displayName": "Bartleby",
+      "origin": "Bartleby, the Scrivener (Herman Melville, 1853)",
+      "tradition": "American",
+      "description": "The scrivener who reduced all language to one phrase and let the silence around it do the work.",
+      "sample": "The window. Wall beyond it. I would prefer not to. Morning again. The paper stays blank. Enough.",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 1
+        },
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 1
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "label": "Accumulative Inventory",
+      "id": "robinson_crusoe",
+      "displayName": "Robinson Crusoe",
+      "origin": "Robinson Crusoe (Daniel Defoe)",
+      "tradition": "British Literature",
+      "description": "A shipwrecked mariner who masters his isolation through rigorous record-keeping.",
+      "sample": "Two barrels of musket bullets, seven muskets, a bag of nails, one hammock, a piece of canvas, three rusty swords, dry biscuit.",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        },
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 2
+        },
+        {
+          "model": "deepseek",
+          "voice": "VOICE-A",
+          "rank": 2
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "label": "Absurd Logic",
+      "id": "mad_hatter",
+      "displayName": "The Mad Hatter",
+      "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)",
+      "tradition": "English Victorian",
+      "description": "The host of a tea party where cause and effect have been permanently uninvited \u2014 his logic is perfect in form and deranged in content.",
+      "sample": "The butter disagreed with the clock. Naturally. Time stopped because I sang off-key at the concert. Clean cup! Move down!",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 1
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        },
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "label": "Clinical Detachment",
+      "id": "sherlock_holmes",
+      "displayName": "Sherlock Holmes",
+      "origin": "A Study in Scarlet, The Adventures of Sherlock Holmes, etc. (Arthur Conan Doyle, 1887\u20131927)",
+      "tradition": "English Victorian / Edwardian",
+      "description": "The consulting detective who observes human life the way a chemist observes reagents \u2014 affect is noise, data is signal, and the method is everything.",
+      "sample": "Fiber: cotton, Egyptian. Soil: chalk substratum, southeast. The left shoe resolves the alibi. Refer to index, subsection four.",
+      "model_count": 4,
+      "proposers": [
+        {
+          "model": "claude",
+          "voice": "VOICE-E",
+          "rank": 1
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 1
+        },
+        {
+          "model": "deepseek",
+          "voice": "VOICE-A",
+          "rank": 1
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "label": "Probing Paradox",
+      "id": "cheshire_cat",
+      "displayName": "The Cheshire Cat",
+      "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+      "tradition": "Victorian England",
+      "description": "Playful aphorisms that invert sense until it smiles back.",
+      "sample": "We\u2019re all mad here. To find the way, lose the map. The more you chase sense, the faster it grins and vanishes.",
+      "model_count": 3,
+      "proposers": [
+        {
+          "model": "gpt",
+          "voice": "VOICE-B",
+          "rank": 2
+        },
+        {
+          "model": "grok",
+          "voice": "VOICE-C",
+          "rank": 3
+        },
+        {
+          "model": "gemini",
+          "voice": "VOICE-D",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
