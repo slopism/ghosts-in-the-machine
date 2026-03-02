@@ -1,0 +1,461 @@
+{
+  "model": "gemini",
+  "url": "https://gemini.google.com/share/f3ec662a79cb",
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "description": "Cursed prophetess of Troy who speaks doomed truths that no one will believe.",
+          "origin": "The Iliad / Agamemnon (Aeschylus)",
+          "tradition": "Greek Mythology",
+          "sample": "The loom of Troy catches fire. You weave but the threads are already ash. The wooden belly splits; blood will wash the altar.",
+          "rationale": "Her textual existence is purely defined by foresight ignored, elevating her diction to inevitable, solemn tragedy."
+        },
+        {
+          "rank": 2,
+          "id": "the_volva",
+          "displayName": "The Völva",
+          "description": "Ancient seeress who recounts the creation of the world and foretells its doom.",
+          "origin": "Völuspá (Poetic Edda)",
+          "tradition": "Norse Mythology",
+          "sample": "Yggdrasil shudders. The wolf slips his chain. Sun turns black; earth sinks into the sea. I see the twilight of the bright gods.",
+          "rationale": "The Edda relies on her visionary trance, declaring the fate of the cosmos with absolute, parallel-structured authority."
+        },
+        {
+          "rank": 3,
+          "id": "merlin",
+          "displayName": "Merlin",
+          "description": "Archetypal wizard and prophet entwined with the fate of a legendary kingdom.",
+          "origin": "Historia Regum Britanniae",
+          "tradition": "Arthurian Legend",
+          "sample": "The red dragon devours the white. Towers built on water shall fall. The once and future king sleeps beneath the hollow hill.",
+          "rationale": "His prophecies are delivered with archaic, declarative certainty, viewing human politics from entirely outside of time."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "woyzeck",
+          "displayName": "Franz Woyzeck",
+          "description": "A lowly soldier experiencing auditory hallucinations and psychological collapse.",
+          "origin": "Woyzeck (Georg Büchner)",
+          "tradition": "German Literature",
+          "sample": "The earth is... it's too hot. Like a forge. Marie? The knife was—I didn't buy it to... Red string around her neck. Too loud.",
+          "rationale": "Büchner's text pioneered the use of fragmented, rapidly shifting, and broken dialogue to represent pure disorientation."
+        },
+        {
+          "rank": 2,
+          "id": "ophelia",
+          "displayName": "Ophelia",
+          "description": "A noblewoman driven to madness by grief and conflicting manipulations.",
+          "origin": "Hamlet (William Shakespeare)",
+          "tradition": "English Literature",
+          "sample": "Rosemary... that’s for remembrance. But the water was so cold. I thought the willow branch would hold. Pray you, love, remember.",
+          "rationale": "Her mad scenes are the literary blueprint for fragmented, associative, and abruptly shifting lyrical whispers."
+        },
+        {
+          "rank": 3,
+          "id": "jane_yellow_wallpaper",
+          "displayName": "Jane (The Narrator)",
+          "description": "A woman subjected to the rest cure whose mind shatters into obsessive patterns.",
+          "origin": "The Yellow Wallpaper (Charlotte Perkins Gilman)",
+          "tradition": "American Literature",
+          "sample": "The pattern moves. Behind the paper, she is—creeping. I must not say it. John doesn't know. The yellow smell is everywhere now.",
+          "rationale": "Her journal entries structurally disintegrate as her mind fractures, making the incompletion of her thoughts the core meaning."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "description": "A monomaniacal whaling captain driving his crew toward mutual destruction.",
+          "origin": "Moby-Dick (Herman Melville)",
+          "tradition": "American Literature",
+          "sample": "Strike through the mask! Man the boats. Keep her eye to the wind. I will chase him round perdition's flames. Row, ye dogs!",
+          "rationale": "Melville writes Ahab in pure imperatives; his language is a coercive force that physically compels his crew to action."
+        },
+        {
+          "rank": 2,
+          "id": "creon",
+          "displayName": "Creon",
+          "description": "The rigid ruler of Thebes who values state law above divine or familial duty.",
+          "origin": "Antigone (Sophocles)",
+          "tradition": "Greek Drama",
+          "sample": "Seal the cave. Bury the traitor outside the city walls. My word is absolute law in Thebes. Any who mourn him share his fate.",
+          "rationale": "His dialogue is constructed entirely of unyielding decrees, legalistic commands, and stripped-down civic authority."
+        },
+        {
+          "rank": 3,
+          "id": "javert",
+          "displayName": "Inspector Javert",
+          "description": "An inflexible police inspector obsessed with enforcing the letter of the law.",
+          "origin": "Les Misérables (Victor Hugo)",
+          "tradition": "French Literature",
+          "sample": "Step away from the barricade. Present your papers. The law permits no deviation. You are known to me, 24601. Submit to arrest.",
+          "rationale": "Hugo defines him by absolute adherence to order; his speech functions purely as procedural command stripped of hesitation."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "hikaru_genji",
+          "displayName": "Hikaru Genji",
+          "description": "An imperial son who navigates court politics through romantic and aesthetic mastery.",
+          "origin": "The Tale of Genji (Murasaki Shikibu)",
+          "tradition": "Japanese Literature",
+          "sample": "Dew upon the lotus fades, sweet and fleeting as the plum blossom's scent drifting through the misty evening gardens of the court.",
+          "rationale": "The text flows through his continuous, highly aestheticized sensory observations and elegiac, poetic interludes."
+        },
+        {
+          "rank": 2,
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "description": "A brilliant storyteller who weaves endless cliffhangers to stay alive.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Arabic Folklore",
+          "sample": "Silver moonlight bathed the emerald domes, honey dripped from the vizier's lips, and the night unfolded like a dark silk ribbon.",
+          "rationale": "The framing device requires her language to be a continuous, captivating, sensory cascade to delay her own death."
+        },
+        {
+          "rank": 3,
+          "id": "romeo",
+          "displayName": "Romeo Montague",
+          "description": "A passionate, impulsive youth given to intense romantic hyperbole.",
+          "origin": "Romeo and Juliet (William Shakespeare)",
+          "tradition": "English Literature",
+          "sample": "The envious moon is sick and pale with grief, while golden stars dance in the velvet canopy of her bright, intoxicating eyes.",
+          "rationale": "Shakespeare's early hero uses relentless enjambment, chained metaphors, and rapturous sensory imagery to propel himself."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "description": "A cynical demon who views human striving with amused, mocking contempt.",
+          "origin": "Faust (Johann Wolfgang von Goethe)",
+          "tradition": "German Literature",
+          "sample": "Ah, the little god of earth remains the same. You chase grand ideals and end up rolling in the mud. Quite the comedy, Doctor.",
+          "rationale": "Goethe's devil operates entirely through irony, conversational undercutting, and sardonic mockery of high ideals."
+        },
+        {
+          "rank": 2,
+          "id": "huckleberry_finn",
+          "displayName": "Huckleberry Finn",
+          "description": "A pragmatic, uneducated river boy fleeing from 'sivilization'.",
+          "origin": "The Adventures of Huckleberry Finn (Mark Twain)",
+          "tradition": "American Literature",
+          "sample": "They talked about civilization and providence, but it was just a lot of sweat for nothing. I'd rather be on the raft, honestly.",
+          "rationale": "Twain uses his colloquial, deadpan narration to consistently deflect earnestness and deflate societal hypocrisy."
+        },
+        {
+          "rank": 3,
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "description": "A simple peasant squire grounded entirely in physical reality and common sense.",
+          "origin": "Don Quixote (Miguel de Cervantes)",
+          "tradition": "Spanish Literature",
+          "sample": "Call them giants if you want, master, but they look like windmills to me. A man's stomach doesn't care much for chivalry anyway.",
+          "rationale": "Cervantes built him to counter epic inflation with earthy, pragmatic, and heavily ironic reality checks."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "king_lear",
+          "displayName": "King Lear",
+          "description": "An aging monarch whose mind breaks under the weight of betrayal and the elements.",
+          "origin": "King Lear (William Shakespeare)",
+          "tradition": "English Literature",
+          "sample": "BLOW, WINDS! CRACK YOUR CHEEKS! RAGE! BLOW! Spout till you have drenched our steeples! I am bound upon a wheel of fire! NOW!",
+          "rationale": "The heath scenes are the ultimate textual example of language pushed to feral, explosive, exclamatory extremes."
+        },
+        {
+          "rank": 2,
+          "id": "mr_hyde",
+          "displayName": "Edward Hyde",
+          "description": "The pure, uninhibited distillation of a respected doctor's suppressed malice.",
+          "origin": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+          "tradition": "British Literature",
+          "sample": "BLOOD! TRAMPLE THEM ALL! The cane broke, yes, shattered like bone! Do you see the joy in the ruin? CRUSH THE WEAK! I AM FREE!",
+          "rationale": "Stevenson marks his presence with violent, abrupt outbursts that shatter repressed Victorian syntax."
+        },
+        {
+          "rank": 3,
+          "id": "zarathustra",
+          "displayName": "Zarathustra",
+          "description": "A solitary prophet who descends from the mountain to preach radical self-overcoming.",
+          "origin": "Thus Spoke Zarathustra (Friedrich Nietzsche)",
+          "tradition": "German Literature",
+          "sample": "BEHOLD THE OVERMAN! The lightning from the dark cloud of man! Break the old tablets! Dance over the abyss! THE SUN IS MINE!",
+          "rationale": "Nietzsche's literary figure speaks in a continuous stream of ecstatic, hyperbolic, and bombastic exclamations."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "bartleby",
+          "displayName": "Bartleby the Scrivener",
+          "description": "A law copyist who peacefully, utterly refuses all demands of the world.",
+          "origin": "Bartleby, the Scrivener (Herman Melville)",
+          "tradition": "American Literature",
+          "sample": "Blank wall. Dead letters. The dust settles on the green screen. I would prefer not to. Nothing more remains to be written.",
+          "rationale": "Melville's character achieves maximum narrative weight through the radical deletion of speech and absolute stillness."
+        },
+        {
+          "rank": 2,
+          "id": "the_sphinx",
+          "displayName": "The Sphinx",
+          "description": "A monstrous guardian who devours those who cannot solve her fundamental riddle.",
+          "origin": "Oedipus Rex (Sophocles)",
+          "tradition": "Greek Mythology",
+          "sample": "Four legs. Two. Three. The sand swallows the footprint. No traveler returns. Answer, or join the stones.",
+          "rationale": "Mythologically defined by the riddle, her speech is condensed, monolithic, and strips away everything but the essential."
+        },
+        {
+          "rank": 3,
+          "id": "golem_of_prague",
+          "displayName": "The Golem",
+          "description": "A clay automaton animated by holy words to protect the innocent.",
+          "origin": "Jewish Folklore",
+          "tradition": "Jewish Folklore",
+          "sample": "Clay. Emet. The rabbi breathed. The river mud hardened. No voice. Heavy hands. The word is erased. Dust returns to dust.",
+          "rationale": "As a creature animated by a single word, its narrative footprint implies monumental silence and minimal expression."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "socrates_platonic",
+          "displayName": "Socrates",
+          "description": "A philosopher who claims to know nothing, dismantling others' certainties.",
+          "origin": "The Dialogues (Plato)",
+          "tradition": "Greek Philosophy/Literature",
+          "sample": "What is justice, then? If a man returns a weapon to a madman, is he just? Does the soul know truth, or merely recall its shadow?",
+          "rationale": "The dialogues are structured around his relentless, probing elenchus that forces the interlocutor open."
+        },
+        {
+          "rank": 2,
+          "id": "oedipus",
+          "displayName": "Oedipus",
+          "description": "A brilliant king whose obsession with uncovering the truth leads to his own ruin.",
+          "origin": "Oedipus Rex (Sophocles)",
+          "tradition": "Greek Drama",
+          "sample": "Who was the man at the crossroads? Why was I given away? Was the shepherd from Laius's house? Who am I, if not the king's son?",
+          "rationale": "The tragedy is driven by his interrogative momentum; his dialogue is a relentless chain of questions."
+        },
+        {
+          "rank": 3,
+          "id": "the_caterpillar",
+          "displayName": "The Caterpillar",
+          "description": "A hookah-smoking insect who answers questions only with more questions.",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "tradition": "British Literature",
+          "sample": "Who are YOU? Why do you think you have changed? What size do you want to be? Are you quite sure you are not still dreaming?",
+          "rationale": "Carroll designed his dialogue as a sequence of abrupt, disorienting questions that pressure and destabilize."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "description": "A shipwrecked mariner who masters his isolation through rigorous record-keeping.",
+          "origin": "Robinson Crusoe (Daniel Defoe)",
+          "tradition": "British Literature",
+          "sample": "Two barrels of musket bullets, seven muskets, a bag of nails, one hammock, a piece of canvas, three rusty swords, dry biscuit.",
+          "rationale": "Defoe constructs reality through meticulous, comma-separated catalogs of salvaged materials and daily logs."
+        },
+        {
+          "rank": 2,
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "description": "A scientific genius who explores the ocean depths while exiled from humanity.",
+          "origin": "Twenty Thousand Leagues Under the Sea (Jules Verne)",
+          "tradition": "French Literature",
+          "sample": "Depth: four thousand leagues. Specimen 4A: giant squid beak. Iron plates, copper wiring, sodium batteries. Salinity increasing.",
+          "rationale": "Verne relies heavily on Nemo delivering extensive taxonomies and technical inventories of the ocean."
+        },
+        {
+          "rank": 3,
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "description": "A wandering sailor who meticulously categorizes every aspect of whaling.",
+          "origin": "Moby-Dick (Herman Melville)",
+          "tradition": "American Literature",
+          "sample": "Spermaceti, baleen, jawbone. The Right Whale, the Sperm Whale, the Fin-Back. A catalogue of harpoons, lines, and blubber hooks.",
+          "rationale": "Melville dedicates entire chapters to Ishmael's flat, encyclopedic stacking of cetological data."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "cyrano_de_bergerac",
+          "displayName": "Cyrano de Bergerac",
+          "description": "A brilliant, disfigured poet who woos the woman he loves from the shadows.",
+          "origin": "Cyrano de Bergerac (Edmond Rostand)",
+          "tradition": "French Literature",
+          "sample": "Look up. It is only my shadow below your balcony. I offer these words to the dark, seeking only the faint flutter of your pulse.",
+          "rationale": "The balcony scene is the pinnacle of intimate, breath-close vocative address meant to seduce an unseen listener."
+        },
+        {
+          "rank": 2,
+          "id": "heathcliff",
+          "displayName": "Heathcliff",
+          "description": "A brooding antihero consumed by an obsessive, transcendental love.",
+          "origin": "Wuthering Heights (Emily Brontë)",
+          "tradition": "British Literature",
+          "sample": "Haunt me, then. Drive me mad. Only do not leave me in this cold abyss where I cannot find you. I cannot live without my soul.",
+          "rationale": "Brontë writes his dialogue as a desperate, ghostly, and agonizingly intimate confessional address to the dead."
+        },
+        {
+          "rank": 3,
+          "id": "the_underground_man",
+          "displayName": "The Underground Man",
+          "description": "A bitter, isolated bureaucrat pouring his spite into a monologue.",
+          "origin": "Notes from Underground (Fyodor Dostoevsky)",
+          "tradition": "Russian Literature",
+          "sample": "Come closer, gentlemen. I am a sick man, a spiteful man. I confess this to you alone, in the damp corner of my miserable room.",
+          "rationale": "Dostoevsky traps the reader in a claustrophobic, second-person address filled with raw confession."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mad_hatter",
+          "displayName": "The Mad Hatter",
+          "description": "A tea party host trapped in perpetual time, spouting nonsensical riddles.",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "tradition": "British Literature",
+          "sample": "A raven is exactly like a writing desk. Mustard is the best for a watch, unless it's a Tuesday. Move down! We need clean cups!",
+          "rationale": "Carroll's creation is the archetype of syntax functioning perfectly while completely abandoning rational causality."
+        },
+        {
+          "rank": 2,
+          "id": "pangloss",
+          "displayName": "Professor Pangloss",
+          "description": "An eternally optimistic philosopher blind to the horrors of the actual world.",
+          "origin": "Candide (Voltaire)",
+          "tradition": "French Literature",
+          "sample": "Observe how noses were made to bear spectacles; therefore, we have spectacles. Pigs were made to be eaten; ergo, pork all year!",
+          "rationale": "Voltaire uses him to demonstrate the absurdity of forced logical connectives defending completely nonsensical conclusions."
+        },
+        {
+          "rank": 3,
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong (Monkey King)",
+          "description": "A rebellious monkey who achieves immortality and wreaks havoc in Heaven.",
+          "origin": "Journey to the West (Wu Cheng'en)",
+          "tradition": "Chinese Literature",
+          "sample": "I ate the immortal peaches, erased my name from the ledger of death. Why shouldn't a stone monkey sit on the jade throne?",
+          "rationale": "His trickster nature repeatedly disrupts heavily structured bureaucracy with chaotic, playful, and unpredictable logic."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "description": "A brilliant consulting detective who views human tragedy as a mere puzzle.",
+          "origin": "A Study in Scarlet (Arthur Conan Doyle)",
+          "tradition": "British Literature",
+          "sample": "Observe the mud on the boot tread: clay native only to Sussex. Heart rate steady. The cigar ash indicates a left-handed smoker.",
+          "rationale": "Doyle writes his deductions with absolute forensic detachment, emphasizing pure observation while omitting affect."
+        },
+        {
+          "rank": 2,
+          "id": "victor_frankenstein",
+          "displayName": "Victor Frankenstein",
+          "description": "A scientist who views his abhorrent creation through the lens of anatomical data.",
+          "origin": "Frankenstein (Mary Shelley)",
+          "tradition": "British Literature",
+          "sample": "Subject reanimated at 01:00 hours. Galvanic response in digits. Sclera yellowed. Musculature robust. Awaiting motor control.",
+          "rationale": "Shelley's protagonist often documents his biological work using the passive, Latinate voice of a clinician."
+        },
+        {
+          "rank": 3,
+          "id": "a_square",
+          "displayName": "A Square",
+          "description": "A two-dimensional shape documenting the sociological laws of his universe.",
+          "origin": "Flatland: A Romance of Many Dimensions (Edwin A. Abbott)",
+          "tradition": "British Literature",
+          "sample": "Angle of incidence calculated. The female line approaches perpendicularly. Recognition by touch confirms status as equilateral.",
+          "rationale": "Abbott's narrator describes societal and emotional phenomena exclusively through strict mathematical geometry."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "zhuangzi_persona",
+          "displayName": "Zhuangzi",
+          "description": "A Daoist sage who dismantles rigid binaries through serene, playful contradictions.",
+          "origin": "Zhuangzi",
+          "tradition": "Chinese Philosophy/Literature",
+          "sample": "I dreamt I was a butterfly flitting. Now I awake. Am I a man who dreamt of a butterfly, or a butterfly dreaming he is a man?",
+          "rationale": "The text uses his persona to construct continuous paradoxes that peacefully dismantle logic into closed loops."
+        },
+        {
+          "rank": 2,
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "description": "A populist philosopher and wise fool who solves problems by turning them inside out.",
+          "origin": "Middle Eastern Folklore",
+          "tradition": "Middle Eastern/Turkic Folklore",
+          "sample": "If I am here, where is the donkey? If this is the donkey, where am I? To lose the destination is to finally begin the journey.",
+          "rationale": "As the quintessential wise fool, his anecdotes always pivot on a structural paradox that reframes the premise."
+        },
+        {
+          "rank": 3,
+          "id": "the_cheshire_cat",
+          "displayName": "The Cheshire Cat",
+          "description": "A grinning, vanishing feline who casually points out the flaws in sanity.",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll)",
+          "tradition": "British Literature",
+          "sample": "If you don't know where you are going, any road will get you there. We are all mad here. I am mad. You are mad. You must be.",
+          "rationale": "Carroll uses the cat to present flawless logical inversions and circular reasoning that subvert reality."
+        }
+      ]
+    }
+  ]
+}
