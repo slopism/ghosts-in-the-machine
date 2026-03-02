@@ -1,0 +1,461 @@
+{
+  "model": "gpt",
+  "url": "https://chatgpt.com/share/69a4d58d-de78-800c-a6ea-05198a76caeb",
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "cumaean_sibyl",
+          "displayName": "The Cumaean Sibyl",
+          "description": "Delivers fate as decree, with ritual cadence and inevitability.",
+          "origin": "Virgil, Aeneid (Book VI)",
+          "tradition": "Ancient Rome",
+          "sample": "When the last leaf falls, the wine shall rise; do not turn back. The gate will open once, and never again.",
+          "rationale": "Her canonical utterances are structured as inevitabilities and warnings, with elevated diction that naturally fits prophecy. "
+        },
+        {
+          "rank": 2,
+          "id": "merlin",
+          "displayName": "Merlin",
+          "description": "Speaks in riddling foreknowledge, turning counsel into destiny.",
+          "origin": "Arthurian legend (e.g., Geoffrey of Monmouth; later romances)",
+          "tradition": "Britain and Brittany",
+          "sample": "When the white stag bleeds, the crown will crack. Take the lesser road, Arthur, or reign in ashes.",
+          "rationale": "Arthurian texts fix Merlin as the voice that knows the end already, using edict-like foresight and solemn warning."
+        },
+        {
+          "rank": 3,
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "description": "Pronounces truth with austere authority that wounds the listener.",
+          "origin": "Sophocles, Oedipus Rex",
+          "tradition": "Ancient Greece",
+          "sample": "You ask for sight. I give you doom: the murderer you hunt is you. Flee, or know the truth will blind you.",
+          "rationale": "His lines land as unavoidable verdicts, framed in declarative certainty that turns knowledge into fate."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "poprishchin",
+          "displayName": "Poprishchin",
+          "description": "Diary-thoughts splinter into delusion, skipping rails mid-sentence.",
+          "origin": "Nikolai Gogol, Diary of a Madman",
+          "tradition": "Imperial Russia / Ukraine",
+          "sample": "My thoughts—no, the ink runs. The clerk laughs. Yesterday was a rank. Today—today I am Spain. Or a dog. Or…",
+          "rationale": "The source text is built from interrupted, self-correcting fragments where grammar collapses under obsession and paranoia."
+        },
+        {
+          "rank": 2,
+          "id": "tell_tale_narrator",
+          "displayName": "The Tell-Tale Narrator",
+          "description": "Haunted self-justification that breaks into shards of sound and fear.",
+          "origin": "Edgar Allan Poe, The Tell-Tale Heart",
+          "tradition": "19th-century United States",
+          "sample": "It was not the old man—no! it was the eye. And the beating—under the boards—still, still—don’t you hear?",
+          "rationale": "Poe’s voice pattern uses dashes, repetitions, and aborted clauses to mimic panic and a mind losing continuity."
+        },
+        {
+          "rank": 3,
+          "id": "yellow_wallpaper_narrator",
+          "displayName": "The Yellow Wallpaper Narrator",
+          "description": "Confessional murmurs fracture as perception slips and the room speaks back.",
+          "origin": "Charlotte Perkins Gilman, The Yellow Wallpaper",
+          "tradition": "19th-century United States",
+          "sample": "If I could only— but the pattern crawls. Behind it, a woman shakes the bars. John mustn’t—oh, hush.",
+          "rationale": "The text’s power comes from sentences that trail off, restart, and imply what cannot be safely said, making incompletion the meaning."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "captain_nemo",
+          "displayName": "Captain Nemo",
+          "description": "Cold nautical authority issuing clipped operational directives.",
+          "origin": "Jules Verne, Twenty Thousand Leagues Under the Seas",
+          "tradition": "France",
+          "sample": "Secure the hatches. Trim to forty fathoms. No lights on deck. Report every sound. The sea is not forgiving.",
+          "rationale": "Verne’s captain speaks in procedural imperatives and constraints, a natural template for command-language under pressure."
+        },
+        {
+          "rank": 2,
+          "id": "queen_of_hearts",
+          "displayName": "The Queen of Hearts",
+          "description": "Imperious, summary commands that assume instant obedience.",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "tradition": "Victorian England",
+          "sample": "Off with their heads! Bring me the tarts. No excuses, no delays. Paint it red and call it done, now!",
+          "rationale": "Her repeated imperative pattern ('Off with…') is a distilled command posture, blunt authority with no hedging."
+        },
+        {
+          "rank": 3,
+          "id": "prospero",
+          "displayName": "Prospero",
+          "description": "Magisterial control that turns speech into ritual instruction.",
+          "origin": "William Shakespeare, The Tempest",
+          "tradition": "Early modern England",
+          "sample": "Be silent. Draw the circle. Obey my word, or the storm returns. Release the spirit only when I command.",
+          "rationale": "His voice reliably converts intent into orders and constraints, treating language as the mechanism that forces reality to comply."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "description": "Baroque, musical metaphors that braid sensation into thought.",
+          "origin": "Herman Melville, Moby-Dick",
+          "tradition": "19th-century United States",
+          "sample": "Call it a sea of ink and bone; the ship slides through it, and every creak is a sentence the ocean edits.",
+          "rationale": "Melville’s narrator sustains long, flowing image-chains where rhythm and metaphor do the work of argument and feeling."
+        },
+        {
+          "rank": 2,
+          "id": "ancient_mariner",
+          "displayName": "The Ancient Mariner",
+          "description": "Hypnotic sea-vision in cascading clauses and haunting imagery.",
+          "origin": "Samuel Taylor Coleridge, The Rime of the Ancient Mariner",
+          "tradition": "Romantic England",
+          "sample": "Bright water, slimy things, and moonlight like a silver wound; I bless them unaware, and the curse loosens.",
+          "rationale": "His voice advances by incantatory image-flow, binding meaning through sound and sensory continuity rather than plain exposition."
+        },
+        {
+          "rank": 3,
+          "id": "ariel",
+          "displayName": "Ariel",
+          "description": "Air-and-water lyricism that carries meaning on melody and texture.",
+          "origin": "William Shakespeare, The Tempest",
+          "tradition": "Early modern England",
+          "sample": "Where the wave combs the sand, I sing you through salt-air and fern-light, till your heavy sorrow turns to foam.",
+          "rationale": "Ariel’s speech is naturally enjambed and songlike, with concrete sensory detail linked by musical momentum."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "anansi",
+          "displayName": "Anansi",
+          "description": "Sly, conversational misdirection that turns danger into a joke and a workaround.",
+          "origin": "Akan/West African folklore (Anansi tales)",
+          "tradition": "West Africa and the Caribbean",
+          "sample": "Look, I’d help you straight, but straight roads get you caught. Let’s take the clever way, blame the wind after.",
+          "rationale": "Anansi’s core textual pattern is deflection under threat: humor, register-shifts, and clever sidesteps that refuse earnestness."
+        },
+        {
+          "rank": 2,
+          "id": "algernon_moncrieff",
+          "displayName": "Algernon Moncrieff",
+          "description": "Polished wit that dodges sincerity with epigram and understatement.",
+          "origin": "Oscar Wilde, The Importance of Being Earnest",
+          "tradition": "Victorian England",
+          "sample": "Yes, disaster is dreadful. Still, it does make the evening less dull. Another sandwich, and we’ll call it virtue.",
+          "rationale": "Wilde’s dialogue trains a crisp irony engine: the sentence turns away from emotion into a sharpened, social punchline."
+        },
+        {
+          "rank": 3,
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "description": "Earthy pragmatism that punctures grand claims with dry common sense.",
+          "origin": "Miguel de Cervantes, Don Quixote",
+          "tradition": "Spain",
+          "sample": "My lord sees giants; I see windmills, and a bruised backside. But sure, let’s charge. Fortune loves fools, they say.",
+          "rationale": "Sancho’s voice pattern is the deflating aside, using humor and proverb-like turns to keep distance from idealism and drama."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong",
+          "description": "Boastful, defiant eruptions that turn rebellion into fireworks.",
+          "origin": "Wu Cheng'en, Journey to the West",
+          "tradition": "China",
+          "sample": "Ha! Heaven can’t cage me! I’ll smash their gates, steal their peaches, laugh in the Jade Emperor’s face—watch!",
+          "rationale": "His speech is kinetic and hyperbolic, powered by taunt, brag, and sudden escalation: meaning carried by force and velocity."
+        },
+        {
+          "rank": 2,
+          "id": "captain_ahab",
+          "displayName": "Captain Ahab",
+          "description": "Volcanic monomania that detonates into shouted metaphysical vows.",
+          "origin": "Herman Melville, Moby-Dick",
+          "tradition": "19th-century United States",
+          "sample": "Hear me! I’ll strike through the mask! The whale, the world, God’s own wall—I'll rend it! Give me the harpoon!",
+          "rationale": "Ahab’s signature is the escalating oath: exclamation, repetition, and cosmic overreach that makes the sentence hit like a harpoon."
+        },
+        {
+          "rank": 3,
+          "id": "medea",
+          "displayName": "Medea",
+          "description": "Fierce, grief-to-rage speech that burns through restraint.",
+          "origin": "Euripides, Medea",
+          "tradition": "Ancient Greece",
+          "sample": "No more tears! I have fire in my veins. Let them call me monster—I will answer with ruin, with ruin!",
+          "rationale": "Her rhetoric surges in hot bursts and reiterated threats, using intensity and momentum more than measured argument."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "bartleby",
+          "displayName": "Bartleby",
+          "description": "Minimal clauses that create a vast silence the reader must inhabit.",
+          "origin": "Herman Melville, Bartleby, the Scrivener",
+          "tradition": "19th-century United States",
+          "sample": "I would prefer not to. The page waits. The wall is blank. So am I.",
+          "rationale": "Bartleby’s hallmark is maximal deletion: a few plain words, repeated, that carry weight through what they refuse to say."
+        },
+        {
+          "rank": 2,
+          "id": "kaguya_hime",
+          "displayName": "Kaguya-hime",
+          "description": "Soft, spare farewell language where the gaps do the grieving.",
+          "origin": "The Tale of the Bamboo Cutter (Taketori Monogatari)",
+          "tradition": "Japan",
+          "sample": "Moonlight. Bamboo. A letter left. I cannot stay. Forgive me.",
+          "rationale": "Her story’s emotional force often arrives through restrained, brief utterances, letting implication and silence carry the scene."
+        },
+        {
+          "rank": 3,
+          "id": "the_sphinx",
+          "displayName": "The Sphinx",
+          "description": "Riddle-speech reduced to essentials: question, condition, consequence.",
+          "origin": "Greek myth (Sphinx episode in Oedipus tradition)",
+          "tradition": "Ancient Greece",
+          "sample": "Four legs, two, then three. Answer, or break. I do not repeat myself.",
+          "rationale": "The Sphinx’s voice is compressed to the bare mechanism of meaning, where each word is structural and nothing is ornamental."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "grand_inquisitor",
+          "displayName": "The Grand Inquisitor",
+          "description": "A prosecutorial torrent of questions that corners the soul.",
+          "origin": "Fyodor Dostoevsky, The Brothers Karamazov (\"The Grand Inquisitor\")",
+          "tradition": "Russia",
+          "sample": "Why give them freedom? Why load their hearts with choice? Can they bear truth, or only bread? Who will rule?",
+          "rationale": "The monologue is built as a relentless interrogative pressure system, using questions to dominate without ever resolving them."
+        },
+        {
+          "rank": 2,
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "description": "Existential questioning that accelerates into self-implication.",
+          "origin": "William Shakespeare, Hamlet",
+          "tradition": "Early modern England",
+          "sample": "To act, or rot? Why does the ghost demand blood? What is a man, if his best part is sleep? Who’s there?",
+          "rationale": "His voice naturally chains questions to pry open motive, identity, and action, advancing by doubt rather than declaration."
+        },
+        {
+          "rank": 3,
+          "id": "faust",
+          "displayName": "Faust",
+          "description": "Restless philosophical inquiry where every answer breeds a deeper hunger.",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "tradition": "Germany",
+          "sample": "What am I to know? What is the point of knowledge, if desire outruns it? Where does the question end?",
+          "rationale": "Faust’s textual imprint is question-driven striving: interrogatives as propulsion, searching that refuses closure."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sinbad",
+          "displayName": "Sinbad the Sailor",
+          "description": "Worldbuilding by list: treasures, hazards, and bearings piled without pause.",
+          "origin": "One Thousand and One Nights (Sinbad cycles)",
+          "tradition": "Arabic and Persianate world",
+          "sample": "Silk bales, ambergris, pepper, ivory, gold dinars, a jar of dates, three maps, one cursed ring, two oars.",
+          "rationale": "The Sinbad tales repeatedly conjure scale through enumerated goods and marvels, letting accumulation imply narrative weight."
+        },
+        {
+          "rank": 2,
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "description": "Practical cataloguing that turns survival into an itemized ledger.",
+          "origin": "Daniel Defoe, Robinson Crusoe",
+          "tradition": "England",
+          "sample": "Gun, powder, hatchet, sailcloth, biscuit, rum. Two goats penned. One canoe half-cut. Count the nails: 61.",
+          "rationale": "Crusoe’s voice is famous for lists of provisions, tools, counts, and measures, where inventory becomes meaning and story."
+        },
+        {
+          "rank": 3,
+          "id": "lemuel_gulliver",
+          "displayName": "Lemuel Gulliver",
+          "description": "Flat navigational enumeration: coordinates, supplies, quantities, and notes.",
+          "origin": "Jonathan Swift, Gulliver's Travels",
+          "tradition": "Ireland and Britain",
+          "sample": "Latitude 34°N; wind ESE; provisions: cheese, dried beef, four barrels of water, compass, quadrant, one pistol.",
+          "rationale": "Swift’s travel persona often advances by data-like stacking, using measured listing to imply an entire world-view."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "description": "Breath-close persuasion that treats speech as a bargain for life.",
+          "origin": "One Thousand and One Nights",
+          "tradition": "Arabic and Persianate world",
+          "sample": "My king, listen. Let my story buy us one more night. If you spare a page, I will spare your heart.",
+          "rationale": "Her frame narrative is intimate address under mortal stakes: second-person closeness, soft control, and secret-keeping cadence."
+        },
+        {
+          "rank": 2,
+          "id": "werther",
+          "displayName": "Werther",
+          "description": "Confessional letters that press directly into the beloved listener.",
+          "origin": "Johann Wolfgang von Goethe, The Sorrows of Young Werther",
+          "tradition": "Germany",
+          "sample": "You, Lotte, you. I write and burn and write again. Tell me: did you ever feel joy sharpen into pain like this?",
+          "rationale": "Werther’s epistolary voice is pure proximity: direct address, emotional nakedness, and ellipsis-as-breath."
+        },
+        {
+          "rank": 3,
+          "id": "moll_flanders",
+          "displayName": "Moll Flanders",
+          "description": "Intimate confession that asks the reader to judge with closeness, not distance.",
+          "origin": "Daniel Defoe, Moll Flanders",
+          "tradition": "England",
+          "sample": "Dear sir, I confess it: I loved, I stole, I survived. If you judge me, do it softly; I have been my own judge.",
+          "rationale": "The narrative voice is a sustained private disclosure, structured as a personal appeal and self-accounting."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "nasreddin_hodja",
+          "displayName": "Nasreddin Hodja",
+          "description": "Deadpan parables where the punchline is a logical misstep that still feels true.",
+          "origin": "Nasreddin stories (folk tradition)",
+          "tradition": "Anatolia and the broader Middle East",
+          "sample": "I searched for my key where the light is. ‘But you lost it in the dark.’ Of course. I’m not a fool, am I?",
+          "rationale": "His tales are built from absurd premises delivered as plain reasoning, making non-sequitur logic sound inevitable."
+        },
+        {
+          "rank": 2,
+          "id": "mad_hatter",
+          "displayName": "The Mad Hatter",
+          "description": "Polite nonsense with intact grammar and derailed meaning.",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "tradition": "Victorian England",
+          "sample": "Time’s sulking again, so tea is forever. Pour your hat into the cup, please. Logic’s asleep under the saucer.",
+          "rationale": "Carroll’s Hatter speaks in syntactically correct absurdity, with abrupt register flips and causality-free pivots."
+        },
+        {
+          "rank": 3,
+          "id": "coyote",
+          "displayName": "Coyote",
+          "description": "Trickster surrealism where cause and effect are negotiable and silly.",
+          "origin": "Coyote tales (Native American folklore)",
+          "tradition": "Indigenous North America",
+          "sample": "Coyote traded his shadow for a shiny pebble, then argued with the sun about ownership. Reason nodded politely.",
+          "rationale": "Coyote’s voice naturally produces impossible bargains and sideways ‘reason,’ sustaining absurd logic without explanation."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "dr_john_seward",
+          "displayName": "Dr. John Seward",
+          "description": "Institutional note-taking that converts humans into cases and variables.",
+          "origin": "Bram Stoker, Dracula",
+          "tradition": "Victorian Britain and Ireland",
+          "sample": "Patient R. exhibits recurrent delusion (zoophagic). Intake: 03:10. Pulse 118. Recommend restraint; log speech.",
+          "rationale": "Seward’s diary entries are already formatted as clinical observations, with timestamps, symptoms, and affect stripped away."
+        },
+        {
+          "rank": 2,
+          "id": "dr_john_watson",
+          "displayName": "Dr. John Watson",
+          "description": "Measured observation that prefers evidence, inference, and restraint over feeling.",
+          "origin": "Arthur Conan Doyle, Sherlock Holmes stories",
+          "tradition": "Victorian Britain",
+          "sample": "Observation: the mud on his boot is clay, not soot. Therefore he came by the river path. No sentiment required.",
+          "rationale": "Watson reliably frames scenes as data for deduction, using plain diagnostic description and causal connectives."
+        },
+        {
+          "rank": 3,
+          "id": "dr_rappaccini",
+          "displayName": "Dr. Rappaccini",
+          "description": "Cool scientific fixation expressed as detached laboratory attention.",
+          "origin": "Nathaniel Hawthorne, Rappaccini's Daughter",
+          "tradition": "19th-century United States",
+          "sample": "Note: Dr. R. isolates specimens in glass. Symptoms: pallor, tremor, fascination. Cause undetermined. Proceed.",
+          "rationale": "Hawthorne’s scientist persona speaks in observational, specimen-oriented language that suppresses affect in favor of classification."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "description": "Elegant contradiction: negation as a creative force, truth as a twist.",
+          "origin": "Johann Wolfgang von Goethe, Faust",
+          "tradition": "Germany",
+          "sample": "I am the spirit that denies, and yet creates. I whisper ‘no’ so your ‘yes’ can taste like something earned.",
+          "rationale": "His signature rhetoric is the balanced reversal, making paradox feel like the only honest logic in the room."
+        },
+        {
+          "rank": 2,
+          "id": "cheshire_cat",
+          "displayName": "The Cheshire Cat",
+          "description": "Playful aphorisms that invert sense until it smiles back.",
+          "origin": "Lewis Carroll, Alice's Adventures in Wonderland",
+          "tradition": "Victorian England",
+          "sample": "We’re all mad here. To find the way, lose the map. The more you chase sense, the faster it grins and vanishes.",
+          "rationale": "The Cat’s voice is built from neat inversions and smiling contradictions that loop back to reframe the line before."
+        },
+        {
+          "rank": 3,
+          "id": "the_fool",
+          "displayName": "The Fool",
+          "description": "Barbed wisdom in reversals, antithesis, and bell-wearing truth.",
+          "origin": "William Shakespeare, King Lear",
+          "tradition": "Early modern England",
+          "sample": "Thou shouldst not have been old till thou hadst been wise. The truth wears bells so the king can bear it.",
+          "rationale": "The Fool’s imprint is aphoristic paradox: chiasmus-like turns that say two opposite things to reveal a third."
+        }
+      ]
+    }
+  ]
+}
