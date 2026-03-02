@@ -1,1 +1,27 @@
-{"model": "gpt", "url": "", "elections": []}
+{
+    "model": "gpt",
+    "url": "https://chatgpt.com/share/69a4dcdc-88b4-800c-bbd1-a314bc7975c2",
+    "elections": [
+        {
+            "slot_id": "SLOT-04",
+            "winner": "shakuntala",
+            "rationale": "Best match to “sensory current” lyricism: the sample is already a comma-linked flow of botanical detail (“jasmine… garden hums… trembling leaf remembers rain”), with musical continuity and embodied texture. At 128 chars, this posture stays legible because it reliably defaults to saturated natural imagery rather than narrative exposition. It also injects a South Asian lyrical register that the locked roster lacks. ",
+            "runner_up": "deirdre",
+            "runner_up_rationale": "Strong elegiac cascade: rain-soaked imagery and incantatory repetition (“call and call and call”) clearly signal mournful musical continuity. Slightly narrower emotional band (mostly lament) and less sensorial range than Shakuntala’s botanical saturation, but still highly distinctive and non-overlapping with the locked voices. "
+        },
+        {
+            "slot_id": "SLOT-08",
+            "winner": "grand_inquisitor",
+            "rationale": "The sample demonstrates relentless inquiry as pressure, not curiosity: a prosecutorial barrage of “Why…?” that moralizes and corners without resolving. This is cleanly distinguishable from Cheshire Cat’s playful paradox and Holmes’s declarative analysis because the propulsion is accusation-by-question. Adds a Russian theological-political interrogation texture to an otherwise Anglo-heavy roster. ",
+            "runner_up": "socrates_platonic",
+            "runner_up_rationale": "Canonical interrogation engine: chained definitional questions that destabilize assumptions. Loses on 128-char distinctness because it can read as generic “philosopher questioning” and risks partial overlap with the roster’s existing “Probing Paradox” slot, whereas the Grand Inquisitor’s rhetorical prosecution is more unmistakable. "
+        },
+        {
+            "slot_id": "SLOT-10",
+            "winner": "scheherazade",
+            "rationale": "Radical proximity with stakes: direct vocative (“Listen.”), bargaining for continuation (“one more night”), and insinuated subtext (“door behind the door”). The intimacy is structural (one listener, one chance) and the unsaid carries weight, which reads clearly at 128 chars. Also adds a Middle Eastern narrative-seductive texture absent from the locked roster. ",
+            "runner_up": "penelope",
+            "runner_up_rationale": "Intimacy through absence: second-person address anchored by the loom motif makes closeness feel domestic and patient rather than seductive or pleading. Slightly less instantly recognizable at 128 unless the epistolary cadence is pushed harder, but it’s a distinct kind of proximity that doesn’t duplicate any locked voice. "
+        }
+    ]
+}
