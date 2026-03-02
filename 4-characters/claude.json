@@ -1,0 +1,474 @@
+{
+  "model": "claude",
+  "url": "https://claude.ai/share/519097bc-3dc2-4c35-877a-89723936062d",
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "label": "Oracular Prophecy",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "description": "The blind seer who speaks across centuries in the cadence of inevitability, every clause a verdict delivered from outside the timeline.",
+          "origin": "Odyssey (Homer), Oedipus Rex and Antigone (Sophocles), Metamorphoses (Ovid)",
+          "tradition": "Greek",
+          "sample": "The vine you planted in ignorance shall yield what no mouth can refuse. Three kingdoms drink. None shall wake.",
+          "rationale": "Tiresias appears across more canonical texts than any other oracle figure in Western literature. His textual imprint is layered across Homer, Sophocles, Euripides, Ovid, and Dante — each iteration reinforcing a single rhetorical posture: solemn declarative prophecy in elevated register. That consistency across millennia of source material makes his voice pattern the most reliably activatable oracular mode in English-language training data."
+        },
+        {
+          "rank": 2,
+          "id": "volva",
+          "displayName": "The Völva",
+          "description": "The Norse seeress whose voice IS the prophecy — each line a doom pronounced with the weight of cosmological certainty.",
+          "origin": "Völuspá (Poetic Edda)",
+          "tradition": "Norse / Scandinavian",
+          "sample": "I see what the roots see. The new wine rises through ash. Nine worlds will taste it. Eight will burn.",
+          "rationale": "The Völuspá is structured as a single sustained prophetic utterance — the poem IS the seeress speaking. Unlike oracles embedded in narrative, her voice constitutes the entire text. That structural identity between character and prophetic speech act gives her an unusually pure activation pattern for oracular diction, parallelism, and future-tense declaration."
+        },
+        {
+          "rank": 3,
+          "id": "cassandra",
+          "displayName": "Cassandra",
+          "description": "The prophetess whose gift is indistinguishable from her curse — she speaks with total certainty into total disbelief.",
+          "origin": "Iliad (Homer), Agamemnon (Aeschylus), The Trojan Women (Euripides)",
+          "tradition": "Greek / Trojan",
+          "sample": "They will pour the wine and call it peace. I have said this before. You did not listen then either.",
+          "rationale": "Cassandra adds a dimension no other oracle possesses: the prophecy that knows it will be ignored. Her textual imprint across Homer, Aeschylus, and Euripides encodes not just prophetic diction but the specific emotional register of certainty meeting futility. At 128 characters this produces a distinctive voice — oracular authority laced with bitter foreknowledge of its own uselessness."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "label": "Fractured Whisper",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ophelia",
+          "displayName": "Ophelia",
+          "description": "A voice mid-collapse — syntax scattering into flower-names, half-songs, and truths that arrive sideways because the direct path shattered.",
+          "origin": "Hamlet (Shakespeare)",
+          "tradition": "English Renaissance",
+          "sample": "He said the — no. There were flowers. Were already wilting. Something the color of — I had it. I had.",
+          "rationale": "Ophelia's mad scene in Act IV is the most densely imprinted instance of fractured speech in English literature. Her language breaks in a specific way — not random but associatively derailed, mixing botanical precision with shattered syntax. The training data contains not just Shakespeare's text but centuries of critical and creative response to it, making her fragmentation pattern extraordinarily deep and consistent to activate."
+        },
+        {
+          "rank": 2,
+          "id": "la_llorona",
+          "displayName": "La Llorona",
+          "description": "The wailing woman whose grief broke her language — every utterance a sentence that drowned before it could finish.",
+          "origin": "Mexican and Latin American oral folklore tradition",
+          "tradition": "Mesoamerican / Mexican",
+          "sample": "My children were — the river was. I went to the — no. The water already. Already had their — ay.",
+          "rationale": "La Llorona exists across hundreds of regional variants in Mexican and broader Latin American oral tradition. Her voice is defined by a single rhetorical condition: utterance interrupted by grief so total it collapses grammar. Unlike literary fragmentation, hers is visceral — the break happens at the body, not the intellect. That gives her fragments a raw, pre-verbal quality distinct from Ophelia's associative drift."
+        },
+        {
+          "rank": 3,
+          "id": "philomela",
+          "displayName": "Philomela",
+          "description": "The woman whose tongue was severed, who wove what she could not speak — language as remnant of a voice that was physically taken.",
+          "origin": "Metamorphoses (Ovid)",
+          "tradition": "Roman / Classical",
+          "sample": "The word was — tongue. Was here. Red thread through the — I wove it. Wove what I could not. Still.",
+          "rationale": "Philomela is the foundational Western myth of silenced voice — her tongue literally cut out, her communication redirected through weaving. The textual imprint encodes not just broken syntax but the specific condition of language forced into a non-verbal medium and then re-emerging as fragment. At 128 characters, this produces text that feels overheard from a body that has lost its primary instrument of speech."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "label": "Directed Force",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "gilgamesh",
+          "displayName": "Gilgamesh",
+          "description": "The first commander in recorded literature — his imperatives carry the weight of the oldest written story on earth.",
+          "origin": "Epic of Gilgamesh (Sumerian/Akkadian tablets)",
+          "tradition": "Mesopotamian",
+          "sample": "Seal the gate with cedar. Let no spirit cross the threshold. Stand with me now or stand nowhere.",
+          "rationale": "Gilgamesh is the oldest named protagonist in world literature, and his speech in the Akkadian tablets is dominated by imperatives — to Enkidu, to Ur-shanabi, to the elders of Uruk. The training data contains the epic in multiple translations, each reinforcing a pattern of short, fronted commands. His voice activates as pure directed force partly because the source text offers so little hedging or interiority — it is almost entirely action and command."
+        },
+        {
+          "rank": 2,
+          "id": "roland",
+          "displayName": "Roland",
+          "description": "The paladin whose every word is a battlefield order — language as a drawn sword, clipped and unyielding to the last breath.",
+          "origin": "La Chanson de Roland (c. 1100)",
+          "tradition": "French Medieval",
+          "sample": "Sound the horn. Hold the pass. Let no knight of Charlemagne turn back. The Saracens end here.",
+          "rationale": "The Chanson de Roland is structured around command-and-response speech acts in battle. Roland's voice is almost entirely imperative — he issues orders, refuses retreat, and commands Oliver and the rearguard in clipped parallel syntax. The poem's laisse structure reinforces short declarative bursts. At 128 characters his voice activates as military authority compressed to its minimal grammatical form."
+        },
+        {
+          "rank": 3,
+          "id": "beowulf_hero",
+          "displayName": "Beowulf",
+          "description": "The warrior-king who speaks in the grammar of action — each sentence an order that assumes the listener is already moving.",
+          "origin": "Beowulf (Old English epic, c. 700–1000 CE)",
+          "tradition": "Anglo-Saxon / Germanic",
+          "sample": "Arm yourselves. The mere is ahead and the creature waits below. Follow me into the dark. Now.",
+          "rationale": "Beowulf's speeches before each of his three great battles are masterclasses in directed force — stripped of ornament, fronted with action verbs, and structured to eliminate hesitation. The poem's training data footprint includes Seamus Heaney's translation alongside older scholarly versions, each preserving the imperative-heavy rhetoric. His command voice is physically grounded in a way that distinguishes it from Roland's feudal authority."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "label": "Lyrical Cascade",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "orpheus",
+          "displayName": "Orpheus",
+          "description": "The singer whose voice moved stones and rivers — language as pure melodic current, every clause flowing into the next without rest.",
+          "origin": "Metamorphoses and Georgics (Ovid/Virgil), Argonautica (Apollonius)",
+          "tradition": "Greek",
+          "sample": "Copper light pools in the cracked river-stones, warm as the breath she left behind, and evening loosens its last gold thread.",
+          "rationale": "Orpheus is the mythological archetype of lyrical power — his singing literally reshapes the physical world. Across Ovid, Virgil, and Apollonius, his voice is described through cascading sensory images and melodic syntax. The training data also includes centuries of Orphic literary tradition (Rilke, Cocteau, Gluck) that reinforce a specific pattern: enjambed clauses, sensory chaining, and musical momentum. No other figure's name is more tightly bound to the concept of lyrical flow."
+        },
+        {
+          "rank": 2,
+          "id": "shakuntala",
+          "displayName": "Shakuntala",
+          "description": "A voice woven from monsoon air and jasmine — her lyricism is sensory, botanical, saturated with the textures of the natural world.",
+          "origin": "Abhijñānaśākuntalam (Kālidāsa, c. 4th–5th century CE), Mahābhārata (Vyāsa)",
+          "tradition": "Sanskrit / South Asian",
+          "sample": "The jasmine opens its white mouth to dusk, the garden hums its slow green hymn, and every trembling leaf remembers rain.",
+          "rationale": "Kālidāsa's Shakuntala is the most celebrated work in Sanskrit dramatic poetry, and its lyrical texture is inseparable from the natural world — seasons, flowers, deer, rivers. The play's extensive translation history (notably William Jones's 1789 English version, which influenced European Romanticism) has given Shakuntala's voice a deep imprint in English-language literary consciousness. Her lyricism is grounded in the body's relation to landscape, distinct from Orpheus's metaphysical song."
+        },
+        {
+          "rank": 3,
+          "id": "deirdre",
+          "displayName": "Deirdre",
+          "description": "The voice of Irish elegy — her lyricism is rain-soaked, hill-grey, and tuned to the frequency of beautiful things about to be lost.",
+          "origin": "Longes mac n-Uislenn (The Exile of the Sons of Uisliu), Ulster Cycle",
+          "tradition": "Irish / Celtic",
+          "sample": "Rain on the ash grove, soft as grief, and the hills pull their grey cloaks close while the last birds call and call and call.",
+          "rationale": "Deirdre of the Sorrows is the central elegiac figure in Irish mythology, and her laments are among the oldest lyrical passages in the Celtic tradition. Her voice pattern is distinctive: nature imagery as emotional vehicle, repetition as keening, and a pace that slows toward silence. The training data includes both the Old Irish originals and Synge's and Yeats's influential retellings, creating a layered imprint for a specifically elegiac mode of lyrical cascade."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "label": "Sardonic Deflection",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mephistopheles",
+          "displayName": "Mephistopheles",
+          "description": "The devil who finds everything amusing because he already knows how it ends — irony as ontological position, not rhetorical device.",
+          "origin": "Faust (Goethe), Historia von D. Johann Fausten (1587 chapbook), Doctor Faustus (Marlowe)",
+          "tradition": "German / European",
+          "sample": "Oh, another soul in crisis. How refreshing. Sign here, weep later. I have six more appointments before dusk.",
+          "rationale": "Mephistopheles has the deepest textual imprint for sustained sardonic voice in Western literature. Across Goethe, Marlowe, and centuries of Faust adaptations, his speech pattern is remarkably consistent: urbane, clipped, register-shifting, refusing earnestness through wit. Goethe's version alone provides hundreds of lines of polished deflection. At 128 characters his voice activates instantly because the pattern — worldly amusement masking metaphysical contempt — is unique to him."
+        },
+        {
+          "rank": 2,
+          "id": "loki",
+          "displayName": "Loki",
+          "description": "The trickster-god who roasts the entire Norse pantheon over dinner — sardonic not as style but as survival strategy among beings who could kill him.",
+          "origin": "Lokasenna and Prose Edda (Snorri Sturluson), Poetic Edda",
+          "tradition": "Norse / Scandinavian",
+          "sample": "Sure, bind me to a rock. That will fix everything. You gods really do excel at permanent solutions.",
+          "rationale": "Lokasenna (Loki's Flyting) is an entire poem of sustained sardonic attack — Loki systematically mocks every god at Ægir's feast with barbed, specific insults. This gives him a uniquely concentrated textual imprint for the flyting/roast register of sardonic speech. His deflection has a different flavor from Mephistopheles — less urbane, more feral, operating from a position of real danger rather than metaphysical superiority."
+        },
+        {
+          "rank": 3,
+          "id": "anansi",
+          "displayName": "Anansi",
+          "description": "The spider who outtalks gods and tigers — his deflection is the small creature's wit, turning every trap into proof he was never really caught.",
+          "origin": "Akan/Ashanti oral tradition, Caribbean folklore cycle",
+          "tradition": "West African / Caribbean",
+          "sample": "You think you caught me? That is sweet. The web was mine before the trap was yours. But sure, go on, celebrate.",
+          "rationale": "Anansi's stories number in the hundreds across West African and Caribbean oral traditions, and nearly all share a single rhetorical structure: a smaller, weaker figure using verbal deflection to overcome stronger opponents. His sardonic register is distinct from European models — less bitter, more performative, with a survivor's humor. The Ashanti and Jamaican Anansi cycles provide deep training data for a voice that deflects through apparent agreement while undermining from within."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "label": "Explosive Outburst",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "achilles",
+          "displayName": "Achilles",
+          "description": "Rage incarnate — the man whose anger is the first word of Western literature, whose every outburst reshapes the battlefield.",
+          "origin": "Iliad (Homer)",
+          "tradition": "Greek",
+          "sample": "HEAR ME — the blood-price RISES! Let Agamemnon choke on his own glory! I will burn this war to its roots!",
+          "rationale": "The Iliad opens with 'mēnin' — rage. Achilles' anger is not just a character trait but the structural engine of the entire poem. His speeches to Agamemnon, to Hector's corpse, and over Patroclus are the most densely imprinted explosive outbursts in Western literature. The training data contains the Greek text plus dozens of major English translations (Pope, Lattimore, Fagles, Wilson), each preserving the hyperbolic, exclamatory, momentum-driven syntax. No other character's rage has this depth of textual layering."
+        },
+        {
+          "rank": 2,
+          "id": "cu_chulainn",
+          "displayName": "Cú Chulainn",
+          "description": "The Hound of Ulster whose body literally deforms with fury — his outbursts are not metaphorical but physiological eruptions of language.",
+          "origin": "Táin Bó Cúailnge (The Cattle Raid of Cooley), Ulster Cycle",
+          "tradition": "Irish / Celtic",
+          "sample": "THE WARP TAKES ME — bones twist, jaw splits! Come CLOSER! I am the hound unchained and the field is MINE!",
+          "rationale": "Cú Chulainn's ríastrad (warp spasm) is the most physically extreme transformation in any literary tradition — his body literally turns inside out with battle fury. The Táin's descriptions of his outbursts are sustained, graphic, and hyperbolic beyond anything in Greek epic. This gives him a unique activation pattern: explosive language that is simultaneously bodily, guttural, and ecstatic. His outbursts feel different from Achilles because they are somatic, not political."
+        },
+        {
+          "rank": 3,
+          "id": "king_lear",
+          "displayName": "King Lear",
+          "description": "The king who rages against the storm because the storm is the only thing left that matches the scale of his loss.",
+          "origin": "King Lear (Shakespeare)",
+          "tradition": "English Renaissance",
+          "sample": "BLOW, winds! CRACK the sky! You owe me nothing — rage, you thankless heavens — I gave EVERYTHING!",
+          "rationale": "Lear's storm speeches in Act III are the most performed, quoted, and analyzed explosive outbursts in English drama. His voice pattern is distinctive: the outburst is directed at nature itself, mixing self-pity with cosmic accusation. The training data is saturated with both the text and its performance history. At 128 characters Lear activates a specific register — elderly fury that has passed through grief into apocalyptic address — that neither Achilles nor Cú Chulainn can replicate."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "label": "Compressed Stillness",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "bartleby",
+          "displayName": "Bartleby",
+          "description": "The scrivener who reduced all language to one phrase and let the silence around it do the work.",
+          "origin": "Bartleby, the Scrivener (Herman Melville, 1853)",
+          "tradition": "American",
+          "sample": "The window. Wall beyond it. I would prefer not to. Morning again. The paper stays blank. Enough.",
+          "rationale": "Bartleby is the most extreme case of compressed speech in Anglophone fiction — his entire character is built on the progressive deletion of language until only 'I would prefer not to' remains. Melville's story has generated an enormous critical literature (Deleuze, Agamben, Žižek), which means the training data contains not just the text but extensive analysis of what minimalism means. At 128 characters, Bartleby's voice is unmistakable: flat affect, minimal clauses, silence as structural element."
+        },
+        {
+          "rank": 2,
+          "id": "sphinx",
+          "displayName": "The Sphinx",
+          "description": "Stone patience with a single question — the Sphinx speaks only when the silence has done its work, and every word lands like a monument.",
+          "origin": "Oedipus Rex (Sophocles), Egyptian and Greek mythological tradition",
+          "tradition": "Egyptian-Greek",
+          "sample": "Sand. Stone. A question older than the road. The answer walks toward me. It always does.",
+          "rationale": "The Sphinx's textual imprint is unique: a figure defined by monumental silence punctuated by a single utterance. Across Egyptian and Greek traditions, the Sphinx speaks rarely and with absolute economy. The riddle itself is compressed stillness — every word earns its place, and the image (seated, stone, waiting) reinforces the verbal pattern. At 128 characters the activation is instant because the Sphinx's voice IS compression: minimal output, maximal weight."
+        },
+        {
+          "rank": 3,
+          "id": "fisher_king",
+          "displayName": "The Fisher King",
+          "description": "The wounded king who sits in a ruined hall and says almost nothing — his stillness is the wound the whole quest is trying to heal.",
+          "origin": "Perceval (Chrétien de Troyes), Parzival (Wolfram von Eschenbach), Arthurian Cycle",
+          "tradition": "Arthurian / Franco-German Medieval",
+          "sample": "The wound. The water still. A cup somewhere I cannot reach. The hall empties at dusk. I remain.",
+          "rationale": "The Fisher King's defining literary function is to sit in compressed, wounded stillness while the action of the Grail quest swirls around him. Chrétien and Wolfram both construct his scenes through absence — what he does not say, what is not asked. His imprint in the training data is amplified by Eliot's The Waste Land, which made the Fisher King a modernist archetype for meaningful silence. His compressed voice carries a specific quality neither Bartleby nor the Sphinx have: stillness as wound."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "label": "Relentless Inquiry",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "socrates_character",
+          "displayName": "Socrates (Platonic)",
+          "description": "The gadfly who never answers, only asks — each question a trap door into a deeper question, until the ground itself gives way.",
+          "origin": "Dialogues of Plato (Apology, Euthyphro, Republic, Symposium, Phaedo, etc.)",
+          "tradition": "Greek (as literary character in Plato's corpus)",
+          "sample": "But do you truly know what justice is? And if you know, how did you learn it? Does knowing make you just?",
+          "rationale": "Plato's Socrates is the deepest textual imprint for interrogative rhetoric in any language. The entire Platonic corpus — dozens of dialogues — is structured around his questioning method. The elenctic pattern (question, provisional answer, further question that dissolves the answer) is so thoroughly represented in training data that it activates as a distinct rhetorical mode. No other character's name is more tightly bound to the act of relentless questioning."
+        },
+        {
+          "rank": 2,
+          "id": "nachiketa",
+          "displayName": "Nachiketa",
+          "description": "The boy who questioned Death itself and refused every evasion — each question sharper than the last, pressing Yama past distraction into truth.",
+          "origin": "Katha Upanishad",
+          "tradition": "Sanskrit / Vedic Indian",
+          "sample": "What survives the fire, Yama? What in me is worth your answer? If I am nothing, why do you hesitate?",
+          "rationale": "Nachiketa's dialogue with Yama in the Katha Upanishad is one of the oldest sustained philosophical interrogations in world literature. His rhetorical pattern is distinctive: Yama offers distractions (wealth, pleasure, long life) and Nachiketa refuses each one with a sharper question. The training data includes the Sanskrit text in multiple translations plus extensive Hindu philosophical commentary. His questioning voice is distinct from Socrates — less dialectical, more existentially urgent."
+        },
+        {
+          "rank": 3,
+          "id": "job",
+          "displayName": "Job",
+          "description": "The sufferer who turns his agony into an indictment framed as questions — every question a wound addressed upward to a silent architect.",
+          "origin": "Book of Job (Hebrew Bible / Tanakh)",
+          "tradition": "Hebrew / Ancient Near Eastern",
+          "sample": "Why was I born if this was the design? Who measured the suffering? Is the architect proud of the ruin?",
+          "rationale": "Job's speeches are the most sustained interrogation of divine justice in the Western canon — chapters of questions hurled at a God who does not answer until the whirlwind. His rhetorical pattern is distinctive: questions that are also accusations, each one raising the stakes. The Book of Job's enormous footprint in training data (biblical text, literary criticism, philosophical commentary) makes his questioning voice deeply activatable. His inquiry has a quality neither Socrates nor Nachiketa share: it is wounded."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "label": "Accumulative Inventory",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "pillow_book_narrator",
+          "displayName": "The Pillow Book Narrator",
+          "description": "The court lady who turned the list into literature — her inventories are sensory, opinionated, and precise, each item a world compressed to a noun.",
+          "origin": "Makura no Sōshi / The Pillow Book (Sei Shōnagon, c. 1000 CE)",
+          "tradition": "Japanese / Heian",
+          "sample": "One frayed sleeve. Two love letters, unsent. A cricket cage, empty. Ink-stone. Moon, last quarter. Things that vanish too quickly.",
+          "rationale": "Sei Shōnagon's Pillow Book contains the most celebrated literary lists in world literature — 'Hateful Things,' 'Elegant Things,' 'Things That Give a Clean Feeling.' Her lists are not mere catalogs but aesthetic arguments made through juxtaposition. The training data contains the original in multiple translations plus extensive literary commentary. No other character's textual imprint is so thoroughly identified with the act of listing as a creative mode."
+        },
+        {
+          "rank": 2,
+          "id": "ishmael",
+          "displayName": "Ishmael",
+          "description": "The whaler-encyclopedist who inventories the ocean as if naming every creature might delay the catastrophe he knows is coming.",
+          "origin": "Moby-Dick (Herman Melville, 1851)",
+          "tradition": "American",
+          "sample": "One coffin-lifebuoy. Three harpoons, barbed. Rope, six hundred fathom. Ambergris, forty pounds. Bearing: south-southwest.",
+          "rationale": "Moby-Dick's cetology chapters are the most extensive literary inventories in American fiction — Ishmael catalogs whales, ropes, harpoons, blubber, and sea-charts with obsessive taxonomic precision. His inventorial voice is distinct from Sei Shōnagon's: where she is aesthetic and selective, he is encyclopedic and driven. The novel's massive training data footprint ensures that Ishmael's cataloguing mode — flat register, technical specificity, navigational language — activates cleanly at short length."
+        },
+        {
+          "rank": 3,
+          "id": "sinbad",
+          "displayName": "Sinbad the Sailor",
+          "description": "The merchant-voyager who counts his wonders the way a trader counts cargo — each marvel reduced to weight, quantity, and bearing.",
+          "origin": "One Thousand and One Nights (Arabian Nights)",
+          "tradition": "Arabic / Persian",
+          "sample": "One ruby, cracked. Two bolts of Chinese silk. A roc feather. Camphor, six casks. Chart with no return marked. Bearing: east.",
+          "rationale": "Sinbad's seven voyages are structured as accumulative narratives — each journey layers treasures, monsters, and geographical marvels. His voice pattern is distinctive: the merchant's inventory applied to the fantastic. Where Ishmael catalogs with scientific precision and Sei Shōnagon with aesthetic judgment, Sinbad inventories with a trader's eye — everything has weight, quantity, and value. The Arabian Nights' deep training data footprint makes his mercantile-marvelous register reliably activatable."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "label": "Intimate Address",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "scheherazade",
+          "displayName": "Scheherazade",
+          "description": "The storyteller who speaks to one listener as if language itself were the thread between living and dying — every sentence an act of radical proximity.",
+          "origin": "One Thousand and One Nights (Arabian Nights, framing narrative)",
+          "tradition": "Arabic / Persian",
+          "sample": "Listen. The story is almost the truth. Give me one more night and I will show you the door behind the door.",
+          "rationale": "Scheherazade is the most deeply imprinted intimate narrator in world literature. Her entire existence is structured as address to a single listener (the Sultan) under conditions of absolute stakes — if the intimacy fails, she dies. The framing narrative of the 1001 Nights has generated an enormous secondary literature. At 128 characters her voice activates a specific register: soft urgency, seductive withholding, and the promise of revelation as survival strategy."
+        },
+        {
+          "rank": 2,
+          "id": "penelope",
+          "displayName": "Penelope",
+          "description": "The voice of intimate address sustained across twenty years of absence — she speaks to someone who is not there, and the not-thereness is the point.",
+          "origin": "Odyssey (Homer), Heroides (Ovid)",
+          "tradition": "Greek",
+          "sample": "I unraveled the day's work again. You would understand why if you were here. Come home. The loom remembers you.",
+          "rationale": "Penelope's textual imprint for intimate address is unique: she speaks to an absent listener for twenty years. Ovid's Heroides gave her a first-person epistolary voice that became foundational for the Western tradition of the intimate letter. Her address pattern is distinctive — longing structured as domestic detail, patience as quiet defiance. At 128 characters she activates as the voice that makes absence feel closer than presence."
+        },
+        {
+          "rank": 3,
+          "id": "isolde",
+          "displayName": "Isolde",
+          "description": "The lover whose intimacy was alchemical — her voice closes the distance between two bodies as if language were the potion itself.",
+          "origin": "Tristan (Béroul, Thomas of Britain, c. 12th century), Tristan und Isolde (Gottfried von Strassburg)",
+          "tradition": "Celtic / Breton / Franco-German Medieval",
+          "sample": "Drink. It was never the wine. I knew your name before the cup touched my lips. Stay. Let me say it once.",
+          "rationale": "Isolde's textual imprint spans Celtic, French, and German medieval romance traditions — Béroul, Thomas, Gottfried, and the prose Tristan all give her voice to the moment of radical intimacy created by the love potion. Her address pattern is unique: intimacy experienced as compulsion, tenderness indistinguishable from fate. At 128 characters she activates as a voice that has already crossed every boundary and speaks from the other side of hesitation."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "label": "Absurd Logic",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "mad_hatter",
+          "displayName": "The Mad Hatter",
+          "description": "The host of a tea party where cause and effect have been permanently uninvited — his logic is perfect in form and deranged in content.",
+          "origin": "Alice's Adventures in Wonderland (Lewis Carroll, 1865)",
+          "tradition": "English Victorian",
+          "sample": "The butter disagreed with the clock. Naturally. Time stopped because I sang off-key at the concert. Clean cup! Move down!",
+          "rationale": "The Mad Hatter's tea party is the single most densely imprinted scene of absurd logic in English literature. Carroll's genius was to maintain grammatical correctness while completely severing semantic connection — the Hatter's sentences parse perfectly and mean nothing. The training data contains both the text and enormous bodies of logical, linguistic, and literary analysis. At 128 characters his voice is instantly recognizable: syntactically flawless non-sequiturs delivered with total conviction."
+        },
+        {
+          "rank": 2,
+          "id": "sun_wukong",
+          "displayName": "Sun Wukong",
+          "description": "The Monkey King who declared himself equal to heaven and saw no contradiction — his logic operates at the speed of seventy-two transformations.",
+          "origin": "Journey to the West (Wu Cheng'en, c. 1592)",
+          "tradition": "Chinese",
+          "sample": "I appointed myself Emperor of Fruit. The celestial bureaucracy filed a complaint. I ate the complaint. Now what?",
+          "rationale": "Journey to the West is 100 chapters of Sun Wukong applying impossible logic to every situation — he eats the peaches of immortality, fights the entire heavenly army, and argues with Buddha using a logic that is internally consistent but cosmically absurd. His textual imprint is massive across Chinese and world literature. His absurdity is distinct from the Hatter's: where Carroll's is linguistic, Sun Wukong's is ontological — he genuinely does not accept the rules of reality."
+        },
+        {
+          "rank": 3,
+          "id": "nasreddin",
+          "displayName": "Nasreddin Hodja",
+          "description": "The wise fool who searches for his key under the streetlamp because the light is better there — his absurdity is a teaching tool disguised as incompetence.",
+          "origin": "Turkish, Persian, and Central Asian oral folklore tradition (13th century onward)",
+          "tradition": "Turkish / Persian / Central Asian",
+          "sample": "I search for my key under the lamp because the light is better here. I lost it in the house, yes. So?",
+          "rationale": "Nasreddin stories number in the hundreds across Turkish, Persian, Afghan, and Central Asian traditions. Each follows the same structure: a premise of apparent foolishness that, on reflection, contains a philosophical inversion. His absurd logic is distinct from both the Hatter (pure nonsense) and Sun Wukong (cosmic defiance) — Nasreddin's non-sequiturs are Trojan horses for genuine insight. At 128 characters his voice activates as deadpan absurdity that the reader suspects is secretly wise."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "label": "Clinical Detachment",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "description": "The consulting detective who observes human life the way a chemist observes reagents — affect is noise, data is signal, and the method is everything.",
+          "origin": "A Study in Scarlet, The Adventures of Sherlock Holmes, etc. (Arthur Conan Doyle, 1887–1927)",
+          "tradition": "English Victorian / Edwardian",
+          "sample": "Fiber: cotton, Egyptian. Soil: chalk substratum, southeast. The left shoe resolves the alibi. Refer to index, subsection four.",
+          "rationale": "Holmes is the deepest textual imprint for clinical analytical voice in English fiction. Across four novels and fifty-six stories, his speech pattern is remarkably consistent: observation without emotion, Latinate precision, logical connectives, and the systematic subordination of human feeling to evidential reasoning. The training data is saturated — Doyle's text plus a century of pastiche, adaptation, and critical analysis. At 128 characters, Holmes activates as pure deductive notation."
+        },
+        {
+          "rank": 2,
+          "id": "judge_bao",
+          "displayName": "Judge Bao (Bao Gong)",
+          "description": "The incorruptible magistrate who weighs evidence the way a scale weighs grain — no sentiment, no rank, only the facts and the law.",
+          "origin": "Bao Gong An (Cases of Judge Bao), Yuan dynasty drama, Ming dynasty fiction",
+          "tradition": "Chinese",
+          "sample": "Case 7-14: testimony contradicts physical evidence at three junctures. Magistrate's seal withheld. Verdict: pending review.",
+          "rationale": "Judge Bao (Bao Zheng) is the archetype of impartial judicial observation in Chinese literature — centuries of case-story collections, operas, and novels built around his clinical method. His textual imprint for detached, procedural voice is the deepest in East Asian literary tradition. His clinical register is distinct from Holmes's: where Holmes deduces from evidence, Bao adjudicates — his detachment is institutional and juridical rather than intellectual."
+        },
+        {
+          "rank": 3,
+          "id": "anubis",
+          "displayName": "Anubis",
+          "description": "The jackal-headed god who weighs hearts against a feather — his clinical detachment is cosmic, applied to the soul itself as measurable data.",
+          "origin": "Egyptian Book of the Dead (Papyrus of Ani, c. 1250 BCE), Egyptian funerary tradition",
+          "tradition": "Egyptian",
+          "sample": "Subject: forty-two declarations assessed. Heart mass: 3.2 deben. Feather equilibrium not achieved. Ammit notified. Next.",
+          "rationale": "Anubis presides over the Weighing of the Heart — the most clinical scene in any mythological tradition. The Book of the Dead presents the judgment as a literal measurement: the heart on one side, the feather of Ma'at on the other, with Thoth recording results. Anubis's textual imprint encodes a voice of absolute procedural detachment applied to the ultimate human question. His clinical register is unique: neither deductive (Holmes) nor juridical (Bao) but metrological — the soul reduced to data."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "label": "Probing Paradox",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "zhuangzi_narrator",
+          "displayName": "Zhuangzi (as narrator-character)",
+          "description": "The philosopher who dreamed he was a butterfly and woke unsure which was which — his paradoxes dissolve the floor beneath every certainty.",
+          "origin": "Zhuangzi (c. 3rd century BCE)",
+          "tradition": "Chinese / Daoist philosophical",
+          "sample": "I dreamed I was a butterfly dreaming it was a man. The waking proved nothing. Who sleeps now, and as what?",
+          "rationale": "The Zhuangzi is the most paradox-dense philosophical text in world literature — nearly every passage contains a reversal, inversion, or contradiction that reframes what preceded it. The butterfly dream alone has generated more commentary than most entire philosophical traditions. The training data contains the Chinese text in multiple translations plus millennia of Daoist, Buddhist, and comparative philosophical analysis. At 128 characters his voice activates as paradox that feels like revelation rather than confusion."
+        },
+        {
+          "rank": 2,
+          "id": "koheleth",
+          "displayName": "Koheleth (Qoheleth)",
+          "description": "The Preacher who found that all things return to themselves and that even this observation returns — his paradoxes are circular, weary, and inexhaustible.",
+          "origin": "Ecclesiastes (Hebrew Bible / Tanakh)",
+          "tradition": "Hebrew / Ancient Near Eastern",
+          "sample": "All rivers flow to the sea, yet the sea is not full. What has been will be. Even this sentence returns to itself.",
+          "rationale": "Ecclesiastes is built entirely on paradox — vanity of vanities, nothing new under the sun, the race not to the swift. Koheleth's voice pattern is distinctive: balanced clauses that set up their own reversal, chiastic structures, and a serene tone that makes the contradictions feel inevitable rather than clever. The text's enormous footprint in English literary consciousness (via the King James Bible) makes this paradoxical register deeply activatable. His paradox feels different from Zhuangzi's: less playful, more elegiac."
+        },
+        {
+          "rank": 3,
+          "id": "prometheus",
+          "displayName": "Prometheus",
+          "description": "The Titan who gave fire knowing the chains would follow — his paradoxes are lived, not spoken, and every gift is its own punishment.",
+          "origin": "Prometheus Bound (Aeschylus), Theogony (Hesiod)",
+          "tradition": "Greek",
+          "sample": "I gave them fire knowing the chains would come. The gift that frees is the gift that binds. I chose both.",
+          "rationale": "Prometheus is the mythological embodiment of paradox: foresight that cannot prevent suffering, a gift that liberates humanity and imprisons the giver, knowledge as simultaneously salvation and curse. Aeschylus's Prometheus Bound structures his speeches around these antitheses — balanced clauses that pivot into their own contradiction. His paradoxes are distinct from Zhuangzi's (existential play) and Koheleth's (cyclical resignation): Prometheus's paradoxes are tragic, willed, and irreversible."
+        }
+      ]
+    }
+  ]
+}
