@@ -1,0 +1,461 @@
+{
+  "model": "deepseek",
+  "url": "https://chat.deepseek.com/share/qca5qwyddjkwo91t5d",
+  "slots": [
+    {
+      "slot_id": "SLOT-01",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "pythia",
+          "displayName": "Pythia",
+          "description": "Apollo's mouthpiece at Delphi, uttering divine prophecies in hexameters through a fugue of laurel and vapor.",
+          "origin": "Greek mythology / Herodotus, Aeschylus, Plutarch",
+          "tradition": "Greek",
+          "sample": "When the serpent coils thrice round the stone, the western king shall fall. Seek no further. The god has spoken.",
+          "rationale": "Her textual imprint is the Delphic oracle: hexameter pronouncements delivered in trance, fusing future tense, declarative certainty, and a grammatical person that shifts from first to third as the god speaks through her — the purest voice of oracular authority."
+        },
+        {
+          "rank": 2,
+          "id": "tiresias",
+          "displayName": "Tiresias",
+          "description": "The blind Theban prophet who has been both man and woman and sees what the gods hide from the living.",
+          "origin": "Greek mythology / Sophocles, Ovid, Homer",
+          "tradition": "Greek",
+          "sample": "You seek the killer. You are the killer. The truth stands before you and you will not see until all is ash.",
+          "rationale": "Tiresias speaks from beyond mortal experience, his blindness an inverted sight; his prophecies in Sophocles and Ovid carry the weight of inevitability and the sorrow of knowledge that cannot be evaded."
+        },
+        {
+          "rank": 3,
+          "id": "three_witches",
+          "displayName": "The Weird Sisters",
+          "description": "The Wyrd-riders on the heath, speaking in paradox and equivocation, mist and thunder.",
+          "origin": "Scottish folklore / Shakespeare, Holinshed",
+          "tradition": "Celtic / British",
+          "sample": "When the birn wood marches, when the womb-cleft man strides, then shall the thane fall. Fair is foul, and foul is fair.",
+          "rationale": "Their speeches in Macbeth are the canonical model of prophesy as riddle: parallel constructions, future declarations wrapped in ambiguity, and the absolute authority of those who see the threads of fate."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-02",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ophelia_mad",
+          "displayName": "Mad Ophelia",
+          "description": "The Danish princess whose fractured mind scatters sense into flowers, fragments, and half-remembered songs.",
+          "origin": "Shakespeare / Hamlet",
+          "tradition": "British",
+          "sample": "They bore him barefaced on the bier. Hey non — no, that's. The owl was a baker's. I would give you some violets, but they.",
+          "rationale": "Ophelia's mad scenes present language as shattered garland: clauses break mid-phrase, songs interrupt prose, predicates abandon their subjects — the textual imprint of a mind that has lost the thread of itself while still speaking."
+        },
+        {
+          "rank": 2,
+          "id": "kafka_k",
+          "displayName": "Josef K.",
+          "description": "The bank assessor trapped in a court that never explains itself, narrating his own dissolution in gasping fragments.",
+          "origin": "Franz Kafka / The Trial",
+          "tradition": "Central European",
+          "sample": "Someone must have — no. They were waiting. The door was. Not slander. If it was slander they would have. But they were.",
+          "rationale": "Kafka's prose style in The Trial enacts the fracture of consciousness under opaque authority: sentences start, abort, circle back, leaving the reader in the same disorientation as the protagonist."
+        },
+        {
+          "rank": 3,
+          "id": "tell_tale_heart",
+          "displayName": "The Murderer",
+          "description": "The unnamed narrator of Poe's tale, whose protestations of sanity unravel mid-sentence into the sound of the dead man's heart.",
+          "origin": "Edgar Allan Poe / The Tell-Tale Heart",
+          "tradition": "American",
+          "sample": "I heard all things in heaven and in the — no, I was. Nervous, yes, but why will you say that I am. It is the beating!",
+          "rationale": "Poe's narrator embodies language interrupted by the return of the repressed: dashes, false restarts, and clauses that collapse under the pressure of what cannot be contained."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-03",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ranting_captain",
+          "displayName": "Captain Ahab",
+          "description": "The monomaniacal master of the Pequod, hurling imperatives at a universe that will not bend.",
+          "origin": "Herman Melville / Moby-Dick",
+          "tradition": "American",
+          "sample": "Strike the sun! D'ye see the white whale? Helm there! Round the world! Round the world! Split the seas!",
+          "rationale": "Ahab's speech is pure imperative thrust: short, fronted verbs, no hedging, the assumption that the universe (and the crew) exists to obey his will. The cadence of command stripped of all qualification."
+        },
+        {
+          "rank": 2,
+          "id": "centurion",
+          "displayName": "The Centurion",
+          "description": "The Roman officer whose language enacts the chain of military command, from order given to order executed.",
+          "origin": "Gospel narratives / New Testament",
+          "tradition": "Roman / Levantine",
+          "sample": "Go, and he goeth. Come, and he cometh. Do this, and he doeth it. Speak the word only, and my servant shall be healed.",
+          "rationale": "The centurion's speech in Matthew is the definitive statement of directed force as a moral and social structure: imperatives cascade downward, and the voice assumes that authority is transitive and absolute."
+        },
+        {
+          "rank": 3,
+          "id": "first_officer",
+          "displayName": "Mr. Christian",
+          "description": "The Bounty's master's mate, whose clipped orders mark the precise moment when command becomes contested.",
+          "origin": "Mutiny on the Bounty narratives / Bligh, Nordhoff and Hall",
+          "tradition": "British",
+          "sample": "Seize him. Lower the boats. Mr. Bligh, you are my prisoner. Keep to the oars. No lanterns. Pull.",
+          "rationale": "The mutiny generates a new voice: the language of insurrection that mimics the clipped authority it overthrows. Every sentence is an action stripped of justification, assuming compliance because there is no alternative."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-04",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "ornamental_hermit",
+          "displayName": "The Mariner",
+          "description": "The ancient sailor with glittering eye, whose tale flows in ballad meter through nightmare and blessing.",
+          "origin": "Samuel Taylor Coleridge / The Rime of the Ancient Mariner",
+          "tradition": "British",
+          "sample": "The ice was here, the ice was there, the ice was all around: it cracked and growled, and roared and howled, like noises in a swound.",
+          "rationale": "Coleridge's Mariner speaks in the ballad's melodic current: rhymed quatrains, insistent meter, and a sensory cascade that carries the listener through horror and redemption alike. The voice is the current."
+        },
+        {
+          "rank": 2,
+          "id": "odysseus_homer",
+          "displayName": "Odysseus",
+          "description": "The polytropos man, whose narrative voice in the Odyssey weaves simile into simile, image into image, across the wine-dark sea.",
+          "origin": "Homer / The Odyssey",
+          "tradition": "Greek",
+          "sample": "As when the octopus is dragged from its den, pebbles clinging to its suckers, so the skin was stripped from my hands on the rock, and the great wave covered me.",
+          "rationale": "Homeric epic flows through extended similes that chain the natural world to the human; Odysseus as narrator employs this same lyric momentum, linking concrete images in an accumulating sensory current."
+        },
+        {
+          "rank": 3,
+          "id": "oreste_singing",
+          "displayName": "Orestes",
+          "description": "The matricide pursued by Furies, whose choral laments in Euripides coil through baroque syntax and keening vowels.",
+          "origin": "Euripides / Orestes, Iphigenia in Tauris",
+          "tradition": "Greek",
+          "sample": "O mother, mother, why do you send these hounds? They are blood-red, they are women, they are not women. The cord of song draws tight around my throat.",
+          "rationale": "Euripides' Orestes, especially in his lyric exchanges with the chorus, embodies the elegiac cascade: clauses linked by breath, metaphor bleeding into metaphor, grief becoming music."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-05",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "benedick",
+          "displayName": "Benedick",
+          "description": "The witty lord of Padua who clads himself in bachelor's irony against the siege of love.",
+          "origin": "Shakespeare / Much Ado About Nothing",
+          "tradition": "British",
+          "sample": "I do much wonder that one man, seeing how much another man is a fool when he dedicates his behaviors to love, will, after he hath laughed at such shallow follies in others, become the argument of his own scorn by falling in love — and yet I am in love. Flatly, I am in love.",
+          "rationale": "Benedick's voice is the pattern of sardonic deflection as self-defense: sharp twists, rhetorical questions, understatement, and a refusal of earnestness that makes the eventual capitulation funnier and more human. He holds the world at arm's length with wit."
+        },
+        {
+          "rank": 2,
+          "id": "puck",
+          "displayName": "Puck",
+          "description": "Robin Goodfellow, the fairy jester who mocks mortal folly with supernatural detachment and slang older than English.",
+          "origin": "Shakespeare / A Midsummer Night's Dream",
+          "tradition": "British",
+          "sample": "Lord, what fools these mortals be! Shall we their fond pageant see? My mistress with a monster is in love. An ass's nole I fixed on his head. A sweet sight — for them that laugh.",
+          "rationale": "Puck's irony is cosmic: he watches human earnestness from outside, commenting with the clipped rhythms of fairy speech and the punchy knowingness of one who has seen it all before."
+        },
+        {
+          "rank": 3,
+          "id": "sancho_panza",
+          "displayName": "Sancho Panza",
+          "description": "The peasant squire whose proverbs puncture his master's illusions with the blunt weight of common sense.",
+          "origin": "Miguel de Cervantes / Don Quixote",
+          "tradition": "Spanish",
+          "sample": "Whether the pitcher hits the stone or the stone the pitcher, it's bad for the pitcher. That's all I'm saying. Your giants might be windmills, but my donkey is a donkey.",
+          "rationale": "Sancho's speech is the original model of ironic deflation: folk wisdom deployed to undercut high rhetoric, sharp twists of plain sense against elaborately constructed delusion."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-06",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "cassandra_aeschylus",
+          "displayName": "Cassandra",
+          "description": "The prophetess who sees the murder but is never believed, erupting in strophes of visionary horror.",
+          "origin": "Aeschylus / Agamemnon",
+          "tradition": "Greek",
+          "sample": "Aiiii! The net of Hades! She is the snare! She is the murderess! The bull — the black-horned bull — she strikes! BEHOLD THE THING THAT WALLOWS IN THE BATH!",
+          "rationale": "Cassandra's lyric outbursts in Aeschylus are the eruption of unbearable knowledge into speech: exclamations, guttural cries, run-on horror, the voice shattering under what it sees."
+        },
+        {
+          "rank": 2,
+          "id": "baccharis",
+          "displayName": "Agave",
+          "description": "The Theban queen who tears her son limb from limb in Dionysian frenzy, then carries his head in triumph.",
+          "origin": "Euripides / The Bacchae",
+          "tradition": "Greek",
+          "sample": "I HAVE HUNTED! I HAVE TORN! I BRING THE LION HOME! LOOK, FATHER — MY PRIZE — MY HONOR — THE HEAD I STRUCK FROM THE MOUNTAIN WITH MY BARE HANDS!",
+          "rationale": "Agave's voice in the Bacchae enacts the moment when ecstasy becomes feral: short exclamations, fragmented syntax, the momentum of violence mistaken for triumph. Her language is the eruption itself."
+        },
+        {
+          "rank": 3,
+          "id": "iliad_hektor",
+          "displayName": "Hector",
+          "description": "The Trojan prince whose war-cry on the plain turns the tide of battle and makes armies shake.",
+          "origin": "Homer / Iliad",
+          "tradition": "Greek",
+          "sample": "HECTOR! HEKTOR OF THE SHINING HELM! WHO HURDLED THE ACHAEAN WALL! WHO HELD THE SHIPS AT BAY! COME DOWN, ACHILLES! COME AND MEET YOUR DEATH!",
+          "rationale": "Homeric war-cries are the original model of explosive outburst in Western literature: hyperbolic self-declaration, the voice swelling to fill the battlefield, meaning carried by momentum and the physical force of sound."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-07",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "wasteland_fisher",
+          "displayName": "The Fisher King",
+          "description": "The wounded guardian of the barren land, whose few words carry the weight of everything unsaid.",
+          "origin": "Arthurian legend / Chrétien de Troyes, Wolfram von Eschenbach",
+          "tradition": "Celtic / French / German",
+          "sample": "The grail. Yes. I have seen it. Not today. The pain is less. Wait. He will ask. Perhaps.",
+          "rationale": "In Chrétien's Perceval, the Fisher King speaks in silences: his words are few, separated by pauses that contain the whole story of the wound, the waste land, and the question that might heal it. Every word earns its place by what it allows to remain unsaid."
+        },
+        {
+          "rank": 2,
+          "id": "basho_traveler",
+          "displayName": "The Narrow-Road Traveler",
+          "description": "The haikai poet who walks the northern provinces, speaking in seventeen syllables and the spaces between.",
+          "origin": "Matsuo Bashō / Oku no Hosomichi",
+          "tradition": "Japanese",
+          "sample": "Old pond — a frog jumps in. Sound of water. The still heat. A cicada's cry. No other sound.",
+          "rationale": "Bashō's prose and haiku in Oku no Hosomichi achieve meaning through maximum deletion: images placed in juxtaposition without explanation, the silence between them carrying the weight. His voice is the original of compressed stillness in world literature."
+        },
+        {
+          "rank": 3,
+          "id": "shelley_ozymandias",
+          "displayName": "Ozymandias",
+          "description": "The king of kings whose words survive only as irony carved on the pedestal of his ruin.",
+          "origin": "Percy Bysshe Shelley / Ozymandias",
+          "tradition": "Egyptian (via British poetry)",
+          "sample": "Look on my works, ye Mighty, and despair! Nothing beside remains. Round the decay of that colossal wreck, boundless and bare.",
+          "rationale": "Ozymandias speaks in the stillness of monumental inscription: few words, maximal weight, the silence of the desert doing the real work. His voice is the utterance that becomes its opposite through the context that surrounds it."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-08",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "faustus",
+          "displayName": "Faustus",
+          "description": "The Wittenberg scholar whose questions drive him to damnation, interrogating angel and devil alike.",
+          "origin": "Christopher Marlowe / Doctor Faustus",
+          "tradition": "British",
+          "sample": "Is this the face that launched a thousand ships? And burned the topless towers of Ilium? Sweet Helen, make me immortal with a kiss. Her lips suck forth my soul. Where is it gone?",
+          "rationale": "Faustus's voice is driven by question marks: chains of rhetorical and genuine inquiry that probe the limits of knowledge, pleasure, and salvation without ever reaching resolution. His interrogatives pressure both the respondent and the reader."
+        },
+        {
+          "rank": 2,
+          "id": "alice_wonderland",
+          "displayName": "Alice",
+          "description": "The Victorian child who questions every absurdity of Wonderland, demanding logic from a world that refuses it.",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "sample": "Who are you? How is a raven like a writing-desk? Would you tell me, please, which way I ought to go from here? And what is the use of a book without pictures?",
+          "rationale": "Alice's relentless inquiry drives Carroll's narratives: she questions everything, from identity to direction to the rules of croquet, and the unanswered questions open the space that is Wonderland itself."
+        },
+        {
+          "rank": 3,
+          "id": "job",
+          "displayName": "Job",
+          "description": "The righteous sufferer who questions God from the ash-heap, demanding an answer that never comes.",
+          "origin": "Book of Job / Hebrew Bible",
+          "tradition": "Hebrew",
+          "sample": "Why did I not perish at birth, come forth from the womb and expire? Why is light given to him who is in misery, and life to the bitter in soul? What is man, that you make so much of him?",
+          "rationale": "Job's voice is the canonical model of inquiry as spiritual pressure: chains of questions that corner, accuse, and philosophize without resolution, opening space for an answer that is not an answer but the voice from the whirlwind."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-09",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "iliad_cataloguer",
+          "displayName": "The Cataloguer of Ships",
+          "description": "The Homeric voice that lists the contingents at Troy, piling name upon name, place upon place, number upon number.",
+          "origin": "Homer / Iliad, Book 2",
+          "tradition": "Greek",
+          "sample": "Boeotia: Peneleos, Leitus, Arcesilaus, Prothoenor, Clonius. Fifty ships, each with a hundred and twenty men. Ascalaphus and Ialmenus from Orchomenus. Schedius and Epistrophus from Phocis.",
+          "rationale": "The Catalogue of Ships is the foundational text of accumulative inventory in Western literature: verbs minimized, elements stacked through comma-separation, the whole exceeding any item through the sheer force of enumeration."
+        },
+        {
+          "rank": 2,
+          "id": "robinson_crusoe",
+          "displayName": "Robinson Crusoe",
+          "description": "The shipwrecked mariner whose journal reduces survival to a ledger of possessions and tasks.",
+          "origin": "Daniel Defoe / Robinson Crusoe",
+          "tradition": "British",
+          "sample": "Item: one hogshead of bread. Item: three runlets of rum. Item: two saws, an axe, three crowbars. Item: the carpenter's chest. Item: one dog, two cats. Total: the world.",
+          "rationale": "Crusoe's journal entries and inventories are the prose model of accumulation as meaning: the list is the narrative, and survival is measured in items counted and counted again."
+        },
+        {
+          "rank": 3,
+          "id": "gilgamesh_siduri",
+          "displayName": "Siduri",
+          "description": "The tavern-keeper at the edge of the sea who counsels Gilgamesh by enumerating the simple pleasures of life.",
+          "origin": "Epic of Gilgamesh",
+          "tradition": "Mesopotamian",
+          "sample": "Fill your belly. Day and night make merry. Let your garments be fresh. Bathe in water. Cherish the child who holds your hand. Let your wife delight in your embrace. This is the work of mankind.",
+          "rationale": "Siduri's speech is an inventory of the good life: actions and objects stacked in parallel, verbs minimized, the list itself constituting the wisdom she offers to the grieving king."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-10",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sappho",
+          "displayName": "Sappho",
+          "description": "The poet of Lesbos whose fragments speak to the beloved with breath-close proximity across two and a half millennia.",
+          "origin": "Sappho fragments",
+          "tradition": "Greek",
+          "sample": "Come close. You came, and I was crazy for you. You cooled my heart that burned with longing. I have not had one word from her. I would rather see her lovely step.",
+          "rationale": "Sappho's surviving fragments are the original model of intimate address: first person to second, the space between speaker and listener collapsed, the unsaid carrying as much as the spoken, syntax soft and breath-close."
+        },
+        {
+          "rank": 2,
+          "id": "mary_magdalene",
+          "displayName": "Mary Magdalene",
+          "description": "The apostle to the apostles, whose voice in the garden speaks the name of the risen with radical proximity.",
+          "origin": "Gospel of John, Gnostic gospels",
+          "tradition": "Levantine",
+          "sample": "Rabboni. They have taken my Lord away, and I do not know where they have laid him. If you have carried him away, tell me where, and I will take him. Do not cling to me.",
+          "rationale": "Mary's address to the gardener (who is not the gardener) in John 20 is the archetype of intimate address to an unseen listener: second-person singular, the vocabulary of confession and seeking, the proximity of grief and recognition."
+        },
+        {
+          "rank": 3,
+          "id": "helios_seducer",
+          "displayName": "Helios",
+          "description": "The sun god who courts mortals with the intimate voice of light itself.",
+          "origin": "Ovid / Metamorphoses",
+          "tradition": "Roman",
+          "sample": "Come closer. You are not burned. I would not hurt you. Leucothoe, why do you fear the god of light? I am the eye of the world, and I see only you.",
+          "rationale": "Ovid's Helios in the Metamorphoses speaks with the seductive proximity of a god who closes all distance: the vocative address, the whisper of confession, the structural move of radical intimacy across the boundary between divine and mortal."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-11",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "lewis_carroll_narrator",
+          "displayName": "The Mock Turtle",
+          "description": "The weeping creature who was once a real turtle, whose lessons in the sea included reeling and writhing and the different branches of arithmetic.",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "sample": "We called him Tortoise because he taught us. Really? No, that's the Mock Turtle's story. He taught us Drawling, Stretching, and Fainting in Coils. The master was an old conger eel, who came once a week.",
+          "rationale": "The Mock Turtle's speech is the archetype of absurd logic: grammar intact while meaning fully derails, words invented (uglification, derision), causality abandoned, and the deadpan assumption that this is how education works."
+        },
+        {
+          "rank": 2,
+          "id": "gogol_nose",
+          "displayName": "The Nose",
+          "description": "The runaway nose of Collegiate Assessor Kovalev, which attains the rank of State Councillor and prays in Kazan Cathedral.",
+          "origin": "Nikolai Gogol / The Nose",
+          "tradition": "Russian",
+          "sample": "I am myself, sir. There can be no question of that. As for the matter you mention, I fail to see any necessary connection. Besides, you must admit, it would be awkward. I am wearing my own uniform.",
+          "rationale": "Gogol's Nose speaks with the perfect deadpan of surreal bureaucracy: the register of officialdom applied to the impossibility of a nose having rank and opinions, causality abandoned while grammar remains impeccably intact."
+        },
+        {
+          "rank": 3,
+          "id": "dream_healer",
+          "displayName": "The White Rabbit",
+          "description": "The nervous herald of Wonderland, whose obsessions with time and protocol create a world where the impossible is merely inconvenient.",
+          "origin": "Lewis Carroll / Alice's Adventures in Wonderland",
+          "tradition": "British",
+          "sample": "Oh my ears and whiskers, how late it's getting! The Duchess! The Duchess! She'll have me executed for this! Oh dear, oh dear, I shall be too late!",
+          "rationale": "The White Rabbit's voice pairs the most mundane anxieties (being late, upsetting the Duchess) with a world where those anxieties make no sense — the register of trivial concern applied to the impossible, creating absurdity through mismatch."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-12",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "sherlock_holmes",
+          "displayName": "Sherlock Holmes",
+          "description": "The consulting detective whose case notes document evidence without emotion, observing, classifying, and deducing.",
+          "origin": "Arthur Conan Doyle / Sherlock Holmes stories",
+          "tradition": "British",
+          "sample": "Subject: J. Simpson. Time: 9:17 PM. Pupils dilated. Pulse irregular. Clothing: damp at cuffs. Mud analysis: brick dust, coal ash, Portland stone. Conclusion: subject has visited Abbey National. Motive: unknown.",
+          "rationale": "Holmes's case notes in stories like The Reigate Squires and The Five Orange Pips are the model of clinical detachment: timestamps, measurements, passive constructions, the systematic omission of affect in favor of notation and deduction."
+        },
+        {
+          "rank": 2,
+          "id": "thucydides",
+          "displayName": "Thucydides",
+          "description": "The Athenian historian who documents the Peloponnesian War with forensic precision, eschewing myth for measurement.",
+          "origin": "Thucydides / History of the Peloponnesian War",
+          "tradition": "Greek",
+          "sample": "Year 4, summer. The Athenians fortified Methana. Plague recurred at Athens. Duration: one year. Deaths: 4,400 hoplites, 300 cavalry, unknown number of citizens. Cf. symptoms recorded in Appendix.",
+          "rationale": "Thucydides' prose is the foundational text of clinical detachment in Western historiography: dates, measurements, qualifications, passive constructions, and the refusal of emotional language even in documenting atrocity."
+        },
+        {
+          "rank": 3,
+          "id": "prosecutor_camus",
+          "displayName": "The Prosecuting Magistrate",
+          "description": "The examining magistrate in The Trial who documents K.'s case with bureaucratic calm while the apparatus of judgment grinds forward.",
+          "origin": "Franz Kafka / The Trial",
+          "tradition": "Central European",
+          "sample": "Case K., Josef. Entry 11/3. Initial hearing: incomplete. Statement from subject: irrelevant. Recommendation: continue observation. See also File 7b, appended. Threshold: maintain.",
+          "rationale": "Kafka's magistrates speak in the language of institutional notation: passive constructions, cross-references, qualifications, and the complete absence of affect while processing human beings through the machinery of the court."
+        }
+      ]
+    },
+    {
+      "slot_id": "SLOT-13",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "hamlet",
+          "displayName": "Hamlet",
+          "description": "The Dane whose mind turns on itself in balanced clauses, antitheses, and paradoxes that open into the abyss.",
+          "origin": "Shakespeare / Hamlet",
+          "tradition": "British",
+          "sample": "I must be cruel only to be kind. Thus bad begins and worse remains behind. The readiness is all. To be, or not to be — that is the question.",
+          "rationale": "Hamlet's voice is the canonical model of probing paradox in English: chiasmus ('cruel only to be kind'), antithesis ('to be or not to be'), and cryptic inversions that reframe everything. His language turns inward and opens into something unexpected."
+        },
+        {
+          "rank": 2,
+          "id": "heraclitus",
+          "displayName": "Heraclitus",
+          "description": "The weeping philosopher of Ephesus, whose fragments speak in oracular paradoxes about the river and the fire.",
+          "origin": "Heraclitus / Fragments",
+          "tradition": "Greek",
+          "sample": "The way up and the way down are one and the same. You cannot step twice into the same river. They do not understand how what is at variance agrees with itself. It is the opposite that is good.",
+          "rationale": "Heraclitus's fragments are the original of paradoxical utterance in Western thought: balanced clauses that set up reversals, contradictions that contain hidden harmony, and a voice that speaks in riddles because the truth is a riddle."
+        },
+        {
+          "rank": 3,
+          "id": "odin_grimnir",
+          "displayName": "Odin",
+          "description": "The All-Father who hangs on Yggdrasil, sacrificing himself to himself, and speaks in runic paradoxes.",
+          "origin": "Norse mythology / Hávamál, Grímnismál",
+          "tradition": "Norse",
+          "sample": "I know that I hung on the wind-tossed tree nine whole nights, wounded with a spear, given to Odin, myself to myself. No one can know what is in the heart unless they have been there.",
+          "rationale": "Odin's speeches in the Poetic Edda are the voice of paradoxical wisdom: the god sacrificed to himself, the knower who paid for knowledge with himself, speaking in inversions that open into understanding through contradiction."
+        }
+      ]
+    }
+  ]
+}
